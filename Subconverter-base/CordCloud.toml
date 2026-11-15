@@ -29,7 +29,7 @@ match = "(..|...)(\\d\\d\\d\\d|\\d\\d\\d)(\\|)(Azure|HKT|CN2GIA)"
 replace = "$1$4$2"
 
 [[node_pref.rename_node]]
-match = "(?:^CordCloud - |关注TG@txwl666|一元机场:ssrsub\\.de|机场推荐:dafei\\.de|机场推荐:|FIBERSTATE LLC|PCCW IMS(?: LIMITED)?)"
+match = "(?:^CordCloud - |关注TG@txwl666|一元机场:ssrsub\\.de|zhuhai.\\uk|机场推荐:dafei\\.de|机场推荐:|FIBERSTATE LLC|PCCW IMS(?: LIMITED)?)"
 replace = ""
 
 [[node_pref.rename_node]]
@@ -57,7 +57,7 @@ replace = "$1 $2"
 # replace = "$2"
 
 [[node_pref.rename_node]]
-match = "(?:CN\\d•|HK🔛|US🔛|^)(?:⓪|❶|❷|❸|❻)(?:TJ\\.|gR\\.|V2\\.|H2\\.|SS\\.)"
+match = "((?:CN\\d•|HK🔛|US🔛|🔛|✖︎被墙✖︎|^)(?:⓪|❶|❷|❸|❻)(?:TJ\\.|gR\\.|V2\\.|H2\\.|SS\\.)?)"
 replace = ""
 
 [[node_pref.rename_node]]
@@ -111,6 +111,10 @@ replace = "🇰🇷 韩国$1"
 [[node_pref.rename_node]]
 match = "^(?:🇫🇷\\s*)?(?:(?i:\\bFR[A]?\\d*\\b)|(?:「|\u300c)🇫🇷(?:」|\u300d))\\s*(.*)"
 replace = "🇫🇷 法国$1"
+
+[[node_pref.rename_node]]
+match = "^(?:🇩🇪\\s*)?(?:(?i:\\bDE\\d*\\b)|(?:「|\u300c)🇩🇪(?:」|\u300d))\\s*(.*)"
+replace = "🇩🇪 德国$1"
 
 [[node_pref.rename_node]]
 match = "^(?:🇨🇦\\s*)?(?:(?i:\\bCA[N]?\\d*\\b)|(?:「|\u300c)🇨🇦(?:」|\u300d))\\s*(.*)"
