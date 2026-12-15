@@ -15,6 +15,7 @@ DOMAIN-SUFFIX,hayabusa.dev
 DOMAIN-SUFFIX,hayabusa.io
 DOMAIN-SUFFIX,hayabusa.media
 DOMAIN-SUFFIX,winticket.jp
+DOMAIN-SUFFIX,abematv.co.jp
 ## >> Abema TV CDN FQDN
 DOMAIN-SUFFIX,abematv.akamaized.net
 DOMAIN-SUFFIX,d1otoma47x30pg.cloudfront.net

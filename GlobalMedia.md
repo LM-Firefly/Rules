@@ -2,6 +2,8 @@
 
 - # [AbemaTV](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/AbemaTV.list)
 
+  - ## Abema TV CDN FQDN
+
 - # [AFP](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/AFP.list)
 
 - # [All4](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/All4.list)
@@ -12,13 +14,25 @@
 
 - # [AppleMedia](https://github.com/LM-Firefly/Rules/blob/master/Apple/AppleMedia.list)
 
-- # [ATTWatchTV](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/ATTWatchTV.list)
+  - ## Apple Music
+
+  - ## Apple News
+
+  - ## Apple TV
+
+  - ## iBook
+
+  - ## iPhoto
+
+  - ## iMovie
+
+- # [AT&TWatchTV](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/ATTWatchTV.list)
 
 - # [Bahamut](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/Bahamut.list)
 
 - # [BBC](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/BBC.list)
 
-- # [哔哩哔哩 港澳台番剧](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/BiliBiliHMT.list)
+- # [BiliBiliHMT 哔哩哔哩 港澳台番剧](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/BiliBiliHMT.list)
 
 - # [BoXun](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/BoXun.list)
 
@@ -26,15 +40,17 @@
 
 - # [CBS](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/CBS.list)
 
+  - ## CBS Radio
+
   - ## Paramount
 
   - ## Pluto TV
 
-- # [CNBC](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/CNBC.list)
+  - ## ShowTime
 
 - # [CNN](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/CNN.list)
 
-- # [CWSeed](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/CWSeed.list)
+- # [CW Seed](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/CWSeed.list)
 
 - # [Dailymotion](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/Dailymotion.list)
 
@@ -48,15 +64,19 @@
 
   - ## ABC
 
+  - ## Bamtech
+
+  - ## Disneyland
+
   - ## Espn
+
+  - ## Hotstar
 
   - ## Marvel
 
   - ## Nationalgeographic
 
 - # [E-Hentai Gallery](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/EHGallery.list)
-
-- # [EncoreTVB](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/EncoreTVB.list)
 
 - # [Fox](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/Fox.list)
 
@@ -68,11 +88,19 @@
 
 - # [FuboTV](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/FuboTV.list)
 
-- # [HBO NOW & HBO GO HKG](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/HBO.list)
+- # [HamiVideo](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/HamiVideo.list)
+
+- # [HBO GO HKG & HBO MAX](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/HBO.list)
+
+  - ## HBO Asia
+
+  - ## HBO NOW
 
 - # [Huffpost](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/Huffpost.list)
 
 - # [Hulu](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/Hulu.list)
+
+  - ## HuluJapan
 
 - # [华文电视](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/HWTV.list)
 
@@ -108,7 +136,31 @@
 
 - # [Naver TV](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/NaverTV.list)
 
+- # [NBC](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/NBC.list)
+
+  - ## BravoTV
+
+  - ## CNBC
+
+  - ## EL Universo
+
+  - ## E!
+
+  - ## MSNBC
+
+  - ## Oxygen
+
+  - ## PeacockTV
+
+  - ## SYFY
+
+  - ## Telemundo
+
+  - ## Universalkids
+
 - # [Netflix](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/Netflix.list)
+
+  - ## DNS test
 
 - # [Niconico](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/Niconico.list)
 
@@ -144,9 +196,15 @@
 
 - # [TikTok](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/TikTok.list)
 
+  - ## CapCut
+
 - # [TVB](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/TVB.list)
 
+  - ## EncoreTVB
+
   - ## MyTV SUPER
+
+- # [TVER](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/TVER.list)
 
 - # [Vidol TV](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/VidolTV.list)
 
@@ -164,6 +222,6 @@
 
 - # [Voxmedia](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/Voxmedia.list)
 
-- # [Youtube](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/YouTube.list)
+- # [YouTube](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/YouTube.list)
 
 - # [ZeeTV](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/ZeeTV.list)

@@ -23,6 +23,22 @@ DOMAIN-SUFFIX,engagedaily.org
 ## >> Huffpost
 DOMAIN-SUFFIX,huffingtonpost.com
 DOMAIN-SUFFIX,huffpost.com
+DOMAIN-SUFFIX,huffingtonpost.ca
+DOMAIN-SUFFIX,huffingtonpost.co.uk
+DOMAIN-SUFFIX,huffingtonpost.co.za
+DOMAIN-SUFFIX,huffingtonpost.com.au
+DOMAIN-SUFFIX,huffingtonpost.com.mx
+DOMAIN-SUFFIX,huffingtonpost.de
+DOMAIN-SUFFIX,huffingtonpost.es
+DOMAIN-SUFFIX,huffingtonpost.fr
+DOMAIN-SUFFIX,huffingtonpost.gr
+DOMAIN-SUFFIX,huffingtonpost.in
+DOMAIN-SUFFIX,huffingtonpost.it
+DOMAIN-SUFFIX,huffingtonpost.jp
+DOMAIN-SUFFIX,huffingtonpost.kr
+DOMAIN-SUFFIX,huffpostarabi.com
+DOMAIN-SUFFIX,huffpostbrasil.com
+DOMAIN-SUFFIX,huffpostmaghreb.com
 ## >> In The Know
 DOMAIN-SUFFIX,intheknow.com
 ## >> Oath
@@ -186,7 +202,23 @@ DOMAIN-SUFFIX,yahoodns.net
 DOMAIN-SUFFIX,yahoosandbox.com
 DOMAIN-SUFFIX,yimg.com
 DOMAIN-SUFFIX,yimg.jp
-# >> Flickr
+DOMAIN-SUFFIX,flic.kr
+DOMAIN-SUFFIX,flickr
+DOMAIN-SUFFIX,maktoob.com
+DOMAIN-SUFFIX,ouryahoo.com
+DOMAIN-SUFFIX,yahoo
+DOMAIN-SUFFIX,yahoo.com.cn
+DOMAIN-SUFFIX,yahoo.com.es
+DOMAIN-SUFFIX,yahoo.in
+DOMAIN-SUFFIX,yahoofinance.com
+DOMAIN-SUFFIX,yahoohealth.com
+DOMAIN-SUFFIX,yahooinc.com
+DOMAIN-SUFFIX,yahoomusic.com
+DOMAIN-SUFFIX,yahoosportsbook.com
+DOMAIN-SUFFIX,yho.com
+DOMAIN-SUFFIX,ymail.com
+DOMAIN-SUFFIX,yusercontent.com
+## >> Flickr
 DOMAIN-SUFFIX,flickr.com
 DOMAIN-SUFFIX,flickr.net
 DOMAIN-SUFFIX,staticflickr.com

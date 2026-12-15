@@ -29,3 +29,4 @@ IP-CIDR6,2402:2a80:3000::/36,no-resolve
 IP-CIDR6,2402:2a80:4000::/36,no-resolve
 IP-CIDR6,2402:2a80:4200::/40,no-resolve
 IP-CIDR6,2402:2a80::/32,no-resolve
+DOMAIN-SUFFIX,twitchcon.com

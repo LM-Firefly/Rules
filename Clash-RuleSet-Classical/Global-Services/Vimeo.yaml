@@ -16,3 +16,4 @@
   - DOMAIN-SUFFIX,vimeoondemand.com
   - DOMAIN-SUFFIX,vimeostatus.com
   - DOMAIN-SUFFIX,livestream.com
+  - DOMAIN-REGEX,^[0-9]+vod-adaptive\.akamaized\.net$

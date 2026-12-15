@@ -1,0 +1,137 @@
+name: Rules
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - "**.list"
+      - "Subconverter-base/convert-list-to-classical-yaml.bat"
+      - "Subconverter-base/convert-list-to-classical-yaml.ps1"
+      - "Subconverter-base/convert-classical-to-mrs.bat"
+      - "Subconverter-base/convert-classical-to-mrs.ps1"
+      - "Subconverter-base/gen-slice-index-md.py"
+      - ".github/workflows/rules.yml"
+  schedule:
+    # 每周一 03:17 UTC：用 domain-list-community 去重补全
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+    inputs:
+      task:
+        description: 手动触发的任务
+        type: choice
+        options:
+          - convert
+          - supplement
+        default: convert
+
+jobs:
+  # push / 手动(convert)：.list -> classical YAML -> MRS -> 切片索引 md，squash 回触发 commit
+  convert:
+    if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.task == 'convert')
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: ${{ github.ref }}-convert
+      cancel-in-progress: true
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          # 需要完整历史：后面要 amend 当前 commit 并 force-push
+          fetch-depth: 0
+
+      - name: Clone mihomo (Meta branch)
+        shell: cmd
+        # 与 convert-classical-to-mrs.ps1 内部的 clone 完全一致；预先 clone 是为了给 setup-go 的缓存提供 go.sum（ps1 发现目录已存在会跳过自己 clone）
+        run: git clone --depth 1 https://github.com/metacubex/mihomo -b Meta Subconverter-base/mihomo
+
+      - name: Set up Go
+        uses: actions/setup-go@v7
+        with:
+          go-version: "stable"
+          cache-dependency-path: Subconverter-base/mihomo/go.sum
+
+      - name: Convert .list to classical YAML
+        shell: cmd
+        # 调用方式与 convert-list-to-classical-yaml.bat 相同（pwsh 7）
+        run: pwsh -NoProfile -ExecutionPolicy Bypass -File Subconverter-base\convert-list-to-classical-yaml.ps1
+
+      - name: Convert classical YAML to MRS
+        shell: cmd
+        # 调用方式与 convert-classical-to-mrs.bat 相同（带 -Clean 全量重建 MRS）
+        run: pwsh -NoProfile -ExecutionPolicy Bypass -File Subconverter-base\convert-classical-to-mrs.ps1 -Clean
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.x"
+
+      - name: Generate slice index md
+        shell: cmd
+        # MRS -Clean 会清空目录，故在 MRS 重建后再生成切片索引 md（根 + Classical + MRS）
+        run: python Subconverter-base\gen-slice-index-md.py
+
+      - name: Squash outputs into current commit and force-push
+        shell: pwsh
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Clash-RuleSet-* 含各自 5 份镜像 md；根目录 5 份索引 md 单列（生成器会重算全部 5 份）
+          $mdRoot = "Apple.md", "Game.md", "GlobalMedia.md", "Domestic.md", "PROXY.md"
+          git add -A -- Clash-RuleSet-Classical Clash-RuleSet-MRS @mdRoot
+          $status = git status --porcelain -- Clash-RuleSet-Classical Clash-RuleSet-MRS @mdRoot
+          if (-not $status) {
+            Write-Host "Generated outputs unchanged; nothing to push."
+            exit 0
+          }
+          Write-Host "Generated output changes:"
+          $status | ForEach-Object { Write-Host "  $_" }
+          # 把生成结果 squash 进触发本次运行的 commit，再 force-push 保持单提交
+          git commit --amend --no-edit
+          git push --force-with-lease origin "HEAD:${{ github.ref_name }}"
+
+  # schedule / 手动(supplement)：用 domain-list-community 去重补全各 .list，开 PR
+  supplement:
+    if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.task == 'supplement')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    concurrency:
+      group: supplement
+      cancel-in-progress: true
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.x"
+
+      - name: Clone domain-list-community (shallow)
+        run: git clone --depth 1 https://github.com/v2fly/domain-list-community dlc-src
+
+      - name: Supplement & dedupe rules from dlc
+        # 按 dlc-mapping.json 的分流映射，用 dlc 去重补全各 .list 分组
+        run: |
+          python Subconverter-base/supplement-from-dlc.py \
+            --data-dir dlc-src/data \
+            --report dlc-report.md
+
+      - name: Clean up dlc clone
+        run: rm -rf dlc-src
+
+      - name: Create Pull Request
+        uses: peter-evans/create-pull-request@v8
+        with:
+          commit-message: "chore(rules): supplement from domain-list-community"
+          branch: automation/dlc-supplement
+          delete-branch: true
+          title: "补全规则：domain-list-community 去重补全"
+          body-path: dlc-report.md
+          add-paths: |
+            *.list
+            **/*.list

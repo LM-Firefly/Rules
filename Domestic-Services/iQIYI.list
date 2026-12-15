@@ -41,6 +41,6 @@ DOMAIN-SUFFIX,ppstream.net.cn
 IP-CIDR,101.227.0.0/16,no-resolve
 IP-CIDR,101.224.0.0/13,no-resolve
 IP-CIDR,119.176.0.0/12,no-resolve
-# > 银河奇异果
+## > 银河奇异果
 DOMAIN-SUFFIX,gitv.cn
 DOMAIN-SUFFIX,gitv.tv

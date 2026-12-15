@@ -1,5 +1,15 @@
 ﻿payload:
-  # > 咪咕
+  ## > 咪咕
   - DOMAIN-SUFFIX,migu.cn
   - DOMAIN-SUFFIX,cmvideo.cn
   - DOMAIN-SUFFIX,miguvideo.com
+  - DOMAIN-SUFFIX,12530.com
+  - DOMAIN-SUFFIX,lovev.cn
+  - DOMAIN-SUFFIX,lovev.com
+  - DOMAIN-SUFFIX,migucc.cn
+  - DOMAIN-SUFFIX,migucdn.cn
+  - DOMAIN-SUFFIX,migucloud.com
+  - DOMAIN-SUFFIX,migufm.com
+  - DOMAIN-SUFFIX,migugk.com
+  - DOMAIN-SUFFIX,migutv.com
+  - DOMAIN-SUFFIX,miguvideo.com.cn
