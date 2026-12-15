@@ -10,6 +10,7 @@
 | [Apple.list](https://github.com/LM-Firefly/Rules/blob/master/Apple.list)                               | 苹果公司服务, 详见[Apple.md](https://github.com/LM-Firefly/Rules/blob/master/Apple.md)                  |
 | [Game.list](https://github.com/LM-Firefly/Rules/blob/master/Game.list)                                 | 游戏平台, 详见[Game.md](https://github.com/LM-Firefly/Rules/blob/master/Game.md)                        |
 | [GlobalMedia.list](https://github.com/LM-Firefly/Rules/blob/master/GlobalMedia.list)                   | 国外常见流媒体服务,详见[GlobalMedia.md](https://github.com/LM-Firefly/Rules/blob/master/GlobalMedia.md) |
+| [AI-Oversea.list](https://github.com/LM-Firefly/Rules/blob/master/AI-Oversea.list)                         | 海外AI服务, 详见[AI-Oversea.md](https://github.com/LM-Firefly/Rules/blob/master/AI-Oversea.md)              |
 | [Google.list](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Google.list)                       | Google 服务                                                                                             |
 | [Microsoft.list](https://github.com/LM-Firefly/Rules/blob/master/Microsoft.list)                       | 微软服务                                                                                                |
 | [PROXY.list](https://github.com/LM-Firefly/Rules/blob/master/PROXY.list)                               | 常见国外服务                                                                                            |

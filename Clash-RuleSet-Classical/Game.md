@@ -1,4 +1,4 @@
-🎮 游戏服务
+Game
 
 - # [Blizzard](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Game/Blizzard.yaml)
 
@@ -76,6 +76,8 @@
 
   - ## XDS
 
+  - ## EA-Others
+
 - # [Epicgames](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Game/Epicgames.yaml)
 
 - # [Garena](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Game/Garena.yaml)
@@ -84,15 +86,27 @@
 
 - # [HoYoverse](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Game/HoYoverse.yaml)
 
-  - ## 原神
+  - ## 崩壞3
 
-  - ## 崩壞 3
-
-  - ## 星穹鐵道
+  - ## 短网址
 
   - ## HoYoLab
 
+  - ## 绝区零
+
   - ## n0va
+
+  - ## 未定事件簿
+
+  - ## 星穹鐵道
+
+  - ## 原神
+
+- # [KuroGames](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Game/KuroGames.yaml)
+
+  - ## 库洛中国
+
+  - ## 库洛国际服
 
 - # [Nintendo](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Game/Nintendo.yaml)
 
@@ -116,7 +130,7 @@
 
 - # [OP](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Game/OP.yaml)
 
-- # [Playstation](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Game/PlayStation.yaml)
+- # [PlayStation](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Game/PlayStation.yaml)
 
 - # [Purikonejp](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Game/Purikonejp.yaml)
 
@@ -131,6 +145,32 @@
 - # [Rockstar](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Game/Rockstar.yaml)
 
 - # [Steam](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Game/Steam.yaml)
+
+  - ## Akamai Download CDN
+
+  - ## 阿里云 Download CDN
+
+  - ## 白山云 Download CDN
+
+  - ## edgecast Download CDN
+
+  - ## HIGHWINDS Download CDN
+
+  - ## 华为云 Download CDN
+
+  - ## internode Download CDN
+
+  - ## 金山云 Download CDN
+
+  - ## orcon Download CDN
+
+  - ## 腾讯云 Download CDN
+
+  - ## 完美 Download CDN
+
+  - ## 网宿 Download CDN
+
+  - ## webra Download CDN
 
 - # [UBI](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Game/UBI.yaml)
 

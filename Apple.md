@@ -30,6 +30,8 @@
 
   - ## WebKit
 
+  - ## Other
+
 - # [AppleFirmware](https://github.com/LM-Firefly/Rules/blob/master/Apple/AppleFirmware.list)
 
   - ## Apple ID
@@ -41,6 +43,8 @@
   - ## App Store
 
   - ## iCloud
+
+  - ## iCloud Private Relay
 
   - ## iTunes
 

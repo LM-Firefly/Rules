@@ -12,6 +12,6 @@ IP-CIDR,103.27.148.0/22,no-resolve
 IP-CIDR,110.76.140.0/22,no-resolve
 IP-CIDR,113.61.104.0/22,no-resolve
 IP-CIDR,27.0.236.0/22,no-resolve
-# >> Potplayer
+## >> Potplayer
 DOMAIN-SUFFIX,daumpotplayer.com
 DOMAIN-SUFFIX,potplayer.tv

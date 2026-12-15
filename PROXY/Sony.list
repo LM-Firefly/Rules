@@ -96,12 +96,21 @@ DOMAIN-SUFFIX,sonystoragemedia.co.jp
 DOMAIN-SUFFIX,sonystyle.com.cn
 DOMAIN-SUFFIX,sonytc.co.jp
 DOMAIN-SUFFIX,sovec.net
-# >> Playstation
+DOMAIN-SUFFIX,nuro.jp
+DOMAIN-SUFFIX,playstation
+DOMAIN-SUFFIX,scea.com
+DOMAIN-SUFFIX,so-net.ne.jp
+DOMAIN-SUFFIX,sony
+DOMAIN-SUFFIX,sony-semicon.com
+DOMAIN-SUFFIX,sony.biz
+DOMAIN-SUFFIX,sonyinteractive.com
+DOMAIN-SUFFIX,sonynetwork.co.jp
+## >> Playstation
 DOMAIN-SUFFIX,playstation.com
 DOMAIN-SUFFIX,playstation.net
 DOMAIN-SUFFIX,playstationnetwork.com
 DOMAIN-SUFFIX,sonyentertainmentnetwork.com
-# >> Sony Pictures
+## >> Sony Pictures
 DOMAIN-SUFFIX,imageworks.com
 DOMAIN-SUFFIX,motionpictureser.com
 DOMAIN-SUFFIX,playshow.io

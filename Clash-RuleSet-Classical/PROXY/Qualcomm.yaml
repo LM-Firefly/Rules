@@ -44,5 +44,8 @@
   - DOMAIN-SUFFIX,wipower.com
   - DOMAIN-SUFFIX,wirelessreach.com
   - DOMAIN-SUFFIX,xtracloud.cn
+  - DOMAIN-SUFFIX,qcomgeo2.com
+  - DOMAIN-SUFFIX,qualcomm-inc.com
+  - DOMAIN-SUFFIX,xtracloud.net
   ## >> brew
   - DOMAIN-SUFFIX,brewmp.com

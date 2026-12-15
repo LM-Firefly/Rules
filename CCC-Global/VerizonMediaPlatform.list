@@ -1,4 +1,4 @@
-# > Verizon Media Platform
+## > Verizon Media Platform
 DOMAIN-SUFFIX,verizondigitalmedia.com
 IP-CIDR,5.104.64.0/24,no-resolve
 IP-CIDR,5.104.65.0/24,no-resolve

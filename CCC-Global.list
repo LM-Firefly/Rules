@@ -1,6 +1,6 @@
 ## 🍖 PROXY
 ## > CDN-Global
-# > Akamai
+## > Akamai
 IP-CIDR,165.254.99.0/24,no-resolve
 IP-CIDR,104.101.160.0/19,no-resolve
 IP-CIDR,104.101.236.0/22,no-resolve
@@ -358,7 +358,7 @@ IP-CIDR6,2a02:2370:6::/48,no-resolve
 IP-CIDR6,2a02:2370:8000::/48,no-resolve
 IP-CIDR6,2a02:2370:c000::/48,no-resolve
 IP-CIDR6,2a02:2370:f000::/48,no-resolve
-# > Amazon
+## > Amazon
 IP-CIDR,3.0.0.0/15,no-resolve
 IP-CIDR,3.101.0.0/16,no-resolve
 IP-CIDR,3.104.0.0/14,no-resolve
@@ -5516,7 +5516,7 @@ IP-CIDR6,2a05:d050:e0c0::/46,no-resolve
 IP-CIDR6,2a05:d050:e0c4::/46,no-resolve
 IP-CIDR6,2a05:d050:e0c8::/46,no-resolve
 IP-CIDR6,2a05:d050:e0cc::/46,no-resolve
-# > Cloudflare
+## > Cloudflare
 IP-CIDR,8.6.112.0/24,no-resolve
 IP-CIDR,8.6.144.0/24,no-resolve
 IP-CIDR,8.6.145.0/24,no-resolve
@@ -6614,7 +6614,7 @@ IP-CIDR6,2a09:bac0:218::/48,no-resolve
 IP-CIDR6,2a09:bac0:227::/48,no-resolve
 IP-CIDR6,2a09:bac0:232::/48,no-resolve
 IP-CIDR6,2a09:bac0:242::/48,no-resolve
-# > HiNet
+## > HiNet
 IP-CIDR,1.34.0.0/16,no-resolve
 IP-CIDR,1.34.0.0/15,no-resolve
 IP-CIDR,1.34.82.0/23,no-resolve
@@ -7202,7 +7202,7 @@ IP-CIDR6,2001:b032:f800::/39,no-resolve
 IP-CIDR6,2001:b032:fa00::/39,no-resolve
 IP-CIDR6,2001:b032:fc00::/39,no-resolve
 IP-CIDR6,2001:b032:fe00::/39,no-resolve
-# > Verizon Media Platform
+## > Verizon Media Platform
 IP-CIDR,5.104.64.0/24,no-resolve
 IP-CIDR,5.104.65.0/24,no-resolve
 IP-CIDR,5.104.66.0/24,no-resolve
@@ -7640,7 +7640,7 @@ IP-CIDR6,2606:2800:7021::/48,no-resolve
 IP-CIDR6,2606:2800:7030::/48,no-resolve
 IP-CIDR6,2606:2800:7031::/48,no-resolve
 IP-CIDR6,2606:2800:7032::/48,no-resolve
-# > Others
+## > Others
 DOMAIN-SUFFIX,dog1.verystream.com
 DOMAIN-SUFFIX,1fhjlv1.oloadcdn.net
 DOMAIN-SUFFIX,gounlimited.to

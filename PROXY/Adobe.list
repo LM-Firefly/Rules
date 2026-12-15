@@ -69,6 +69,8 @@ DOMAIN-SUFFIX,sundanceignite2016.com
 DOMAIN-SUFFIX,worldsecureemail.com
 DOMAIN-SUFFIX,worldsecuresystems.com
 DOMAIN,cc-ext-prod-pkgs.s3.amazonaws.com
+DOMAIN-SUFFIX,adobestats.io
+DOMAIN-SUFFIX,tubemogul.com
 ## >> Adobe Dev
 DOMAIN-SUFFIX,adobe.io
 DOMAIN-SUFFIX,developria.com
