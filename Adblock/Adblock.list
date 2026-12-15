@@ -45,6 +45,8 @@ DOMAIN-SUFFIX,tg.jifen.2345.com
 DOMAIN-SUFFIX,update.minipage.2345.com
 DOMAIN-SUFFIX,wan.2345.com
 DOMAIN-SUFFIX,zhushou.2345.com
+## > 36kr-ads
+DOMAIN-SUFFIX,adx.36kr.com
 ## > 360-ads
 DOMAIN-SUFFIX,rd.wan.360.cn
 DOMAIN-SUFFIX,dev.tg.wan.360.cn
@@ -125,6 +127,12 @@ DOMAIN-SUFFIX,code.qihoo.com
 DOMAIN-SUFFIX,guess.h.qhimg.com
 DOMAIN-SUFFIX,jspassport.ssl.qhimg.com
 DOMAIN-SUFFIX,top.h.qhimg.com
+DOMAIN-SUFFIX,fenxi.360.cn
+DOMAIN-SUFFIX,fenxi.com
+DOMAIN-SUFFIX,mediav.com
+DOMAIN-SUFFIX,mvad.com
+DOMAIN-SUFFIX,qhupdate.com
+DOMAIN-SUFFIX,s.360.cn
 ## > 四海网-ads
 DOMAIN-SUFFIX,jb.4hw.com.cn
 DOMAIN-SUFFIX,js.4hw.com.cn
@@ -351,6 +359,9 @@ DOMAIN-SUFFIX,activate-sea.adobe.com
 DOMAIN-SUFFIX,activate-sjc0.adobe.com
 DOMAIN-SUFFIX,3dns-2.adobe.com
 DOMAIN-SUFFIX,3dns-3.adobe.com
+DOMAIN-SUFFIX,advertising.adobe.com
+DOMAIN-SUFFIX,demdex.net
+DOMAIN-SUFFIX,tubemogul.com
 ## > AiSee-ads
 DOMAIN-SUFFIX,m.aty.snmsohu.aisee.tv
 DOMAIN-SUFFIX,agn.aty.snmsohu.aisee.tv
@@ -628,6 +639,29 @@ DOMAIN-SUFFIX,api.wapa.taobao.com
 DOMAIN-SUFFIX,intl.wapa.taobao.com
 DOMAIN-SUFFIX,api.waptest.taobao.com
 DOMAIN-SUFFIX,intl.waptest.taobao.com
+DOMAIN-SUFFIX,adash-emas.cn-hangzhou.aliyuncs.com
+DOMAIN-SUFFIX,adashx.ut.amap.com
+DOMAIN-SUFFIX,adashx.ut.ele.me
+DOMAIN-SUFFIX,adashx.ut.youku.com
+DOMAIN-SUFFIX,alogus.umeng.com
+DOMAIN-SUFFIX,aspect-upush.umeng.com
+DOMAIN-SUFFIX,cnlogs.umeng.com
+DOMAIN-SUFFIX,cnlogs.umengcloud.com
+DOMAIN-SUFFIX,h-adashx.ut.ele.me
+DOMAIN-SUFFIX,h-adashx.ut.youku.com
+DOMAIN-SUFFIX,log.umtrack.com
+DOMAIN-SUFFIX,new-aaid.umeng.com
+DOMAIN-SUFFIX,new-aaid.umeng.com.gds.alibabadns.com
+DOMAIN-SUFFIX,resolve.umeng.com
+DOMAIN-SUFFIX,s-adashx.ut.youku.com
+DOMAIN-SUFFIX,utoken.umeng.com
+DOMAIN-SUFFIX,v6-adashx.ut.amap.com
+DOMAIN-SUFFIX,v6-adashx.ut.cainiao.com
+DOMAIN-SUFFIX,v6-adashx.ut.ele.me
+DOMAIN-SUFFIX,v6-adashx.ut.taobao.com
+DOMAIN-SUFFIX,v6-adashx.ut.youku.com
+DOMAIN-SUFFIX,w.cnzz.com
+DOMAIN-SUFFIX,z.gds.cnzz.com
 ## > Amazon-ads
 DOMAIN-SUFFIX,assoc-amazon.ca
 DOMAIN-SUFFIX,assoc-amazon.cn
@@ -704,6 +738,7 @@ DOMAIN-SUFFIX,adserver-2084671375.us-east-1.elb.amazonaws.com
 DOMAIN-SUFFIX,dualstack.adsame-1421766300.ap-southeast-1.elb.amazonaws.com
 DOMAIN-SUFFIX,k8s-adserver-adserver-4b35ec6a1d-815734624.us-east-1.elb.amazonaws.com
 DOMAIN-SUFFIX,hawkeye-data-production.sciencemag.org.s3-website-us-east-1.amazonaws.com
+DOMAIN-SUFFIX,serving-sys.com
 ## > 安天移动安全-ads
 DOMAIN-SUFFIX,ixav-cse.avlyun.com
 DOMAIN-SUFFIX,log.avlyun.com
@@ -1137,6 +1172,13 @@ DOMAIN-SUFFIX,zjvnet.allyes.com
 DOMAIN-SUFFIX,mg09.zhaopin.com
 DOMAIN-SUFFIX,img09.zhaopin.com
 DOMAIN-SUFFIX,res.limei.com
+DOMAIN-SUFFIX,afdconf.baidu.com
+DOMAIN-SUFFIX,cpu.baidu.com
+DOMAIN-SUFFIX,cstm.baidu.com
+DOMAIN-SUFFIX,h2tcbox.baidu.com
+DOMAIN-SUFFIX,miaowu.baidu.com
+DOMAIN-SUFFIX,mipcache.bdstatic.com
+DOMAIN-SUFFIX,pimlog.baidu.com
 ## > Bangbros-ads
 DOMAIN-SUFFIX,adsrv.bangbros.com
 DOMAIN-SUFFIX,metrics.bangbros.com
@@ -1393,6 +1435,36 @@ DOMAIN-SUFFIX,search3-search.ixigua.com
 DOMAIN-SUFFIX,search5-search-hl.ixigua.com
 DOMAIN-SUFFIX,search5-search.ixigua.com
 DOMAIN-SUFFIX,api5-normal-quic-lf.ixigua.com
+DOMAIN-SUFFIX,byteadverts.com
+DOMAIN-SUFFIX,csjplatform.com
+DOMAIN-SUFFIX,ctobsnssdk.com
+DOMAIN-SUFFIX,dig.bdurl.net
+DOMAIN-SUFFIX,i.snssdk.com
+DOMAIN-SUFFIX,pangle.cn
+DOMAIN-SUFFIX,pangolin-dsp-toutiao-b.com
+DOMAIN-SUFFIX,pangolin-dsp-toutiao.com
+DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com
+DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
+DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com
+DOMAIN-SUFFIX,panplayable-toutiao-b.com
+DOMAIN-SUFFIX,panplayable-toutiao.com
+DOMAIN-SUFFIX,pglstatp-sdk-toutiao.com
+DOMAIN-SUFFIX,pglstatp-snssdk-toutiao.com
+DOMAIN-SUFFIX,pglstatp-toutiao-b.com
+DOMAIN-SUFFIX,pglstatp-toutiao.com
+DOMAIN-SUFFIX,sf3-ttcdn-tos.pstatp.com
+DOMAIN-SUFFIX,shoppingads.cn
+DOMAIN,log3-applog-hl.fqnovel.com
+DOMAIN,log3-applog.fqnovel.com
+DOMAIN,log5-applog-hl.fqnovel.com
+DOMAIN,log5-applog.fqnovel.com
+DOMAIN,p3-ad-sign.byteimg.com
+DOMAIN,p6-ad-sign.byteimg.com
+DOMAIN,p9-ad-sign.byteimg.com
+DOMAIN,rtlog3-applog-hl.fqnovel.com
+DOMAIN,rtlog3-applog.fqnovel.com
+DOMAIN,rtlog5-applog-hl.fqnovel.com
+DOMAIN,rtlog5-applog.fqnovel.com
 ## > 易车网-ads
 DOMAIN-SUFFIX,adx.yiche.com
 DOMAIN-SUFFIX,log.ycapp.yiche.com
@@ -1592,6 +1664,7 @@ DOMAIN-SUFFIX,galaxy.bjcathay.com
 DOMAIN-SUFFIX,mdrecv.app.cntvwb.cn
 DOMAIN-SUFFIX,sdapprecv.app.cntvwb.cn
 DOMAIN-SUFFIX,vdapprecv.app.cntvwb.cn
+DOMAIN-SUFFIX,ad.cctv.com
 ## > 中国电信-ads
 DOMAIN-SUFFIX,ad.21cn.com
 DOMAIN-SUFFIX,admarket.21cn.com
@@ -2258,6 +2331,8 @@ DOMAIN-SUFFIX,tongji.eastday.com
 DOMAIN-SUFFIX,df888.eastday.com
 DOMAIN-SUFFIX,jiaoben.eastday.com
 DOMAIN-SUFFIX,afpimages.eastday.com
+## > Disney-ads
+DOMAIN,disney.my.sentry.io
 ## > Dmm-ads
 DOMAIN-SUFFIX,a-i-ad.com
 DOMAIN-SUFFIX,spad.i-mobile.co.jp
@@ -2292,6 +2367,14 @@ DOMAIN-SUFFIX,sync.shinobi.jp
 DOMAIN-SUFFIX,x9.shinobi.jp
 DOMAIN-SUFFIX,xr.shinobi.jp
 DOMAIN-SUFFIX,zucks.net.zimg.jp
+DOMAIN-SUFFIX,ad.games.dmm.com
+DOMAIN-SUFFIX,bluekai.com
+DOMAIN-SUFFIX,fout.jp
+DOMAIN-SUFFIX,gmossp-sp.jp
+DOMAIN-SUFFIX,i-mobile.co.jp
+DOMAIN-SUFFIX,impact-ad.jp
+DOMAIN-SUFFIX,ladsp.com
+DOMAIN-SUFFIX,microad.jp
 ## > 多瑙影院-ads
 DOMAIN-SUFFIX,p2.dnvod.tv
 DOMAIN-SUFFIX,p3.dnvod.tv
@@ -2339,6 +2422,8 @@ DOMAIN-SUFFIX,an.facebook.com
 DOMAIN-SUFFIX,staticxx.facebook.com
 DOMAIN-SUFFIX,badge.facebook.com
 DOMAIN-SUFFIX,pixel.facebook.com
+DOMAIN-SUFFIX,analytics.facebook.com
+DOMAIN-SUFFIX,facebookads.com
 ## > Fang-ads
 DOMAIN-SUFFIX,click1n.soufun.com
 DOMAIN-SUFFIX,countubn.light.soufun.com
@@ -2384,6 +2469,14 @@ DOMAIN-SUFFIX,dna.uol.com.br
 DOMAIN-SUFFIX,logger.uol.com.br
 DOMAIN-SUFFIX,metrics.uol.com.br
 DOMAIN-SUFFIX,tm.uol.com.br
+## > Gamersky-ads
+DOMAIN-SUFFIX,click.gamersky.com
+DOMAIN-SUFFIX,ja.gamersky.com
+DOMAIN-SUFFIX,ja1.gamersky.com
+DOMAIN-SUFFIX,ja2.gamersky.com
+DOMAIN-SUFFIX,wmbd.gamersky.com
+## > GOG-ads
+DOMAIN-SUFFIX,insights-collector.gog.com
 ## > Google-ads
 DOMAIN-KEYWORD,googleads
 DOMAIN-SUFFIX,a.admob.com
@@ -2517,6 +2610,23 @@ DOMAIN-SUFFIX,googleseo.life
 DOMAIN-SUFFIX,googlevads-cn.com
 DOMAIN-SUFFIX,youtube.112.2o7.net
 DOMAIN-SUFFIX,youtube.2cnt.net
+DOMAIN-SUFFIX,2mdn.net
+DOMAIN-SUFFIX,adtrafficquality.google
+DOMAIN-SUFFIX,analytics-alv.google.com
+DOMAIN-SUFFIX,app-ads-services.com
+DOMAIN-SUFFIX,app-analytics-services-att.com
+DOMAIN-SUFFIX,app-analytics-services.com
+DOMAIN-SUFFIX,app-measurement-cn.com
+DOMAIN-SUFFIX,app-measurement.com
+DOMAIN-SUFFIX,doubleclick.cn
+DOMAIN-SUFFIX,doubleclick.ne.jp
+DOMAIN-SUFFIX,google-analytics-cn.com
+DOMAIN-SUFFIX,googleadapis.l.google.com
+DOMAIN-SUFFIX,googleoptimize-cn.com
+DOMAIN-SUFFIX,googlesyndication-cn.com
+DOMAIN-SUFFIX,googletagmanager-cn.com
+DOMAIN-SUFFIX,marketingplatform.google.com
+DOMAIN-SUFFIX,urchin.com
 ## > Gorilla Nation-ads
 DOMAIN-SUFFIX,geo.gorillanation.com
 DOMAIN-SUFFIX,analytics.gorillanation.com
@@ -2575,6 +2685,7 @@ DOMAIN-SUFFIX,oauth-login-drcn.platform.dbankcloud.com
 DOMAIN-SUFFIX,grs.dbankcloud.com
 DOMAIN-SUFFIX,grs.platform.dbankcloud.ru
 DOMAIN-SUFFIX,hiad.vmall.com
+DOMAIN-SUFFIX,dt.dbankcloud.ru
 ## > IAC-ads
 DOMAIN-SUFFIX,clk.about.com
 DOMAIN-SUFFIX,apnmedia.ask.com
@@ -2852,6 +2963,9 @@ DOMAIN-SUFFIX,pb.bi.gitv.tv
 DOMAIN-SUFFIX,liveats-vod.video.ptqy.gitv.tv
 DOMAIN-SUFFIX,policy.video.ptqy.gitv.tv
 DOMAIN-SUFFIX,sdk-cache.video.ptqy.gitv.tv
+DOMAIN-SUFFIX,cupid.iqiyi.com
+DOMAIN-SUFFIX,msg.video.qiyi.com
+DOMAIN-SUFFIX,msg2.video.qiyi.com
 ## > 艾瑞市场咨询-ads
 DOMAIN-SUFFIX,a.irs01.com
 DOMAIN-SUFFIX,bitauto.irs01.com
@@ -3015,6 +3129,10 @@ DOMAIN-SUFFIX,tx-kmpaudio.pull.yximgs.com
 DOMAIN-SUFFIX,v1-ad.video.yximgs.com
 DOMAIN-SUFFIX,v2-ad.video.yximgs.com
 DOMAIN-SUFFIX,v3-ad.video.yximgs.com
+DOMAIN-SUFFIX,adbkwai.com
+DOMAIN-SUFFIX,adkwai.com
+DOMAIN-SUFFIX,adukwai.com
+DOMAIN-SUFFIX,e.kuaishou.cn
 ## > [快搜] com.questions.liteai
 DOMAIN,lf-cdn-tos.bytescm.com
 DOMAIN,mssdk.volces.com
@@ -3280,6 +3398,71 @@ DOMAIN-SUFFIX,mediator.mail.ru
 DOMAIN-SUFFIX,r.mail.ru
 DOMAIN-SUFFIX,rs.mail.ru
 DOMAIN-SUFFIX,top-fwz1.mail.ru
+DOMAIN-SUFFIX,ads.viqeo.tv
+DOMAIN-SUFFIX,adsadvisor.io
+DOMAIN-SUFFIX,adv.vk.com
+DOMAIN-SUFFIX,alt-ad.mail.ru
+DOMAIN-SUFFIX,analytics.vk.com
+DOMAIN-SUFFIX,apptracer.ru
+DOMAIN-SUFFIX,cxhub.ru
+DOMAIN-SUFFIX,log.dzen.ru
+DOMAIN-SUFFIX,metrics.viqeo.tv
+DOMAIN-SUFFIX,ms.dzen.ru
+DOMAIN-SUFFIX,ms.vk.com
+DOMAIN-SUFFIX,ms.vk.ru
+DOMAIN-SUFFIX,myadx.net
+DOMAIN-SUFFIX,radar.imgsmail.ru
+DOMAIN-SUFFIX,relap.mail.ru
+DOMAIN-SUFFIX,target.my.com
+DOMAIN-SUFFIX,target.vk.ru
+DOMAIN-SUFFIX,trace-flow.ru
+DOMAIN-SUFFIX,tracker-api.my.com
+DOMAIN-SUFFIX,tracker.my.com
+DOMAIN-SUFFIX,vk-analytics.ru
+DOMAIN,1l-hit.vkplay.ru
+DOMAIN,ad4.mail.ru
+DOMAIN,adblogger.vk.com
+DOMAIN,adblogger.vk.ru
+DOMAIN,ads-integration.rustore.ru
+DOMAIN,ads.dahlmessenger.com
+DOMAIN,ads.icq.com
+DOMAIN,ads.rustore.ru
+DOMAIN,ads.vk.com
+DOMAIN,ads.vk.ru
+DOMAIN,adsapp.dahlmessenger.com
+DOMAIN,adsapp.stage.telega.info
+DOMAIN,adsapp.telega.info
+DOMAIN,adv.rustore.ru
+DOMAIN,adv.vk.ru
+DOMAIN,advk.vk.ru
+DOMAIN,alt-r.my.com
+DOMAIN,an.mail.ru
+DOMAIN,analytics.vk.ru
+DOMAIN,b2.mail.ru
+DOMAIN,bs.mail.ru
+DOMAIN,click.rustore.ru
+DOMAIN,pixel.rustore.ru
+DOMAIN,r0.mail.ru
+DOMAIN,r0.mradx.net
+DOMAIN,r1.mail.ru
+DOMAIN,reklama.mail.ru
+DOMAIN,sentry-ng.g.smailru.net
+DOMAIN,sentry.dev-my.com
+DOMAIN,sentry.dev-my.games
+DOMAIN,sentry.rustore.ru
+DOMAIN,sentry.viqeo.tv
+DOMAIN,srch-telemeter10.g.smailru.net
+DOMAIN,stacks.vk-portal.net
+DOMAIN,stats.dahlmessenger.com
+DOMAIN,stats.dev.telega.info
+DOMAIN,stats.rustore.ru
+DOMAIN,stats.telega.info
+DOMAIN,stats.vk-portal.net
+DOMAIN,t.mail.ru
+DOMAIN,target.vk.com
+DOMAIN,top-staging.mail.ru
+DOMAIN,whiteline.mail.ru
+DOMAIN,xray.mail.ru
 ## > Media.net-ads
 DOMAIN-SUFFIX,media.net
 DOMAIN-SUFFIX,adservetx.media.net
@@ -3290,6 +3473,9 @@ DOMAIN-SUFFIX,log-upload.mihoyo.com
 ## > Mopub-ads
 DOMAIN-SUFFIX,ads.mopub.com
 DOMAIN-SUFFIX,analytics.mopub.com
+## > Mozilla-ads
+DOMAIN,ads-img.mozilla.org
+DOMAIN,ads.mozilla.org
 ## > MXplayer-ads
 DOMAIN-SUFFIX,evt.mxplay.com
 ## > 每日互动-ads
@@ -4103,6 +4289,10 @@ DOMAIN-SUFFIX,shared.youdao.com
 DOMAIN-SUFFIX,union.youdao.com
 DOMAIN-SUFFIX,ydpushserver.youdao.com
 DOMAIN-SUFFIX,ir.mail.yeah.net
+DOMAIN-SUFFIX,crash.163.com
+DOMAIN-SUFFIX,iadmatapk.nosdn.127.net
+DOMAIN-SUFFIX,sentry.music.163.com
+DOMAIN-SUFFIX,youdaoads.com
 ## > Nine Entertainment Co -ads
 DOMAIN-SUFFIX,adc-js.nine.com.au
 DOMAIN-SUFFIX,adc.nine.com.au
@@ -4117,6 +4307,13 @@ DOMAIN-SUFFIX,et.nytimes.com
 DOMAIN-SUFFIX,purr.nytimes.com
 DOMAIN-SUFFIX,tagx.nytimes.com
 DOMAIN-SUFFIX,up.nytimes.com
+## > OpenAI-ads
+DOMAIN,browser-intake-datadoghq.com
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
+DOMAIN,o33249.ingest.sentry.io
+DOMAIN,o33249.ingest.us.sentry.io
+DOMAIN,openai.qualtrics.com
 ## > OPPO-ads
 DOMAIN-SUFFIX,adsfs-sdkconfig.heytapimage.com
 DOMAIN-SUFFIX,img-c.heytapimage.com
@@ -4183,6 +4380,7 @@ DOMAIN-SUFFIX,widgets.pinterest.com
 ## > Pixiv-ads
 DOMAIN-SUFFIX,imp.pixiv.net
 DOMAIN-SUFFIX,pixon.ads-pixiv.net
+DOMAIN-SUFFIX,ads-pixiv.net
 ## > PPTV-ads
 DOMAIN-SUFFIX,ads.aplus.pptv.com
 DOMAIN-SUFFIX,ads.aplusapi.pptv.com
@@ -4255,6 +4453,7 @@ DOMAIN-SUFFIX,smetrics.samsung.com
 DOMAIN-SUFFIX,samsung-com.112.207.net
 DOMAIN-SUFFIX,samsung-com.112.2o7.net
 DOMAIN-SUFFIX,analytics-api.samsunghealthcn.com
+DOMAIN-SUFFIX,samsungadhub.com
 ## > 上海荟萃网络-ads
 DOMAIN-SUFFIX,a-sta-cn.upltv.com
 DOMAIN-SUFFIX,ads-sdk-cn.upltv.com
@@ -4459,6 +4658,9 @@ DOMAIN-SUFFIX,data.vod.itc.cn
 DOMAIN-SUFFIX,a1.itc.cn
 DOMAIN-SUFFIX,e8aeb8bbdbbd7.cdn.sohucs.com
 DOMAIN-SUFFIX,643108e7617ef.cdn.sohucs.com
+DOMAIN-SUFFIX,adv-sv-stat.focus.cn
+DOMAIN-SUFFIX,qpb1.sohu.com
+DOMAIN-SUFFIX,reke.at.sohu.com
 ## > Spotify-ads
 DOMAIN-SUFFIX,adeventtracker.spotify.com
 DOMAIN-SUFFIX,adstudio-assets.scdn.co
@@ -4476,6 +4678,17 @@ DOMAIN-SUFFIX,convsgmp.taboola.com
 DOMAIN-SUFFIX,opps.taboola.com
 DOMAIN-SUFFIX,wf.taboola.com
 DOMAIN-SUFFIX,cdn.taboola.com.cn
+## > TCL-ads
+DOMAIN-SUFFIX,ads-api-o.api.leiniao.com
+DOMAIN-SUFFIX,ads-api-t.my7v.com
+DOMAIN-SUFFIX,ads-o.res.leiniao.com
+DOMAIN-SUFFIX,ads-uo.api.leiniao.com
+DOMAIN-SUFFIX,ads-ut.api.leiniao.com
+DOMAIN-SUFFIX,ads.api.my7v.com
+DOMAIN-SUFFIX,euads-o.api.leiniao.com
+DOMAIN-SUFFIX,hwads-t.api.my7v.com
+DOMAIN-SUFFIX,isms-o.api.my7v.com
+DOMAIN-SUFFIX,testads.api.my7v.com
 ## > 少数派-ads
 DOMAIN-SUFFIX,ssp.api.tappx.com
 ## > SoundCloud-ads
@@ -4886,6 +5099,28 @@ DOMAIN-SUFFIX,moren-1252794300.file.myqcloud.com
 DOMAIN-SUFFIX,redpaper-10006092.cos.myqcloud.com
 DOMAIN-SUFFIX,cndjs-1251973891.coshk.myqcloud.com
 DOMAIN-SUFFIX,ggtp-1255424916.cos.ap-chengdu.myqcloud.com
+DOMAIN-SUFFIX,ad.browser.qq.com
+DOMAIN-SUFFIX,ad.weixin.qq.com
+DOMAIN-SUFFIX,adnet.qq.com
+DOMAIN-SUFFIX,badjs.weixinbridge.com
+DOMAIN-SUFFIX,beacon.cdn.qq.com
+DOMAIN-SUFFIX,beacon.qq.com
+DOMAIN-SUFFIX,beaconcdn.qq.com
+DOMAIN-SUFFIX,btrace.qq.com
+DOMAIN-SUFFIX,e.qq.com
+DOMAIN-SUFFIX,gdt.qq.com
+DOMAIN-SUFFIX,gdtimg.com
+DOMAIN-SUFFIX,hq-tracking.qq.com
+DOMAIN-SUFFIX,htrace.wetvinfo.com
+DOMAIN-SUFFIX,mdt.qq.com
+DOMAIN-SUFFIX,pingjs.qq.com
+DOMAIN-SUFFIX,push.qq.com
+DOMAIN-SUFFIX,report.qqweb.qq.com
+DOMAIN-SUFFIX,report.tencentmusic.com
+DOMAIN-SUFFIX,rmonitor.qq.com
+DOMAIN-SUFFIX,tencentads.com
+DOMAIN-SUFFIX,tmeadcomm.y.qq.com
+DOMAIN-SUFFIX,tpstelemetry.tencent.com
 ## > Tumblr-ads
 DOMAIN-SUFFIX,31.media.tumblr.com
 DOMAIN-SUFFIX,92x.tumblr.com
@@ -5175,79 +5410,6 @@ DOMAIN-SUFFIX,im.aol.de
 DOMAIN-SUFFIX,mads.aol.com
 DOMAIN-SUFFIX,cdn.komentary.aol.com
 DOMAIN-SUFFIX,ads-trk.vidible.tv
-DOMAIN-SUFFIX,ads.yahoo.com
-DOMAIN-SUFFIX,adspecs.yahoo.com
-DOMAIN-SUFFIX,advertising.yahoo.com
-DOMAIN-SUFFIX,admarketing.yahoo.net
-DOMAIN-SUFFIX,ads.auctions.yahoo.com
-DOMAIN-SUFFIX,ads.finance.yahoo.com
-DOMAIN-SUFFIX,ads.yahoo.de
-DOMAIN-SUFFIX,adss.yahoo.com
-DOMAIN-SUFFIX,gemini.yahoo.com
-DOMAIN-SUFFIX,analytics.query.yahoo.com
-DOMAIN-SUFFIX,locdrop.query.yahoo.com
-DOMAIN-SUFFIX,onepush.query.yahoo.com
-DOMAIN-SUFFIX,aliunion.cn.yahoo.com
-DOMAIN-SUFFIX,cm.p4p.cn.yahoo.com
-DOMAIN-SUFFIX,beap-bc.yahoo.com
-DOMAIN-SUFFIX,clicks.beap.bc.yahoo.com
-DOMAIN-SUFFIX,comet.yahoo.com
-DOMAIN-SUFFIX,doubleplay-conf-yql.media.yahoo.com
-DOMAIN-SUFFIX,geo.yahoo.com
-DOMAIN-SUFFIX,iframe.travel.yahoo.com
-DOMAIN-SUFFIX,js-apac-ss.ysm.yahoo.com
-DOMAIN-SUFFIX,m.yap.yahoo.com
-DOMAIN-SUFFIX,marketingsolutions.yahoo.com
-DOMAIN-SUFFIX,p3p.yahoo.com
-DOMAIN-SUFFIX,pr.ybp.yahoo.com
-DOMAIN-SUFFIX,pr-bh.ybp.yahoo.com
-DOMAIN-SUFFIX,themis.yahoo.com
-DOMAIN-SUFFIX,us.adserver.yahoo.com
-DOMAIN-SUFFIX,ws.progrss.yahoo.com
-DOMAIN-SUFFIX,ysm.yahoo.com
-DOMAIN-SUFFIX,adserver.yahoo.com
-DOMAIN-SUFFIX,analytics.yahoo.com
-DOMAIN-SUFFIX,bats.video.yahoo.com
-DOMAIN-SUFFIX,cookiex.ngd.yahoo.com
-DOMAIN-SUFFIX,ganon.yahoo.com
-DOMAIN-SUFFIX,lh.secure.yahoo.com
-DOMAIN-SUFFIX,nol.yahoo.com
-DOMAIN-SUFFIX,pclick.europe.yahoo.com
-DOMAIN-SUFFIX,pclick.internal.yahoo.com
-DOMAIN-SUFFIX,pclick.yahoo.com
-DOMAIN-SUFFIX,visit.webhosting.yahoo.com
-DOMAIN-SUFFIX,richmedia.yahoo.com
-DOMAIN-SUFFIX,tw.rd.yahoo.com
-DOMAIN-SUFFIX,votes.buzz.yahoo.com
-DOMAIN-SUFFIX,fc.yahoo.com
-DOMAIN-SUFFIX,yap.yahoo.com
-DOMAIN-SUFFIX,onemobile.yahoo.com
-DOMAIN-SUFFIX,partnerads.ysm.yahoo.com
-DOMAIN-SUFFIX,ybp.yahoo.com
-DOMAIN-SUFFIX,yql.yahoo.com
-DOMAIN-SUFFIX,data.mail.yahoo.com
-DOMAIN-SUFFIX,na.ads.yahoo.com
-DOMAIN-SUFFIX,opus.analytics.yahoo.com
-DOMAIN-SUFFIX,sp.analytics.yahoo.com
-DOMAIN-SUFFIX,udc.yahoo.com
-DOMAIN-SUFFIX,udcm.yahoo.com
-DOMAIN-SUFFIX,log.fc.yahoo.com
-DOMAIN-SUFFIX,yads.yahoo.co.jp
-DOMAIN-SUFFIX,ard.yahoo.co.jp
-DOMAIN-SUFFIX,bc.geocities.yahoo.co.jp
-DOMAIN-SUFFIX,im.ov.yahoo.co.jp
-DOMAIN-SUFFIX,rd.ane.yahoo.co.jp
-DOMAIN-SUFFIX,yeas.yahoo.co.jp
-DOMAIN-SUFFIX,pvtag.yahoo.co.jp
-DOMAIN-SUFFIX,yjtag.yahoo.co.jp
-DOMAIN-SUFFIX,rdsig.yahoo.co.jp
-DOMAIN-SUFFIX,ane.yahoo.co.jp
-DOMAIN-SUFFIX,logql.yahoo.co.jp
-DOMAIN-SUFFIX,w.homes.yahoo.net
-DOMAIN-SUFFIX,edgecast-vod.yahoo.net
-DOMAIN-SUFFIX,wc.yahoodns.net
-DOMAIN-SUFFIX,geo.yanoo.com
-DOMAIN-SUFFIX,adtech.yahooinc.com
 DOMAIN-SUFFIX,ad.wretch.cc
 DOMAIN-SUFFIX,ad.flurry.com
 DOMAIN-SUFFIX,adlog.flurry.com
@@ -5332,6 +5494,16 @@ DOMAIN-SUFFIX,miui.hftaili.com
 DOMAIN-SUFFIX,tf.hftaili.com
 DOMAIN-SUFFIX,v2.fm.n.duokanbox.com
 DOMAIN-SUFFIX,misc.in.duokanbox.com
+DOMAIN-SUFFIX,ad.mi.com
+DOMAIN-SUFFIX,ad1.xiaomi.com
+DOMAIN-SUFFIX,data.mistat.intl.xiaomi.com
+DOMAIN-SUFFIX,logupdate.avlyun.sec.miui.com
+DOMAIN-SUFFIX,sentry.d.mi.com
+DOMAIN-SUFFIX,sentry.d.xiaomi.net
+DOMAIN-SUFFIX,stats.music.xiaomi.com
+DOMAIN-SUFFIX,tjqonline.cn
+DOMAIN-SUFFIX,tracker.ai.xiaomi.com
+DOMAIN-SUFFIX,tracker.xiaomixiaoai.com
 ## > 新浪-ads
 DOMAIN-SUFFIX,2016.sina.cn
 DOMAIN-SUFFIX,adimg.mobile.sina.cn
@@ -5476,6 +5648,9 @@ DOMAIN-SUFFIX,tjs.sjs.sinajs.cn
 DOMAIN-SUFFIX,imrworldwide.com
 DOMAIN-SUFFIX,log.weico.cc
 DOMAIN-SUFFIX,mobileads.dx.cn
+DOMAIN-SUFFIX,beacon.sina.com.cn
+DOMAIN-SUFFIX,log2.sina.cn
+DOMAIN-SUFFIX,sbeacon.sina.com.cn
 ## > StreamPlay-ads
 DOMAIN-SUFFIX,fentent.stre4mplay.one
 DOMAIN-SUFFIX,fentent.streampiay.fun
@@ -5645,6 +5820,84 @@ DOMAIN-SUFFIX,t-ads.xiaohongshu.com
 DOMAIN-SUFFIX,ads-img-qc.xhscdn.com
 DOMAIN-SUFFIX,ads-video-al.xhscdn.com
 DOMAIN-SUFFIX,ads-video-qc.xhscdn.com
+## > Xhamster-ads
+DOMAIN-SUFFIX,collector.xhamster.com
+## > Yahoo-ads
+DOMAIN-SUFFIX,ads.yahoo.com
+DOMAIN-SUFFIX,adspecs.yahoo.com
+DOMAIN-SUFFIX,advertising.yahoo.com
+DOMAIN-SUFFIX,admarketing.yahoo.net
+DOMAIN-SUFFIX,ads.auctions.yahoo.com
+DOMAIN-SUFFIX,ads.finance.yahoo.com
+DOMAIN-SUFFIX,ads.yahoo.de
+DOMAIN-SUFFIX,adss.yahoo.com
+DOMAIN-SUFFIX,gemini.yahoo.com
+DOMAIN-SUFFIX,analytics.query.yahoo.com
+DOMAIN-SUFFIX,locdrop.query.yahoo.com
+DOMAIN-SUFFIX,onepush.query.yahoo.com
+DOMAIN-SUFFIX,aliunion.cn.yahoo.com
+DOMAIN-SUFFIX,cm.p4p.cn.yahoo.com
+DOMAIN-SUFFIX,beap-bc.yahoo.com
+DOMAIN-SUFFIX,clicks.beap.bc.yahoo.com
+DOMAIN-SUFFIX,comet.yahoo.com
+DOMAIN-SUFFIX,doubleplay-conf-yql.media.yahoo.com
+DOMAIN-SUFFIX,geo.yahoo.com
+DOMAIN-SUFFIX,iframe.travel.yahoo.com
+DOMAIN-SUFFIX,js-apac-ss.ysm.yahoo.com
+DOMAIN-SUFFIX,m.yap.yahoo.com
+DOMAIN-SUFFIX,marketingsolutions.yahoo.com
+DOMAIN-SUFFIX,p3p.yahoo.com
+DOMAIN-SUFFIX,pr.ybp.yahoo.com
+DOMAIN-SUFFIX,pr-bh.ybp.yahoo.com
+DOMAIN-SUFFIX,themis.yahoo.com
+DOMAIN-SUFFIX,us.adserver.yahoo.com
+DOMAIN-SUFFIX,ws.progrss.yahoo.com
+DOMAIN-SUFFIX,ysm.yahoo.com
+DOMAIN-SUFFIX,adserver.yahoo.com
+DOMAIN-SUFFIX,analytics.yahoo.com
+DOMAIN-SUFFIX,bats.video.yahoo.com
+DOMAIN-SUFFIX,cookiex.ngd.yahoo.com
+DOMAIN-SUFFIX,ganon.yahoo.com
+DOMAIN-SUFFIX,lh.secure.yahoo.com
+DOMAIN-SUFFIX,nol.yahoo.com
+DOMAIN-SUFFIX,pclick.europe.yahoo.com
+DOMAIN-SUFFIX,pclick.internal.yahoo.com
+DOMAIN-SUFFIX,pclick.yahoo.com
+DOMAIN-SUFFIX,visit.webhosting.yahoo.com
+DOMAIN-SUFFIX,richmedia.yahoo.com
+DOMAIN-SUFFIX,tw.rd.yahoo.com
+DOMAIN-SUFFIX,votes.buzz.yahoo.com
+DOMAIN-SUFFIX,fc.yahoo.com
+DOMAIN-SUFFIX,yap.yahoo.com
+DOMAIN-SUFFIX,onemobile.yahoo.com
+DOMAIN-SUFFIX,partnerads.ysm.yahoo.com
+DOMAIN-SUFFIX,ybp.yahoo.com
+DOMAIN-SUFFIX,yql.yahoo.com
+DOMAIN-SUFFIX,data.mail.yahoo.com
+DOMAIN-SUFFIX,na.ads.yahoo.com
+DOMAIN-SUFFIX,opus.analytics.yahoo.com
+DOMAIN-SUFFIX,sp.analytics.yahoo.com
+DOMAIN-SUFFIX,udc.yahoo.com
+DOMAIN-SUFFIX,udcm.yahoo.com
+DOMAIN-SUFFIX,log.fc.yahoo.com
+DOMAIN-SUFFIX,yads.yahoo.co.jp
+DOMAIN-SUFFIX,ard.yahoo.co.jp
+DOMAIN-SUFFIX,bc.geocities.yahoo.co.jp
+DOMAIN-SUFFIX,im.ov.yahoo.co.jp
+DOMAIN-SUFFIX,rd.ane.yahoo.co.jp
+DOMAIN-SUFFIX,yeas.yahoo.co.jp
+DOMAIN-SUFFIX,pvtag.yahoo.co.jp
+DOMAIN-SUFFIX,yjtag.yahoo.co.jp
+DOMAIN-SUFFIX,rdsig.yahoo.co.jp
+DOMAIN-SUFFIX,ane.yahoo.co.jp
+DOMAIN-SUFFIX,logql.yahoo.co.jp
+DOMAIN-SUFFIX,w.homes.yahoo.net
+DOMAIN-SUFFIX,edgecast-vod.yahoo.net
+DOMAIN-SUFFIX,wc.yahoodns.net
+DOMAIN-SUFFIX,geo.yanoo.com
+DOMAIN-SUFFIX,adtech.yahooinc.com
+DOMAIN-SUFFIX,c2shb.pubgw.yahoo.com
+DOMAIN-SUFFIX,hb.yahoo.net
 ## > Yandex-ads
 DOMAIN-SUFFIX,extmaps-api.yandex.net
 DOMAIN-SUFFIX,offerwall.yandex.net
@@ -5653,6 +5906,43 @@ DOMAIN-SUFFIX,adfstat.yandex.ru
 DOMAIN-SUFFIX,advertising.yandex.ru
 DOMAIN-SUFFIX,appmetrica.yandex.ru
 DOMAIN-SUFFIX,metrika.yandex.ru
+DOMAIN-SUFFIX,adfox.ru
+DOMAIN-SUFFIX,admetrica.ru
+DOMAIN-SUFFIX,ads.yandex
+DOMAIN-SUFFIX,ads.yandex.ru
+DOMAIN-SUFFIX,adv.yandex.com
+DOMAIN-SUFFIX,adv.yandex.ru
+DOMAIN-SUFFIX,an.yandex.ru
+DOMAIN-SUFFIX,appmetrica.yandex.com
+DOMAIN-SUFFIX,appmetrica.yandex.net
+DOMAIN-SUFFIX,appmetrica.yango.com
+DOMAIN-SUFFIX,bs.yandex.ru
+DOMAIN-SUFFIX,clck.yandex.ru
+DOMAIN-SUFFIX,counter.yandex.ru
+DOMAIN-SUFFIX,mc.yandex.ru
+DOMAIN-SUFFIX,metrika.yandex.com
+DOMAIN-SUFFIX,metrika.yandex.net
+DOMAIN-SUFFIX,webvisor.com
+DOMAIN-SUFFIX,webvisor.org
+DOMAIN-SUFFIX,yads.tech
+DOMAIN-SUFFIX,yandex-metrica.ru
+DOMAIN-SUFFIX,yandexmetrica.com
+DOMAIN-SUFFIX,yango-ads.com
+DOMAIN,ads.yandex.com
+DOMAIN,ads.yango.com
+DOMAIN,adsdk.yandex.ru
+DOMAIN,amc.yandex.ru
+DOMAIN,analytics.mobile.yandex.net
+DOMAIN,clck.yandex.com
+DOMAIN,clck.yandex.net
+DOMAIN,clck.yango.com
+DOMAIN,informer.yandex.ru
+DOMAIN,log.strm.yandex.ru
+DOMAIN,mc.yandex.com
+DOMAIN,mc.yandex.net
+DOMAIN,mc.yango.com
+DOMAIN,pixel.yandex.com
+DOMAIN,report.ap.yandex-net.ru
 ## > 优酷 & 土豆 - ads
 DOMAIN-SUFFIX,a-dxk.play.api.3g.youku.com
 DOMAIN-SUFFIX,actives.youku.com
@@ -5785,6 +6075,7 @@ DOMAIN-SUFFIX,sugar.zhihu.com
 DOMAIN-SUFFIX,zhstatic.zhihu.com
 DOMAIN-SUFFIX,zhihu-analytics.zhihu.com
 DOMAIN-SUFFIX,zhihu-web-analytics.zhihu.com
+DOMAIN-SUFFIX,crash2.zhihu.com
 ## > 中关村-ads
 DOMAIN-SUFFIX,apppv.zol.com.cn
 DOMAIN-SUFFIX,cpro.zol.com.cn
@@ -13593,7 +13884,6 @@ DOMAIN-SUFFIX,c1.czcol.cn
 DOMAIN-SUFFIX,c1sf9.top
 DOMAIN-SUFFIX,c24c966867.com
 DOMAIN-SUFFIX,c2aef8ab51.com
-DOMAIN-SUFFIX,c2shb.pubgw.yahoo.com
 DOMAIN-SUFFIX,c3s.bionestraff.pro
 DOMAIN-SUFFIX,c43a3cd8f99413891.com
 DOMAIN-SUFFIX,c44wergiu87heghoconutdx.com
@@ -24753,7 +25043,6 @@ DOMAIN-SUFFIX,hazicu.hothomefuck.com
 DOMAIN-SUFFIX,hazoopso.net
 DOMAIN-SUFFIX,hazymarvellous.com
 DOMAIN-SUFFIX,hb-247.com
-DOMAIN-SUFFIX,hb.yahoo.net
 DOMAIN-SUFFIX,hb8a.top
 DOMAIN-SUFFIX,hb94dnbe.de
 DOMAIN-SUFFIX,hbbvykwoiqhjpah.xyz

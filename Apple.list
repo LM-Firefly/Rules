@@ -185,9 +185,10 @@ DOMAIN-SUFFIX,myicloud.net
 DOMAIN-SUFFIX,mylcloud.net
 DOMAIN-SUFFIX,www-cdn.icloud.com.akadns.net
 DOMAIN-SUFFIX,wwwicloud.com
-# >> iCloud Private Relay
+## >> iCloud Private Relay
 DOMAIN-SUFFIX,mask-h2.icloud.com
 DOMAIN-SUFFIX,mask.icloud.com
+DOMAIN-SUFFIX,icloud-content.com.cn
 ## >> iTunes
 DOMAIN-SUFFIX,12diasdepresentesdeitunes.com
 DOMAIN-SUFFIX,12diasderegalosdeitunes.cl
@@ -1249,6 +1250,7 @@ DOMAIN-SUFFIX,wholesaleonlinemart.com
 DOMAIN-SUFFIX,worldcoinpay.com
 DOMAIN-SUFFIX,yourmonsterbeats.com
 DOMAIN-SUFFIX,beatselectronicsllc.tt.omtrdc.net
+DOMAIN-SUFFIX,beatsbydre.com.cn
 ## >> All .apple domains
 DOMAIN-SUFFIX,apple
 DOMAIN-SUFFIX,apple.ae

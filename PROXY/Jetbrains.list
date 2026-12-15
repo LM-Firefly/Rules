@@ -10,8 +10,18 @@ DOMAIN-SUFFIX,jetbrains.space
 DOMAIN-SUFFIX,jetbrains.team
 DOMAIN-SUFFIX,kotlinconf.com
 DOMAIN-SUFFIX,kotlinlang.org
-# >> JetBrains AI
+## >> JetBrains AI
 DOMAIN-SUFFIX,grazie.ai
 DOMAIN-SUFFIX,grazie.aws.intellij.net
 DOMAIN-SUFFIX,jetbrains.ai
 DOMAIN-SUFFIX,jetbrains.io
+DOMAIN-SUFFIX,jb.gg
+DOMAIN-SUFFIX,jetbrains.cloud
+DOMAIN-SUFFIX,jetbrains.com.cn
+DOMAIN-SUFFIX,jetbrains.dev
+DOMAIN-SUFFIX,jetbrains.ru
+DOMAIN-SUFFIX,kotl.in
+DOMAIN-SUFFIX,ktor.io
+DOMAIN-SUFFIX,myjetbrains.com
+DOMAIN-SUFFIX,talkingkotlin.com
+DOMAIN-SUFFIX,youtrack.cloud

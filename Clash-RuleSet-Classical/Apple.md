@@ -30,6 +30,8 @@
 
   - ## WebKit
 
+  - ## Other
+
 - # [AppleFirmware](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Apple/AppleFirmware.yaml)
 
   - ## Apple ID
@@ -41,6 +43,8 @@
   - ## App Store
 
   - ## iCloud
+
+  - ## iCloud Private Relay
 
   - ## iTunes
 

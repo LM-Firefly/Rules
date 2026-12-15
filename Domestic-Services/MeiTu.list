@@ -120,3 +120,9 @@ DOMAIN-SUFFIX,meituyun.com
 DOMAIN-SUFFIX,meituyun.com.cn
 IP-CIDR,110.80.1.218/32,no-resolve
 IP-CIDR,183.251.100.251/32,no-resolve
+DOMAIN-SUFFIX,designkit.cn
+DOMAIN-SUFFIX,kaipai.com
+DOMAIN-SUFFIX,roboneo.com
+DOMAIN-SUFFIX,whee.com
+DOMAIN-SUFFIX,wink.cn
+DOMAIN-SUFFIX,zcool.com.cn

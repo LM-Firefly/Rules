@@ -20,3 +20,9 @@ DOMAIN-SUFFIX,spotifyforbrands.com
 DOMAIN-SUFFIX,spotifyjobs.com
 DOMAIN-KEYWORD,-spotify-com
 IP-CIDR,35.186.224.47/32,no-resolve
+DOMAIN-SUFFIX,lifeatspotify.com
+DOMAIN-SUFFIX,spotify.link
+DOMAIN-SUFFIX,spotifyforvendors.com
+DOMAIN-SUFFIX,tospotify.com
+DOMAIN,cdn-spotify-experiments.conductrics.com
+DOMAIN,spotify.map.fastlylb.net

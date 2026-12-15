@@ -850,12 +850,12 @@ DOMAIN-SUFFIX,ydvip00at.com
 DOMAIN-SUFFIX,yunduncc.com
 DOMAIN-SUFFIX,yunqi.org
 DOMAIN-SUFFIX,zhinvnetwork.com
-# >> 阿里SCDN平台
+## >> 阿里SCDN平台
 DOMAIN-SUFFIX,scdnnub6.com
 DOMAIN-SUFFIX,scdnqjg9.com
 DOMAIN-SUFFIX,scdnqkxi.com
 DOMAIN-SUFFIX,scdnqo8s.com
-# >> 阿里云云层
+## >> 阿里云云层
 DOMAIN-SUFFIX,alicloudddos.com
 DOMAIN-SUFFIX,alicloudlayer.com
 DOMAIN-SUFFIX,alicloudsec.com
@@ -869,7 +869,7 @@ DOMAIN-SUFFIX,aliyungf.com
 DOMAIN-SUFFIX,aliyunwaf.com
 DOMAIN-SUFFIX,yundunddos.com
 DOMAIN-SUFFIX,yundunwaf.com
-# >> 橙盾
+## >> 橙盾
 DOMAIN-SUFFIX,xtianlang.com
 DOMAIN-SUFFIX,taji-ai.com
 DOMAIN-SUFFIX,oshield.com
@@ -884,7 +884,7 @@ DOMAIN-SUFFIX,cs-eval.com
 DOMAIN-SUFFIX,alibabastars.com
 DOMAIN-SUFFIX,alibabachengdun.net
 DOMAIN-SUFFIX,alibabachengdun.com
-# >> 万网
+## >> 万网
 DOMAIN-SUFFIX,hichina.cn
 DOMAIN-SUFFIX,hichina.com.cn
 DOMAIN-SUFFIX,hichina.net
@@ -900,7 +900,7 @@ DOMAIN-SUFFIX,万网.cn
 DOMAIN-SUFFIX,万网.中国
 DOMAIN-SUFFIX,中国万网.cn
 DOMAIN-SUFFIX,中国万网.中国
-# >> AlibabaCloud
+## >> AlibabaCloud
 DOMAIN-SUFFIX,alibabacloud.co.in
 DOMAIN-SUFFIX,alibabacloud.com
 DOMAIN-SUFFIX,alibabacloud.com.au
@@ -1015,7 +1015,7 @@ DOMAIN-SUFFIX,wuxianhaibao.com
 DOMAIN-SUFFIX,yitao.com
 DOMAIN-SUFFIX,ztcexam.com
 DOMAIN-SUFFIX,zuodao.com
-# >> 淘必中
+## >> 淘必中
 DOMAIN-SUFFIX,aamyoe.com
 DOMAIN-SUFFIX,adhimalayandi.com
 DOMAIN-SUFFIX,ajhimalayanqf.com
@@ -1184,6 +1184,65 @@ DOMAIN-SUFFIX,wirlesshare.com
 DOMAIN-SUFFIX,xdrcftv.com
 DOMAIN-SUFFIX,yukhj.com
 DOMAIN-SUFFIX,zmnxbc.com
+DOMAIN-SUFFIX,11222.cn
+DOMAIN-SUFFIX,56xiniao.com
+DOMAIN-SUFFIX,88cha.com
+DOMAIN-SUFFIX,acloudrender.com
+DOMAIN-SUFFIX,ae-rus.net
+DOMAIN-SUFFIX,aedns.ru
+DOMAIN-SUFFIX,aeplatform.ru
+DOMAIN-SUFFIX,aestatic.net
+DOMAIN-SUFFIX,ali-health.com
+DOMAIN-SUFFIX,alibabacloudsso.com
+DOMAIN-SUFFIX,alibabafonts.com
+DOMAIN-SUFFIX,alibabafoundation.com
+DOMAIN-SUFFIX,alibabapictures.com
+DOMAIN-SUFFIX,aliexpress-media.com
+DOMAIN-SUFFIX,aligames.com
+DOMAIN-SUFFIX,alihealth.cn
+DOMAIN-SUFFIX,alihive.com
+DOMAIN-SUFFIX,aliyundrive.cloud
+DOMAIN-SUFFIX,aliyunfile.com
+DOMAIN-SUFFIX,amap.net
+DOMAIN-SUFFIX,cueme.cn
+DOMAIN-SUFFIX,danniao.com
+DOMAIN-SUFFIX,dianwoda.cn
+DOMAIN-SUFFIX,dianwoda.com
+DOMAIN-SUFFIX,dingstore.cn
+DOMAIN-SUFFIX,dingtalkcloud.com
+DOMAIN-SUFFIX,doservice.com
+DOMAIN-SUFFIX,duanqu.com
+DOMAIN-SUFFIX,fcapp.run
+DOMAIN-SUFFIX,fengniaojipei.net
+DOMAIN-SUFFIX,freshippo.com
+DOMAIN-SUFFIX,goofish.com
+DOMAIN-SUFFIX,hmxs.cn
+DOMAIN-SUFFIX,hupan.com
+DOMAIN-SUFFIX,jiaoyimao.cn
+DOMAIN-SUFFIX,kaolacdn.com
+DOMAIN-SUFFIX,lingxigames.com
+DOMAIN-SUFFIX,lydaas.cn
+DOMAIN-SUFFIX,lydaas.com
+DOMAIN-SUFFIX,lydaas.com.cn
+DOMAIN-SUFFIX,lydaas.net
+DOMAIN-SUFFIX,lydass.cn
+DOMAIN-SUFFIX,lydass.com.cn
+DOMAIN-SUFFIX,lydass.net
+DOMAIN-SUFFIX,mappcloud.com
+DOMAIN-SUFFIX,mayibao.cn
+DOMAIN-SUFFIX,miaoya.cn
+DOMAIN-SUFFIX,pp.cn
+DOMAIN-SUFFIX,puata.info
+DOMAIN-SUFFIX,shejijia.com
+DOMAIN-SUFFIX,shujupie.com
+DOMAIN-SUFFIX,taobao.net
+DOMAIN-SUFFIX,taotian.com
+DOMAIN-SUFFIX,uc-engine.cn
+DOMAIN-SUFFIX,xixikf.cn
+DOMAIN-SUFFIX,youku.tv
+DOMAIN-SUFFIX,youkuhonor.com
+DOMAIN-SUFFIX,youkuplay.com
+DOMAIN-SUFFIX,ztna-dingtalk.com
 ## > Alibaba CIDR
 IP-CIDR,8.128.0.0/10,no-resolve
 IP-CIDR,8.208.0.0/12,no-resolve

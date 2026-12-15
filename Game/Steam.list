@@ -37,7 +37,7 @@ DOMAIN-SUFFIX,cdn-ali.content.steamchina.com
 DOMAIN-SUFFIX,st.dl.bscstorage.net
 DOMAIN-SUFFIX,st.dl.eccdnx.com
 DOMAIN-SUFFIX,st.dl.pinyuncloud.com
-## >>  edgecast Download CDN
+## >> edgecast Download CDN
 DOMAIN-SUFFIX,edge.steam-dns.top.comcast.net
 ## >> HIGHWINDS Download CDN
 DOMAIN-SUFFIX,f3b7q2p3.ssl.hwcdn.net
@@ -70,3 +70,12 @@ DOMAIN-SUFFIX,steam.cdn.webra.ru
 DOMAIN-KEYWORD,steamstore
 DOMAIN-KEYWORD,steamuserimages
 DOMAIN-KEYWORD,steambroadcast
+DOMAIN-SUFFIX,client-update.queniuqe.com
+DOMAIN-SUFFIX,dota2.com
+DOMAIN-SUFFIX,dota2.com.cn
+DOMAIN-SUFFIX,gstore.val.manlaxy.com
+DOMAIN-SUFFIX,steamchina.com
+DOMAIN-SUFFIX,steamconnecttest.com
+DOMAIN-SUFFIX,steamos.cloud
+DOMAIN-SUFFIX,valve.net
+DOMAIN,lv.queniujq.cn

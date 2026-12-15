@@ -1,5 +1,5 @@
 ## > App Activation
-# >> Adobe online activation domains
+## >> Adobe online activation domains
 DOMAIN-SUFFIX,3dns-1.adobe.com
 DOMAIN-SUFFIX,3dns-2.adobe.com
 DOMAIN-SUFFIX,3dns-3.adobe.com
@@ -139,13 +139,13 @@ DOMAIN-SUFFIX,wwis-dubc1-vip96.adobe.com
 DOMAIN-SUFFIX,wwis-dubc1-vip97.adobe.com
 DOMAIN-SUFFIX,wwis-dubc1-vip98.adobe.com
 DOMAIN-SUFFIX,wwis-dubc1-vip99.adobe.com
-# >> Autodesk
+## >> Autodesk
 DOMAIN,docs.autodesk.com
 DOMAIN,genuine-software2.autodesk.com
 DOMAIN,help.autodesk.com
 DOMAIN,ipm-aem.autodesk.com
 DOMAIN,update.delivery.autodesk.com
-# >> Ccleaner
+## >> Ccleaner
 DOMAIN,analytics.ff.avast.com
 DOMAIN,ip-info.ff.avast.com
 DOMAIN,ipm-provider.ff.avast.com
@@ -153,7 +153,7 @@ DOMAIN,shepherd.ff.avast.concc.avast.com
 DOMAIN,ncc.avast.com.edgesuite.net
 DOMAIN,ccleaner.com
 DOMAIN,license.piriform.com
-# >> Connectify
+## >> Connectify
 DOMAIN-SUFFIX,updates.connectify.me
 DOMAIN-SUFFIX,activate.connectify.me
 DOMAIN-SUFFIX,d1.connectify.me

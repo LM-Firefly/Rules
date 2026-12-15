@@ -1,4 +1,4 @@
-🎮 游戏服务
+Game
 
 - # [Blizzard](https://github.com/LM-Firefly/Rules/blob/master/Game/Blizzard.list)
 
@@ -76,6 +76,8 @@
 
   - ## XDS
 
+  - ## EA-Others
+
 - # [Epicgames](https://github.com/LM-Firefly/Rules/blob/master/Game/Epicgames.list)
 
 - # [Garena](https://github.com/LM-Firefly/Rules/blob/master/Game/Garena.list)
@@ -84,15 +86,21 @@
 
 - # [HoYoverse](https://github.com/LM-Firefly/Rules/blob/master/Game/HoYoverse.list)
 
-  - ## 原神
+  - ## 崩壞3
 
-  - ## 崩壞 3
-
-  - ## 星穹鐵道
+  - ## 短网址
 
   - ## HoYoLab
 
+  - ## 绝区零
+
   - ## n0va
+
+  - ## 未定事件簿
+
+  - ## 星穹鐵道
+
+  - ## 原神
 
 - # [Nintendo](https://github.com/LM-Firefly/Rules/blob/master/Game/Nintendo.list)
 
@@ -116,7 +124,7 @@
 
 - # [OP](https://github.com/LM-Firefly/Rules/blob/master/Game/OP.list)
 
-- # [Playstation](https://github.com/LM-Firefly/Rules/blob/master/Game/PlayStation.list)
+- # [PlayStation](https://github.com/LM-Firefly/Rules/blob/master/Game/PlayStation.list)
 
 - # [Purikonejp](https://github.com/LM-Firefly/Rules/blob/master/Game/Purikonejp.list)
 
@@ -131,6 +139,32 @@
 - # [Rockstar](https://github.com/LM-Firefly/Rules/blob/master/Game/Rockstar.list)
 
 - # [Steam](https://github.com/LM-Firefly/Rules/blob/master/Game/Steam.list)
+
+  - ## Akamai Download CDN
+
+  - ## 阿里云 Download CDN
+
+  - ## 白山云 Download CDN
+
+  - ## edgecast Download CDN
+
+  - ## HIGHWINDS Download CDN
+
+  - ## 华为云 Download CDN
+
+  - ## internode Download CDN
+
+  - ## 金山云 Download CDN
+
+  - ## orcon Download CDN
+
+  - ## 腾讯云 Download CDN
+
+  - ## 完美 Download CDN
+
+  - ## 网宿 Download CDN
+
+  - ## webra Download CDN
 
 - # [UBI](https://github.com/LM-Firefly/Rules/blob/master/Game/UBI.list)
 

@@ -2,6 +2,8 @@
 
 - # [AbemaTV](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/AbemaTV.yaml)
 
+  - ## Abema TV CDN FQDN
+
 - # [AFP](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/AFP.yaml)
 
 - # [All4](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/All4.yaml)
@@ -12,13 +14,25 @@
 
 - # [AppleMedia](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Apple/AppleMedia.yaml)
 
-- # [ATTWatchTV](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/ATTWatchTV.yaml)
+  - ## Apple Music
+
+  - ## Apple News
+
+  - ## Apple TV
+
+  - ## iBook
+
+  - ## iPhoto
+
+  - ## iMovie
+
+- # [AT&TWatchTV](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/ATTWatchTV.yaml)
 
 - # [Bahamut](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/Bahamut.yaml)
 
 - # [BBC](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/BBC.yaml)
 
-- # [哔哩哔哩 港澳台番剧](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/BiliBiliHMT.yaml)
+- # [BiliBiliHMT 哔哩哔哩 港澳台番剧](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/BiliBiliHMT.yaml)
 
 - # [BoXun](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/BoXun.yaml)
 
@@ -26,15 +40,17 @@
 
 - # [CBS](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/CBS.yaml)
 
+  - ## CBS Radio
+
   - ## Paramount
 
   - ## Pluto TV
 
-- # [CNBC](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/CNBC.yaml)
+  - ## ShowTime
 
 - # [CNN](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/CNN.yaml)
 
-- # [CWSeed](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/CWSeed.yaml)
+- # [CW Seed](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/CWSeed.yaml)
 
 - # [Dailymotion](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/Dailymotion.yaml)
 
@@ -42,21 +58,25 @@
 
 - # [Deezer](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/Deezer.yaml)
 
-- # [DiscoveryPlus](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/DiscoveryPlus.yaml)
+- # [Discovery Plus](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/DiscoveryPlus.yaml)
 
 - # [Disney](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/Disney.yaml)
 
   - ## ABC
 
+  - ## Bamtech
+
+  - ## Disneyland
+
   - ## Espn
+
+  - ## Hotstar
 
   - ## Marvel
 
   - ## Nationalgeographic
 
 - # [E-Hentai Gallery](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/EHGallery.yaml)
-
-- # [EncoreTVB](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/EncoreTVB.yaml)
 
 - # [Fox](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/Fox.yaml)
 
@@ -68,11 +88,19 @@
 
 - # [FuboTV](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/FuboTV.yaml)
 
-- # [HBO NOW & HBO GO HKG](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/HBO.yaml)
+- # [HamiVideo](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/HamiVideo.yaml)
+
+- # [HBO GO HKG & HBO MAX](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/HBO.yaml)
+
+  - ## HBO Asia
+
+  - ## HBO NOW
 
 - # [Huffpost](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/Huffpost.yaml)
 
 - # [Hulu](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/Hulu.yaml)
+
+  - ## HuluJapan
 
 - # [华文电视](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/HWTV.yaml)
 
@@ -108,7 +136,31 @@
 
 - # [Naver TV](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/NaverTV.yaml)
 
+- # [NBC](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/NBC.yaml)
+
+  - ## BravoTV
+
+  - ## CNBC
+
+  - ## EL Universo
+
+  - ## E!
+
+  - ## MSNBC
+
+  - ## Oxygen
+
+  - ## PeacockTV
+
+  - ## SYFY
+
+  - ## Telemundo
+
+  - ## Universalkids
+
 - # [Netflix](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/Netflix.yaml)
+
+  - ## DNS test
 
 - # [Niconico](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/Niconico.yaml)
 
@@ -144,11 +196,17 @@
 
 - # [TikTok](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/TikTok.yaml)
 
-- # [Vidol TV](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/VidolTV.yaml)
+  - ## CapCut
 
 - # [TVB](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/TVB.yaml)
 
+  - ## EncoreTVB
+
   - ## MyTV SUPER
+
+- # [TVER](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/TVER.yaml)
+
+- # [Vidol TV](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/VidolTV.yaml)
 
 - # [Viki](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/Viki.yaml)
 
@@ -164,6 +222,6 @@
 
 - # [Voxmedia](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/Voxmedia.yaml)
 
-- # [Youtube](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/YouTube.yaml)
+- # [YouTube](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/YouTube.yaml)
 
 - # [ZeeTV](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Global-Services/ZeeTV.yaml)

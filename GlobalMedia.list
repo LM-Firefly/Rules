@@ -24,6 +24,7 @@ DOMAIN-SUFFIX,ds-linear-abematv.akamaized.net
 DOMAIN-SUFFIX,ds-vod-abematv.akamaized.net
 DOMAIN-SUFFIX,linear-abematv.akamaized.net
 DOMAIN-SUFFIX,vod-abematv.akamaized.net
+DOMAIN-SUFFIX,abematv.co.jp
 ## > AFP
 DOMAIN-SUFFIX,afp.com
 DOMAIN-SUFFIX,afpforum.com
@@ -169,6 +170,8 @@ DOMAIN,vod-thumb-ww-live.bbcfmt.s.llnwi.net
 DOMAIN,vs-cmaf-push-uk-live.akamaized.net
 DOMAIN-KEYWORD,bbcfmt
 DOMAIN-KEYWORD,uk-live
+DOMAIN-SUFFIX,bbc-reporting-api.app
+DOMAIN-SUFFIX,bbc.mp-pxcdn.com
 ## > BiliBiliHMT 哔哩哔哩 港澳台番剧
 PROCESS-NAME,com.bilibili.app.in
 PROCESS-NAME,tv.danmaku.bili
@@ -199,6 +202,8 @@ DOMAIN-SUFFIX,bowenpress.com
 ## > CableTV
 DOMAIN-SUFFIX,cabletv.com.hk
 DOMAIN-SUFFIX,i-cable.com
+DOMAIN-SUFFIX,hkopentv.com
+DOMAIN-SUFFIX,hoy.tv
 ## > CBS
 DOMAIN-SUFFIX,cbs
 DOMAIN-SUFFIX,cbs.com
@@ -249,6 +254,9 @@ DOMAIN-SUFFIX,cnn.it
 DOMAIN-SUFFIX,cnnarabic.com
 DOMAIN-SUFFIX,cnnlabs.com
 DOMAIN-SUFFIX,cnnmoney.ch
+DOMAIN-SUFFIX,cnnmoney.com
+DOMAIN-SUFFIX,cnnmoneystream.com
+DOMAIN-SUFFIX,cnnpolitics.com
 ## > CW Seed
 PROCESS-NAME,com.cw.fullepisodes.android
 PROCESS-NAME,com.cw.seed.android
@@ -288,6 +296,9 @@ DOMAIN-SUFFIX,sentry.io
 DOMAIN,d151l6v8er5bdm.cloudfront.net
 DOMAIN,d1sgwhnao7452x.cloudfront.net
 DOMAIN-KEYWORD,voddazn
+DOMAIN-SUFFIX,daznfeeds.com
+DOMAIN-SUFFIX,daznplayer.com
+DOMAIN-SUFFIX,daznservices.com
 ## > Deezer
 DOMAIN-SUFFIX,deezer.com
 DOMAIN-SUFFIX,dzcdn.net
@@ -488,6 +499,23 @@ DOMAIN-SUFFIX,natgeomaps.com
 DOMAIN-SUFFIX,nationalgeographic.com
 DOMAIN-SUFFIX,nationalgeographicpartners.com
 DOMAIN-SUFFIX,ngeo.com
+DOMAIN-SUFFIX,20thcenturystudios.com
+DOMAIN-SUFFIX,bamtech.net
+DOMAIN-SUFFIX,detpress.com
+DOMAIN-SUFFIX,disneyaccount.com
+DOMAIN-SUFFIX,disneyanimation.com
+DOMAIN-SUFFIX,freeform.com
+DOMAIN-SUFFIX,hongkongdisneyland.com
+DOMAIN-SUFFIX,hotstar-labs.com
+DOMAIN-SUFFIX,lucasfilm.com
+DOMAIN-SUFFIX,pixar.com
+DOMAIN-SUFFIX,searchlightpictures.com
+DOMAIN-SUFFIX,shanghaidisneyresort.com
+DOMAIN-SUFFIX,starott.com
+DOMAIN-SUFFIX,starplus.com
+DOMAIN-SUFFIX,tokyodisneyresort.jp
+DOMAIN-SUFFIX,waltdisneystudios.com
+DOMAIN-REGEX,^hses[1-7]?\.akamaized\.net$
 ## > E-Hentai Gallery
 DOMAIN-SUFFIX,e-hentai.org
 DOMAIN-SUFFIX,ehgt.org
@@ -755,6 +783,10 @@ DOMAIN-SUFFIX,bentobox.tv
 DOMAIN-SUFFIX,kicu.tv
 DOMAIN-SUFFIX,ktvu.com
 DOMAIN-SUFFIX,myfoxsanfran.com
+DOMAIN-SUFFIX,tubi.io
+DOMAIN-SUFFIX,tubi.tv
+DOMAIN-SUFFIX,tubi.video
+DOMAIN-SUFFIX,tubitv.com
 ## > friDay
 DOMAIN-SUFFIX,fetnet.net
 DOMAIN-SUFFIX,friday.tw
@@ -823,6 +855,47 @@ DOMAIN-SUFFIX,now.com
 DOMAIN-SUFFIX,now.com.hk
 DOMAIN-SUFFIX,nowe.com
 DOMAIN-SUFFIX,nowe.hk
+DOMAIN-SUFFIX,beforeigners.com
+DOMAIN-SUFFIX,brightline.tv
+DOMAIN-SUFFIX,discomax.com
+DOMAIN-SUFFIX,elpionero.es
+DOMAIN-SUFFIX,h264.io
+DOMAIN-SUFFIX,hbo
+DOMAIN-SUFFIX,hbo-europe.com
+DOMAIN-SUFFIX,hbo.ba
+DOMAIN-SUFFIX,hbo.bg
+DOMAIN-SUFFIX,hbo.cz
+DOMAIN-SUFFIX,hbo.eu
+DOMAIN-SUFFIX,hbo.hr
+DOMAIN-SUFFIX,hbo.hu
+DOMAIN-SUFFIX,hbo.me
+DOMAIN-SUFFIX,hbo.mk
+DOMAIN-SUFFIX,hbo.pl
+DOMAIN-SUFFIX,hbo.ro
+DOMAIN-SUFFIX,hbo.rs
+DOMAIN-SUFFIX,hbo.sk
+DOMAIN-SUFFIX,hboaccess.com
+DOMAIN-SUFFIX,hboarchives.com
+DOMAIN-SUFFIX,hboenterprises.com
+DOMAIN-SUFFIX,hboespana.com
+DOMAIN-SUFFIX,hbogo.cz
+DOMAIN-SUFFIX,hbogo.hu
+DOMAIN-SUFFIX,hbogo.sk
+DOMAIN-SUFFIX,hboinflight.com
+DOMAIN-SUFFIX,hbolacontent.net
+DOMAIN-SUFFIX,hbolaunchpad.com
+DOMAIN-SUFFIX,hbomailman.com
+DOMAIN-SUFFIX,hbomax.eu
+DOMAIN-SUFFIX,hbomediarelations.com
+DOMAIN-SUFFIX,hbonordic.com
+DOMAIN-SUFFIX,hbonordic.tv
+DOMAIN-SUFFIX,hboportugal.com
+DOMAIN-SUFFIX,hboprod.com
+DOMAIN-SUFFIX,hbospain.com
+DOMAIN-SUFFIX,hbotvsales.com
+DOMAIN-SUFFIX,homebox.com
+DOMAIN-SUFFIX,homeboxoffice.com
+DOMAIN-SUFFIX,redbyhbo.com
 ## > Huffpost
 DOMAIN-SUFFIX,huffingtonpost.ca
 DOMAIN-SUFFIX,huffingtonpost.co.uk
@@ -895,7 +968,7 @@ DOMAIN-SUFFIX,registerhulu.com
 DOMAIN-SUFFIX,thehulubraintrust.com
 DOMAIN-SUFFIX,wwwhuluplus.com
 DOMAIN-SUFFIX,hulu.playback.edge.bamgrid.com
-# >> HuluJapan
+## >> HuluJapan
 DOMAIN-SUFFIX,happyon.jp
 DOMAIN-SUFFIX,hjholdings.jp
 DOMAIN-SUFFIX,hulu.jp
@@ -947,6 +1020,7 @@ DOMAIN-SUFFIX,japronx.tv
 DOMAIN-SUFFIX,japronx.vip
 DOMAIN-KEYWORD,japonx
 DOMAIN-KEYWORD,japronx
+DOMAIN-SUFFIX,z18r.com
 ## > JOOX
 USER-AGENT,WeMusic*
 USER-AGENT,JOOX*
@@ -967,7 +1041,7 @@ IP-CIDR,103.27.148.0/22,no-resolve
 IP-CIDR,110.76.140.0/22,no-resolve
 IP-CIDR,113.61.104.0/22,no-resolve
 IP-CIDR,27.0.236.0/22,no-resolve
-# >> Potplayer
+## >> Potplayer
 DOMAIN-SUFFIX,daumpotplayer.com
 DOMAIN-SUFFIX,potplayer.tv
 ## > Kantv
@@ -985,6 +1059,7 @@ DOMAIN-SUFFIX,theater-kktv.cdn.hinet.net
 ## > Litv
 DOMAIN-SUFFIX,litv.tv
 DOMAIN,litvfreemobile-hichannel.cdn.hinet.net
+DOMAIN-SUFFIX,ofiii.com
 ## > LineTV
 USER-AGENT,LINE%20TV*
 PROCESS-NAME,com.linecorp.linetv
@@ -1042,6 +1117,29 @@ DOMAIN-SUFFIX,syfy.com
 DOMAIN-SUFFIX,telemundo.com
 ## >> Universalkids
 DOMAIN-SUFFIX,universalkids.com
+DOMAIN-SUFFIX,dreamworks.com
+DOMAIN-SUFFIX,focusfeatures.com
+DOMAIN-SUFFIX,hayu.com
+DOMAIN-SUFFIX,illumination.com
+DOMAIN-SUFFIX,nbcolympics.com
+DOMAIN-SUFFIX,nbcumv.com
+DOMAIN-SUFFIX,nbcunicareers.com
+DOMAIN-SUFFIX,nbcuniversal.com
+DOMAIN-SUFFIX,nbcuniversalprivacy.com
+DOMAIN-SUFFIX,udxfpp.com
+DOMAIN-SUFFIX,universalbeijingresort.com
+DOMAIN-SUFFIX,universalhorrorunleashed.com
+DOMAIN-SUFFIX,universalkidsresort.com
+DOMAIN-SUFFIX,universalorlando.com
+DOMAIN-SUFFIX,universalpictures.co.uk
+DOMAIN-SUFFIX,universalpictures.com
+DOMAIN-SUFFIX,universalpicturesathome.com
+DOMAIN-SUFFIX,universalpicturesinternational.com
+DOMAIN-SUFFIX,universalproductsexperiences.com
+DOMAIN-SUFFIX,universalstudioshollywood.com
+DOMAIN-SUFFIX,universalukproject.co.uk
+DOMAIN-SUFFIX,uphe.com
+DOMAIN-SUFFIX,usj.co.jp
 ## > Netflix
 PROCESS-NAME,com.netflix.mediaclient
 USER-AGENT,Argo*
@@ -1543,6 +1641,10 @@ IP-CIDR6,2a00:86c0:99::/48,no-resolve
 IP-CIDR6,2a00:86c0::/32,no-resolve
 IP-CIDR6,2a00:86c0:ff0a::/48,no-resolve
 IP-CIDR6,2a03:5640::/32,no-resolve
+DOMAIN-REGEX,(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com$
+DOMAIN-REGEX,(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com$
+DOMAIN-REGEX,(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com$
+DOMAIN-REGEX,(^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com$
 ## > Niconico
 DOMAIN-SUFFIX,dmc.nico
 DOMAIN-SUFFIX,nicodic.jp
@@ -1553,10 +1655,16 @@ DOMAIN-SUFFIX,nicovideo.jp
 DOMAIN-SUFFIX,nimg.jp
 DOMAIN-SUFFIX,simg.jp
 DOMAIN-SUFFIX,socdm.com
+DOMAIN-SUFFIX,nico
+DOMAIN-SUFFIX,nico.ms
+DOMAIN-SUFFIX,nicochannel.jp
 ## > Nikkei
 DOMAIN-SUFFIX,nikkei.com
 DOMAIN-SUFFIX,nikkei.jp
 DOMAIN-SUFFIX,nikkei.co.jp
+DOMAIN-SUFFIX,nikkei-cnbc.co.jp
+DOMAIN-SUFFIX,nikkei4946.com
+DOMAIN-SUFFIX,nikkeibp.co.jp
 ## > NYPost
 DOMAIN-SUFFIX,nypost.com
 DOMAIN-SUFFIX,nypost.help
@@ -1597,6 +1705,7 @@ DOMAIN-SUFFIX,pornhub.com
 DOMAIN-SUFFIX,pornhubapparel.com
 DOMAIN-SUFFIX,pornhubpremium.com
 DOMAIN-SUFFIX,pronstore.com
+DOMAIN-SUFFIX,pornhub.org
 ## > Qobuz
 DOMAIN-SUFFIX,cobeuz.fr
 DOMAIN-SUFFIX,cobuz.fr
@@ -1668,6 +1777,7 @@ DOMAIN,sonyliveevents-nonssai.akamaized.net
 ## > SoundCloud
 DOMAIN-SUFFIX,sndcdn.com
 DOMAIN-SUFFIX,soundcloud.com
+DOMAIN-SUFFIX,soundcloud.cloud
 ## > Spotify
 PROCESS-NAME,com.spotify.music
 USER-AGENT,Spotify*
@@ -1690,6 +1800,12 @@ DOMAIN-SUFFIX,spotifyforbrands.com
 DOMAIN-SUFFIX,spotifyjobs.com
 DOMAIN-KEYWORD,-spotify-com
 IP-CIDR,35.186.224.47/32,no-resolve
+DOMAIN-SUFFIX,lifeatspotify.com
+DOMAIN-SUFFIX,spotify.link
+DOMAIN-SUFFIX,spotifyforvendors.com
+DOMAIN-SUFFIX,tospotify.com
+DOMAIN,cdn-spotify-experiments.conductrics.com
+DOMAIN,spotify.map.fastlylb.net
 ## > 台湾好
 DOMAIN-SUFFIX,skyking.com.tw
 DOMAIN,hamifans.emome.net
@@ -1731,6 +1847,26 @@ DOMAIN-SUFFIX,capcutapi.com
 DOMAIN-SUFFIX,capcutapi.us
 DOMAIN-SUFFIX,capcutcdn-us.com
 DOMAIN-SUFFIX,capcutstatic.com
+DOMAIN-SUFFIX,bytedapm.com
+DOMAIN-SUFFIX,tiktok-minis.com
+DOMAIN-SUFFIX,tiktok-row.net
+DOMAIN-SUFFIX,tiktokcdn-eu.com
+DOMAIN-SUFFIX,tiktokd.net
+DOMAIN-SUFFIX,tiktokd.org
+DOMAIN-SUFFIX,tiktokeu-cdn.com
+DOMAIN-SUFFIX,tiktokglobalshopv.com
+DOMAIN-SUFFIX,tiktokminis.us
+DOMAIN-SUFFIX,tiktokrow-cdn.com
+DOMAIN-SUFFIX,tiktokshop.com
+DOMAIN-SUFFIX,tiktokstaticb.com
+DOMAIN-SUFFIX,tiktokv.eu
+DOMAIN-SUFFIX,tiktokvapp.com
+DOMAIN-SUFFIX,tiktokw.eu
+DOMAIN-SUFFIX,tiktokw.us
+DOMAIN-SUFFIX,ttcdn-us.com
+DOMAIN-SUFFIX,ttlivecdn.com
+DOMAIN-SUFFIX,ttoverseaus.net
+DOMAIN-SUFFIX,ttwstatic.com
 ## > TVB
 DOMAIN-SUFFIX,bigbigchannel.com.hk
 DOMAIN-SUFFIX,bigbigshop.com
@@ -1754,6 +1890,7 @@ USER-AGENT,mytv*
 DOMAIN-SUFFIX,mytvsuper.com
 DOMAIN-SUFFIX,mytvsuperlimited.hb.omtrdc.net
 DOMAIN-SUFFIX,mytvsuperlimited.sc.omtrdc.net
+DOMAIN-SUFFIX,neigbuy.com
 ## > TVER
 USER-AGENT,TVer-Release*
 DOMAIN-SUFFIX,dogatch.jp
@@ -1790,6 +1927,7 @@ DOMAIN-SUFFIX,vimeogoods.com
 DOMAIN-SUFFIX,vimeoondemand.com
 DOMAIN-SUFFIX,vimeostatus.com
 DOMAIN-SUFFIX,livestream.com
+DOMAIN-REGEX,^[0-9]+vod-adaptive\.akamaized\.net$
 ## > ViuTV
 PROCESS-NAME,com.viu.pad
 PROCESS-NAME,com.viu.phone
@@ -1802,6 +1940,7 @@ DOMAIN-SUFFIX,mobileanalytics.us-east-1.amazonaws.com
 DOMAIN-SUFFIX,d1k2us671qcoau.cloudfront.net
 DOMAIN-SUFFIX,d2anahhhmp1ffz.cloudfront.net
 DOMAIN-SUFFIX,dfp6rglgjqszk.cloudfront.net
+DOMAIN-REGEX,^ewcdn[0-9]+\.nowe\.com$
 ## > VOA
 DOMAIN-SUFFIX,amerikaninsesi.com
 DOMAIN-SUFFIX,amerikaninsesi.org
@@ -2059,6 +2198,7 @@ DOMAIN-SUFFIX,ytimg.com
 IP-CIDR,172.110.32.0/21,no-resolve
 IP-CIDR,216.73.80.0/20,no-resolve
 IP-CIDR6,2620:120:e000::/40,no-resolve
+DOMAIN-SUFFIX,youtube-3rd-party.com
 ## > ZeeTV
 DOMAIN-SUFFIX,z5.app
 DOMAIN-SUFFIX,z5.com

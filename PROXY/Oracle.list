@@ -10,16 +10,16 @@ DOMAIN-SUFFIX,oraclefoundation.org
 DOMAIN-SUFFIX,oracleimg.com
 DOMAIN-SUFFIX,oracleinfinity.io
 DOMAIN-SUFFIX,sun.com
-# >> Addthis
+## >> Addthis
 DOMAIN-SUFFIX,addthis.com
 DOMAIN-SUFFIX,addthiscdn.com
 DOMAIN-SUFFIX,addthisedge.com
 DOMAIN-SUFFIX,addthis.com.edgekey.net
-# >> Java
+## >> Java
 DOMAIN-SUFFIX,java
 DOMAIN-SUFFIX,java.com
 DOMAIN-SUFFIX,java.net
-# >> Oracle Advertising
+## >> Oracle Advertising
 DOMAIN-SUFFIX,bluekai.com
 DOMAIN-SUFFIX,eloqua.com
 DOMAIN-SUFFIX,eloquaeditors.com

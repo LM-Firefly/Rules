@@ -2460,11 +2460,11 @@ IP-CIDR,129.226.107.244/32,no-resolve
 ## >> 智客平台
 DOMAIN-SUFFIX,jrzk.net.cn
 DOMAIN-SUFFIX,testjrzk.net.cn
-# >> Tencent Video
+## >> Tencent Video
 DOMAIN-SUFFIX,i.qq.com
 DOMAIN-SUFFIX,v.qq.com
 DOMAIN-SUFFIX,video.qq.com
-# >> QQ Music
+## >> QQ Music
 DOMAIN-SUFFIX,tencentmusic.com
 DOMAIN-SUFFIX,qqmusic.qq.com
 DOMAIN-SUFFIX,qqmusic.store
@@ -2476,7 +2476,7 @@ DOMAIN-SUFFIX,douyu.tv
 DOMAIN-SUFFIX,douyucdn.cn
 DOMAIN-SUFFIX,douyucdn2.cn
 DOMAIN-SUFFIX,douyutv.com
-# >> 瓯越网视
+## >> 瓯越网视
 DOMAIN-SUFFIX,douyuba.cn
 DOMAIN-SUFFIX,douyupcdn.cn
 DOMAIN-SUFFIX,douyuscdn.com
@@ -2543,11 +2543,11 @@ DOMAIN-SUFFIX,yuewen.com
 DOMAIN-SUFFIX,yux.team
 DOMAIN-SUFFIX,ywurl.cn
 DOMAIN-SUFFIX,ywurl.com
-# >> 红袖添香
+## >> 红袖添香
 DOMAIN-SUFFIX,hongxiu.com
-# >> 言情小说吧
+## >> 言情小说吧
 DOMAIN-SUFFIX,xs8.cn
-# >> 懒人在线
+## >> 懒人在线
 DOMAIN-SUFFIX,jiangzikanshu.cn
 DOMAIN-SUFFIX,jiangziyuedu.com
 DOMAIN-SUFFIX,jiangzidushu.com
@@ -2562,14 +2562,14 @@ DOMAIN-SUFFIX,lazyaudio.com
 DOMAIN-SUFFIX,miloli.info
 DOMAIN-SUFFIX,yayagushi.cn
 DOMAIN-SUFFIX,armaf.org
-# >> 网文欣阅
+## >> 网文欣阅
 DOMAIN-SUFFIX,huamengxiaoshuo.com
 DOMAIN-SUFFIX,readnovel.com
 DOMAIN-SUFFIX,xs.cn
 DOMAIN-SUFFIX,yqacg.com
-# >> 天方听书网
+## >> 天方听书网
 DOMAIN-SUFFIX,tingbook.com
-# >> 潇湘书院
+## >> 潇湘书院
 DOMAIN-SUFFIX,xxsy.com
 DOMAIN-SUFFIX,xxsy.net
 IP-CIDR,103.7.28.0/22,no-resolve
@@ -2578,3 +2578,55 @@ IP-CIDR,103.7.29.0/24,no-resolve
 IP-CIDR,103.7.30.0/24,no-resolve
 IP-CIDR,103.7.31.0/24,no-resolve
 IP-CIDR,103.238.16.0/23,no-resolve
+DOMAIN-SUFFIX,97ting.com
+DOMAIN-SUFFIX,aireads.cn
+DOMAIN-SUFFIX,binglianhuajianzhan.com
+DOMAIN-SUFFIX,chatdrama.cn
+DOMAIN-SUFFIX,chatdrama.net
+DOMAIN-SUFFIX,chatqidian.cn
+DOMAIN-SUFFIX,chatqidian.net
+DOMAIN-SUFFIX,chattext.cn
+DOMAIN-SUFFIX,chatwrite.net
+DOMAIN-SUFFIX,chatxiaoxiang.com
+DOMAIN-SUFFIX,chatyuewen.cn
+DOMAIN-SUFFIX,dishu3.com
+DOMAIN-SUFFIX,dot.pub
+DOMAIN-SUFFIX,happyhlddz.com
+DOMAIN-SUFFIX,hdyxgame.com
+DOMAIN-SUFFIX,intltencentcos.com
+DOMAIN-SUFFIX,levelinfinite.com
+DOMAIN-SUFFIX,midasbuy.com
+DOMAIN-SUFFIX,nikke-en.com
+DOMAIN-SUFFIX,oracle-tencent.cn
+DOMAIN-SUFFIX,oracle-tencent.com
+DOMAIN-SUFFIX,oracle-tencent.com.cn
+DOMAIN-SUFFIX,qqmusic.com
+DOMAIN-SUFFIX,robloxdev.cn
+DOMAIN-SUFFIX,rongshuxia.com
+DOMAIN-SUFFIX,rumt-sg.com
+DOMAIN-SUFFIX,rumt-us.com
+DOMAIN-SUFFIX,sccreators.cn
+DOMAIN-SUFFIX,sgtmos.com
+DOMAIN-SUFFIX,skydweller.cn
+DOMAIN-SUFFIX,sogoucdndl.com
+DOMAIN-SUFFIX,sogouimecdn.com
+DOMAIN-SUFFIX,syxlgame.com
+DOMAIN-SUFFIX,tencentcloud.com
+DOMAIN-SUFFIX,tencentgames.com
+DOMAIN-SUFFIX,tencentmiying.com
+DOMAIN-SUFFIX,tenpayglobal.com
+DOMAIN-SUFFIX,tingmall.com
+DOMAIN-SUFFIX,tjstats.com
+DOMAIN-SUFFIX,ultimatemusic.cn
+DOMAIN-SUFFIX,wannianqingjianzhan.com
+DOMAIN-SUFFIX,wesure.cn
+DOMAIN-SUFFIX,wesure100.com
+DOMAIN-SUFFIX,xiangrikuijianzhan.com
+DOMAIN-SUFFIX,xiangrikuisite.com
+DOMAIN-SUFFIX,xn--owtw8cc49ajfl.cn
+DOMAIN-SUFFIX,xxsypro.com
+DOMAIN-SUFFIX,yuweikuijianzhan.com
+DOMAIN-SUFFIX,yxdmgame.com
+DOMAIN-SUFFIX,yxwsgame.com
+DOMAIN-SUFFIX,yzyxgame.com
+DOMAIN-SUFFIX,zcjbgame.com

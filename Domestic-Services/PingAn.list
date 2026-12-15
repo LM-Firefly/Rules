@@ -23,10 +23,18 @@ DOMAIN-SUFFIX,yiqianbao.net
 DOMAIN-SUFFIX,yqb.com
 DOMAIN-SUFFIX,yqbimg.com
 DOMAIN-SUFFIX,yqbimg.net
-# >> 会员网
+## >> 会员网
 DOMAIN-SUFFIX,4008880999.cn
 DOMAIN-SUFFIX,4008880999.com
 DOMAIN-SUFFIX,4008880999.net
-# >> 壹卡会
+## >> 壹卡会
 DOMAIN-SUFFIX,eka.cn
 DOMAIN-SUFFIX,ekapay.cn
+DOMAIN-SUFFIX,172.com
+DOMAIN-SUFFIX,lujincaifu.com
+DOMAIN-SUFFIX,pacfc.com
+DOMAIN-SUFFIX,pafoundation.org.cn
+DOMAIN-SUFFIX,ph.com.cn
+DOMAIN-SUFFIX,pingan.cn
+DOMAIN-SUFFIX,yiqianbao.com
+DOMAIN-SUFFIX,yqbmall.com

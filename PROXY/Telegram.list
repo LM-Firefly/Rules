@@ -23,6 +23,11 @@ PROCESS-NAME,telegram-desktop
 PROCESS-NAME,Telegram.exe
 PROCESS-NAME,tw.nekomimi.nekogram
 PROCESS-NAME,xyz.nextalone.nagram
+DOMAIN-SUFFIX,cdn-telegram.org
+DOMAIN-SUFFIX,fragment.com
+DOMAIN-SUFFIX,telegram-cdn.org
+DOMAIN-SUFFIX,ton.org
+DOMAIN-SUFFIX,toncenter.com
 ## > Telegram CIDR
 IP-CIDR,91.105.192.0/23,no-resolve
 IP-CIDR,91.108.4.0/22,no-resolve

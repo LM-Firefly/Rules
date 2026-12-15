@@ -1,28 +1,28 @@
 ## > Scholar 国内外学术网站
-# >> ACM
+## >> ACM
 DOMAIN-SUFFIX,acm.org
-# >> Apa
+## >> Apa
 DOMAIN-SUFFIX,apa.org
 DOMAIN-SUFFIX,psyccareers.com
-# >> Arxiv
+## >> Arxiv
 DOMAIN-SUFFIX,arxiv.org
-# >> Cambridge
+## >> Cambridge
 DOMAIN-SUFFIX,cambridge.org
 DOMAIN-SUFFIX,cambridgedigital.net
 DOMAIN-SUFFIX,cambridgemaths.org
 DOMAIN-SUFFIX,cambridgeschoolshakespeare.com
-# >> Clarivate
+## >> Clarivate
 DOMAIN-SUFFIX,clarivate.com
 DOMAIN-SUFFIX,isiknowledge.com
 DOMAIN-SUFFIX,newisiknowledge.com
 DOMAIN-SUFFIX,webofknowledge.com
 DOMAIN-SUFFIX,webofscience.com
-# >> Computingreviews
+## >> Computingreviews
 DOMAIN-SUFFIX,computingreviews.com
-# >> Doi
+## >> Doi
 DOMAIN-SUFFIX,doi.info
 DOMAIN-SUFFIX,doi.org
-# >> Elsevier
+## >> Elsevier
 DOMAIN-SUFFIX,els-cdn.com
 DOMAIN-SUFFIX,elsevier-ae.com
 DOMAIN-SUFFIX,elsevier.com
@@ -30,26 +30,78 @@ DOMAIN-SUFFIX,elsevier.io
 DOMAIN-SUFFIX,engineeringvillage.com
 DOMAIN-SUFFIX,evise.com
 DOMAIN-SUFFIX,scopus.com
-# >> Ieee
+## >> Ieee
 DOMAIN-SUFFIX,computer.org
 DOMAIN-SUFFIX,ieee.org
 DOMAIN-SUFFIX,ieeecomputer.org
 DOMAIN-SUFFIX,ieeecomputersociety.org
-# >> Imperialcollege
+DOMAIN-SUFFIX,comsoc.org
+DOMAIN-SUFFIX,datasheets360.com
+DOMAIN-SUFFIX,embs.org
+DOMAIN-SUFFIX,emcs.org
+DOMAIN-SUFFIX,globalspec.com
+DOMAIN-SUFFIX,grss-ieee.org
+DOMAIN-SUFFIX,ieee-aess.org
+DOMAIN-SUFFIX,ieee-cas.org
+DOMAIN-SUFFIX,ieee-ccnc.org
+DOMAIN-SUFFIX,ieee-ceda.org
+DOMAIN-SUFFIX,ieee-ecce.org
+DOMAIN-SUFFIX,ieee-edusociety.org
+DOMAIN-SUFFIX,ieee-ies.org
+DOMAIN-SUFFIX,ieee-ims.org
+DOMAIN-SUFFIX,ieee-into-focus.org
+DOMAIN-SUFFIX,ieee-isto.org
+DOMAIN-SUFFIX,ieee-npss.org
+DOMAIN-SUFFIX,ieee-pels.org
+DOMAIN-SUFFIX,ieee-pes.org
+DOMAIN-SUFFIX,ieee-ras.org
+DOMAIN-SUFFIX,ieee-region6.org
+DOMAIN-SUFFIX,ieee-sensors.org
+DOMAIN-SUFFIX,ieee-tems.org
+DOMAIN-SUFFIX,ieee-uffc.org
+DOMAIN-SUFFIX,ieee-vics.org
+DOMAIN-SUFFIX,ieee.ca
+DOMAIN-SUFFIX,ieee.tv
+DOMAIN-SUFFIX,ieeeaps.org
+DOMAIN-SUFFIX,ieeecsc.org
+DOMAIN-SUFFIX,ieeecss.org
+DOMAIN-SUFFIX,ieeeday.org
+DOMAIN-SUFFIX,ieeedeis.org
+DOMAIN-SUFFIX,ieeefoundation.org
+DOMAIN-SUFFIX,ieeemagnetics.org
+DOMAIN-SUFFIX,ieeemce.org
+DOMAIN-SUFFIX,ieeenano.org
+DOMAIN-SUFFIX,ieeeoes.org
+DOMAIN-SUFFIX,ieeer10.org
+DOMAIN-SUFFIX,ieeer5.org
+DOMAIN-SUFFIX,ieeer8.org
+DOMAIN-SUFFIX,ieeesmc.org
+DOMAIN-SUFFIX,ieeesystemscouncil.org
+DOMAIN-SUFFIX,ieeeusa.org
+DOMAIN-SUFFIX,itsoc.org
+DOMAIN-SUFFIX,mtt.org
+DOMAIN-SUFFIX,photonicssociety.org
+DOMAIN-SUFFIX,signalprocessingsociety.org
+DOMAIN-SUFFIX,standardsuniversity.org
+DOMAIN-SUFFIX,technologyandsociety.org
+DOMAIN-SUFFIX,techstreet.com
+DOMAIN-SUFFIX,tryengineering.org
+DOMAIN-SUFFIX,vtsociety.org
+## >> Imperialcollege
 DOMAIN-SUFFIX,ic.ac.uk
 DOMAIN-SUFFIX,imperial.ac.uk
 DOMAIN-SUFFIX,imperial.insendi.com
 DOMAIN-SUFFIX,imperialbusiness.school
-# >> Knovel
+## >> Knovel
 DOMAIN-SUFFIX,knovel.com
-# >> Mit
+## >> Mit
 DOMAIN-SUFFIX,mit
 DOMAIN-SUFFIX,mit.edu
 DOMAIN-SUFFIX,mit.net
 DOMAIN-SUFFIX,mitpressjournals.org
-#> > Nature
+## > Nature
 DOMAIN-SUFFIX,nature.com
-# >> Oup
+## >> Oup
 DOMAIN-SUFFIX,amamanualofstyle.com
 DOMAIN-SUFFIX,anb.org
 DOMAIN-SUFFIX,blackstonespoliceservice.com
@@ -79,26 +131,26 @@ DOMAIN-SUFFIX,sipriyearbook.org
 DOMAIN-SUFFIX,ukwhoswho.com
 DOMAIN-SUFFIX,universitypressscholarship.com
 DOMAIN-SUFFIX,veryshortintroductions.com
-# >> Proquest
+## >> Proquest
 DOMAIN-SUFFIX,proquest.com
 DOMAIN-SUFFIX,serialssolutions.com
-# >> Sciencedirect
+## >> Sciencedirect
 DOMAIN-SUFFIX,sciencedirect.com
 DOMAIN-SUFFIX,sciencedirectassets.com
-# >> Springer
+## >> Springer
 DOMAIN-SUFFIX,apress.com
 DOMAIN-SUFFIX,springer.com
 DOMAIN-SUFFIX,springerlink.com
 DOMAIN-SUFFIX,springernature.com
 DOMAIN-SUFFIX,wkap.nl
-# >> Taylorfrancis
+## >> Taylorfrancis
 DOMAIN-SUFFIX,tandf.co.uk
 DOMAIN-SUFFIX,tandfonline.com
 DOMAIN-SUFFIX,taylorandfrancis.com
 DOMAIN-SUFFIX,taylorfrancis.com
-# >> Un
+## >> Un
 DOMAIN-SUFFIX,un.org
-# >> Z-Library
+## >> Z-Library
 DOMAIN-SUFFIX,1lib.cloud
 DOMAIN-SUFFIX,1lib.domains
 DOMAIN-SUFFIX,1lib.education
@@ -137,7 +189,7 @@ DOMAIN-SUFFIX,z-lib.org
 DOMAIN-SUFFIX,zlib.life
 DOMAIN-SUFFIX,zlibcdn.com
 DOMAIN-SUFFIX,zlibcdn2.com
-# >> Others
+## >> Others
 DOMAIN-SUFFIX,aclweb.org
 DOMAIN-SUFFIX,acs.org
 DOMAIN-SUFFIX,aiaa.org

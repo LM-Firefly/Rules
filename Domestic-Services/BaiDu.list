@@ -175,7 +175,7 @@ DOMAIN-SUFFIX,bchdemo.site
 DOMAIN-SUFFIX,bdcloudapi.com
 DOMAIN-SUFFIX,bdymkt.com
 DOMAIN-SUFFIX,bdysite.com
-# >> 百度云CDN
+## >> 百度云CDN
 DOMAIN-SUFFIX,baidu-cdn.cn
 DOMAIN-SUFFIX,baidu-cdn.com
 DOMAIN-SUFFIX,baidu-cdn.net
@@ -192,7 +192,7 @@ DOMAIN-SUFFIX,jomocdn.cn
 DOMAIN-SUFFIX,jomocdn.net
 DOMAIN-SUFFIX,jomodns.cn
 DOMAIN-SUFFIX,jomodns.net
-# >> 百度云DNS
+## >> 百度云DNS
 DOMAIN-SUFFIX,baiduyundns.cn
 DOMAIN-SUFFIX,baiduyundns.com
 DOMAIN-SUFFIX,baiduyundns.net
@@ -202,7 +202,7 @@ DOMAIN-SUFFIX,bcedns.net
 DOMAIN-SUFFIX,bdydns.cn
 DOMAIN-SUFFIX,bdydns.com
 DOMAIN-SUFFIX,bdydns.net
-# >> 百度云加速
+## >> 百度云加速
 DOMAIN-SUFFIX,aicdn.work
 DOMAIN-SUFFIX,ja-cloud.com
 DOMAIN-SUFFIX,yjs-cdn.com
@@ -295,3 +295,24 @@ DOMAIN-SUFFIX,youyou001.com
 DOMAIN-SUFFIX,zuoyebang.cc
 DOMAIN-SUFFIX,zuoyebang.com
 DOMAIN-SUFFIX,zybang.com
+DOMAIN-SUFFIX,baidu
+DOMAIN-SUFFIX,baidubcr.com
+DOMAIN-SUFFIX,combofin.com
+DOMAIN-SUFFIX,duxiaoman-int.com
+DOMAIN-SUFFIX,duxiaoman.com
+DOMAIN-SUFFIX,duxiaomanfintech.com
+DOMAIN-SUFFIX,duxiaomanfund.com
+DOMAIN-SUFFIX,duxiaomantech.com
+DOMAIN-SUFFIX,dxm-cdn.com
+DOMAIN-SUFFIX,dxm-int.com
+DOMAIN-SUFFIX,dxmbaoxian.com
+DOMAIN-SUFFIX,dxmjinr.com
+DOMAIN-SUFFIX,dxmlcf.com
+DOMAIN-SUFFIX,dxmlcfintech.com
+DOMAIN-SUFFIX,dxmpay.com
+DOMAIN-SUFFIX,dxmstatic.com
+DOMAIN-SUFFIX,dxmyqh.com
+DOMAIN-SUFFIX,jomoxc.com
+DOMAIN-SUFFIX,paydxm.com
+DOMAIN-SUFFIX,xdrtc.com
+DOMAIN-SUFFIX,yoojia.com

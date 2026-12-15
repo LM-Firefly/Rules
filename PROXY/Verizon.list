@@ -186,7 +186,23 @@ DOMAIN-SUFFIX,yahoodns.net
 DOMAIN-SUFFIX,yahoosandbox.com
 DOMAIN-SUFFIX,yimg.com
 DOMAIN-SUFFIX,yimg.jp
-# >> Flickr
+DOMAIN-SUFFIX,flic.kr
+DOMAIN-SUFFIX,flickr
+DOMAIN-SUFFIX,maktoob.com
+DOMAIN-SUFFIX,ouryahoo.com
+DOMAIN-SUFFIX,yahoo
+DOMAIN-SUFFIX,yahoo.com.cn
+DOMAIN-SUFFIX,yahoo.com.es
+DOMAIN-SUFFIX,yahoo.in
+DOMAIN-SUFFIX,yahoofinance.com
+DOMAIN-SUFFIX,yahoohealth.com
+DOMAIN-SUFFIX,yahooinc.com
+DOMAIN-SUFFIX,yahoomusic.com
+DOMAIN-SUFFIX,yahoosportsbook.com
+DOMAIN-SUFFIX,yho.com
+DOMAIN-SUFFIX,ymail.com
+DOMAIN-SUFFIX,yusercontent.com
+## >> Flickr
 DOMAIN-SUFFIX,flickr.com
 DOMAIN-SUFFIX,flickr.net
 DOMAIN-SUFFIX,staticflickr.com

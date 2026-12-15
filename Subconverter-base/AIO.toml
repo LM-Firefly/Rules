@@ -685,7 +685,7 @@ rule = [
     "[]🇩🇪 德国-轮询",
     "[]🇩🇪 德国-TL",
 ]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/Proxy.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/Proxy.png"
 
 [[custom_groups]]
 name = "🌍 国外媒体"
@@ -766,7 +766,7 @@ rule = [
     "[]🇩🇪 德国-TL",
     "[]🍖 默认代理",
 ]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/ForeignMedia.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/ForeignMedia.png"
 
 [[custom_groups]]
 name = "🎮 游戏服务"
@@ -812,7 +812,7 @@ rule = [
     "[]🇩🇪 德国-TL",
     "[]🍖 默认代理",
 ]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/Game.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/Game.png"
 
 [[custom_groups]]
 name = "🌏 大陆服务"
@@ -835,21 +835,21 @@ rule = [
     "[]🇹🇼 台湾-ZHS",
     "[]🍖 默认代理",
 ]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/Back.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/Back.png"
 
 [[custom_groups]]
 name = "🚧 终末策略"
 type = "select"
 disable_udp = false
 rule = ["[]🔄 延迟最低", "[]🎯 直连服务", "[]🌏 大陆服务", "(灭霸)", "[]🍖 默认代理"]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/Final_2.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/Final(1).png"
 
 [[custom_groups]]
 name = "📡 视频解析"
 type = "select"
 disable_udp = false
 rule = ["[]🎯 直连服务", "[]🔄 延迟最低", "[]🌏 大陆服务", "[]🍖 默认代理"]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/StreamingCN.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/StreamingCN.png"
 
 [[custom_groups]]
 name = "📺 哔哩哔哩"
@@ -899,7 +899,7 @@ rule = [
     "[]🍱 冷门地区",
     "[]🍖 默认代理",
 ]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/bilibili_3.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/Bilibili(3).png"
 
 [[custom_groups]]
 name = "🥝 爱奇艺"
@@ -959,14 +959,14 @@ rule = [
     "[]🇹🇼 台湾-ZHS",
     "[]🇭🇰 香港-ZHS",
 ]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/iQIYI.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/iQIYI.png"
 
 [[custom_groups]]
 name = "🐷 网易音乐"
 type = "select"
 disable_udp = false
 rule = ["[]🎯 直连服务", "(网易云)", "(UnblockNetEaseMusic)", "(🇨🇳)", "[]🌏 大陆服务"]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/Netease_Music.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/NeteaseMusic.png"
 
 [[custom_groups]]
 name = "💊 小米服务"
@@ -990,21 +990,21 @@ rule = [
     "[]🌏 大陆服务",
     "[]🍖 默认代理",
 ]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/Xiaomi.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/Xiaomi.png"
 
 [[custom_groups]]
 name = "🐱 阿里巴巴"
 type = "select"
 disable_udp = false
 rule = ["[]🎯 直连服务", "(🇨🇳)", "[]🌏 大陆服务"]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/Alibaba.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/Alibaba.png"
 
 [[custom_groups]]
 name = "🍎 苹果服务"
 type = "select"
 disable_udp = false
 rule = ["[]🍖 默认代理", "[]🔄 延迟最低", "[]🎯 直连服务"]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/Apple.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/Apple.png"
 
 [[custom_groups]]
 name = "🙈 谷歌服务"
@@ -1066,7 +1066,7 @@ rule = [
     "[]🇩🇪 德国-轮询",
     "[]🇩🇪 德国-TL",
 ]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/Google.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/Google.png"
 
 [[custom_groups]]
 name = "🐻 LineTV"
@@ -1079,7 +1079,7 @@ rule = [
     "[]🇹🇼 台湾-Others",
     "(台.*(?!▷|回|转)|TW|彰化)",
 ]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/LineTV.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/LineTV.png"
 
 [[custom_groups]]
 name = "🐼 微软服务"
@@ -1127,7 +1127,7 @@ rule = [
     "[]🌏 大陆服务",
     "[]🎯 直连服务",
 ]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/Microsoft.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/Microsoft.png"
 
 [[custom_groups]]
 name = "🎥 奈飞影视"
@@ -1211,7 +1211,7 @@ rule = [
     "[]🇩🇪 德国-TL",
     "[]🍖 默认代理",
 ]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/Netflix.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/Netflix.png"
 
 [[custom_groups]]
 name = "📲 电报消息"
@@ -1247,7 +1247,7 @@ rule = [
     "[]🇩🇪 德国-TL",
     "[]🍖 默认代理",
 ]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/Telegram.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/Telegram.png"
 
 [[custom_groups]]
 name = "🎬 推趣影音"
@@ -1293,10 +1293,10 @@ rule = [
     "[]🇹🇼 台湾-ZHS",
     "[]🍖 默认代理",
 ]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/Twitch.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/Twitch.png"
 
 [[custom_groups]]
-name = "🤖 OpenAi"
+name = "🤖 AI-Oversea"
 type = "select"
 disable_udp = false
 rule = [
@@ -1337,14 +1337,14 @@ rule = [
     "[]🇺🇦 乌克兰-Media",
     "[]🇻🇳 越南-Media",
 ]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/ChatGPT.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/AI-Oversea.png"
 
 [[custom_groups]]
 name = "🥥 DNS Improvement"
 type = "select"
 disable_udp = false
 rule = ["[]🎯 直连服务", "(🇨🇳)", "[]🔄 延迟最低", "[]🍖 默认代理"]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/Global.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/Global.png"
 
 # [[custom_groups]]
 # name = "🥩 云霄阁"
@@ -1367,21 +1367,21 @@ name = "🚦 DMCA Sensitive"
 type = "select"
 disable_udp = false
 rule = ["[]🎯 直连服务", "[]🌏 大陆服务", "(灭霸)", "[]🍖 默认代理"]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/Download.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/Download.png"
 
 [[custom_groups]]
 name = "🕸️ 局域网服务"
 type = "select"
 disable_udp = false
 rule = ["[]🎯 直连服务", "[]🍖 默认代理"]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/LocalLAN.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/LocalLAN.png"
 
 [[custom_groups]]
 name = "🚀 SpeedTest"
 type = "select"
 disable_udp = false
 rule = ["[]🎯 直连服务", "[]🍖 默认代理", ".*"]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/Speedtest.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/Speedtest.png"
 
 [[custom_groups]]
 name = "🇹🇼 台湾-HiNet"
@@ -2663,7 +2663,7 @@ url = "https://connectivitycheck.gstatic.com/generate_204"
 interval = 180
 tolerance = 20
 lazy = true
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/Auto.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/Auto.png"
 
 [[custom_groups]]
 name = "🍱 冷门地区"
@@ -2674,7 +2674,7 @@ url = "https://connectivitycheck.gstatic.com/generate_204"
 interval = 180
 tolerance = 20
 lazy = true
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/Area.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/Area.png"
 
 [[custom_groups]]
 name = "🇭🇰 香港-Media"
@@ -3078,7 +3078,7 @@ name = "🎯 直连服务"
 type = "select"
 disable_udp = false
 rule = ["[]DIRECT"]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/Direct.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/Direct.png"
 
 [[custom_groups]]
 name = "🍥 政府网站"
@@ -3092,21 +3092,21 @@ name = "☠️ 软件验证"
 type = "select"
 disable_udp = false
 rule = ["[]REJECT", "[]🎯 直连服务", "[]🍖 默认代理"]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/Lock.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/Lock.png"
 
 [[custom_groups]]
 name = "⛔️ 广告服务"
 type = "select"
 disable_udp = false
 rule = ["[]REJECT", "[]🎯 直连服务"]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/Advertising.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/Advertising.png"
 
 [[custom_groups]]
 name = "⏰ 时间校准"
 type = "select"
 disable_udp = false
 rule = ["[]🎯 直连服务"]
-# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/Clock.png"
+# icon = "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/Clock.png"
 
 
 [[rulesets]]
@@ -3200,8 +3200,8 @@ type = "surge-ruleset"
 interval = 3600
 
 [[rulesets]]
-group = "🤖 OpenAi"
-ruleset = "https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/OpenAi.list"
+group = "🤖 AI-Oversea"
+ruleset = "https://raw.githubusercontent.com/LM-Firefly/Rules/master/AI-Oversea.list"
 type = "surge-ruleset"
 interval = 3600
 
