@@ -585,7 +585,3 @@ IP-CIDR,173.252.96.0/19,no-resolve
 IP-CIDR,179.60.192.0/22,no-resolve
 IP-CIDR,185.60.216.0/22,no-resolve
 IP-CIDR,204.15.20.0/22,no-resolve
-DOMAIN-SUFFIX,fb.gg
-DOMAIN-SUFFIX,fb.watch
-DOMAIN-SUFFIX,fbwat.ch
-DOMAIN-SUFFIX,tfbnw.net

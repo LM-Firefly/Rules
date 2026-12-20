@@ -26,5 +26,3 @@ DOMAIN-SUFFIX,honkaistarrail.com
 DOMAIN-SUFFIX,starrails.com
 ## >> 原神
 DOMAIN-SUFFIX,genshinimpact.com
-DOMAIN-SUFFIX,zenlesszonezero.com
-DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$

@@ -89,11 +89,3 @@ IP-CIDR6,2001:270::/36,no-resolve
 IP-CIDR6,2001:4430:6000::/36,no-resolve
 IP-CIDR6,2001:4430:f::/48,no-resolve
 IP-CIDR6,2406:5900::/32,no-resolve
-DOMAIN-SUFFIX,lgappstv.com
-DOMAIN-SUFFIX,lge.co.kr
-DOMAIN-SUFFIX,lge.com
-DOMAIN-SUFFIX,lgecareers.com
-DOMAIN-SUFFIX,lghvac.com
-DOMAIN-SUFFIX,lghvacstory.com
-DOMAIN-SUFFIX,lgrecyclingprogram.com
-DOMAIN-SUFFIX,lgsalesportal.com

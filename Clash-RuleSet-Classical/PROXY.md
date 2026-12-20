@@ -701,5 +701,3 @@
   - ## All .グーグル domains
 
   - ## Others
-
-  - ## Alphabet Inc.

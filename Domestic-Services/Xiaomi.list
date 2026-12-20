@@ -184,7 +184,3 @@ IP-CIDR,114.247.175.210/32,no-resolve
 IP-CIDR,114.247.175.211/32,no-resolve
 IP-CIDR,114.247.175.212/32,no-resolve
 IP-CIDR,120.133.33.222/32,no-resolve
-DOMAIN-SUFFIX,mi-fds.com
-DOMAIN-SUFFIX,miaibox.com
-DOMAIN-SUFFIX,zmifi.com
-DOMAIN-SUFFIX,tjqonline.cn

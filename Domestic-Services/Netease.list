@@ -193,11 +193,3 @@ IP-CIDR,182.92.170.253/32,no-resolve
 IP-CIDR,193.112.159.225/32,no-resolve
 IP-CIDR,223.252.199.66/32,no-resolve
 IP-CIDR,223.252.199.67/32,no-resolve
-DOMAIN-SUFFIX,163cn.tv
-DOMAIN-SUFFIX,163qiyukf.com
-DOMAIN-SUFFIX,qiyukf.net.cn
-DOMAIN-SUFFIX,weiyang.cn
-DOMAIN-SUFFIX,ydshengxue.com
-DOMAIN-SUFFIX,yjwujian.cn
-DOMAIN-SUFFIX,yysls.cn
-DOMAIN-SUFFIX,youdaoads.com
