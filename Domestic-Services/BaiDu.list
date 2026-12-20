@@ -78,6 +78,27 @@ DOMAIN-SUFFIX,百度公司.网络.cn
 DOMAIN-SUFFIX,百度网站.cn
 DOMAIN-SUFFIX,百度网站.中国
 DOMAIN-SUFFIX,百度网站.公司.cn
+DOMAIN-SUFFIX,baidu
+DOMAIN-SUFFIX,baidubcr.com
+DOMAIN-SUFFIX,combofin.com
+DOMAIN-SUFFIX,duxiaoman-int.com
+DOMAIN-SUFFIX,duxiaoman.com
+DOMAIN-SUFFIX,duxiaomanfintech.com
+DOMAIN-SUFFIX,duxiaomanfund.com
+DOMAIN-SUFFIX,duxiaomantech.com
+DOMAIN-SUFFIX,dxm-cdn.com
+DOMAIN-SUFFIX,dxm-int.com
+DOMAIN-SUFFIX,dxmbaoxian.com
+DOMAIN-SUFFIX,dxmjinr.com
+DOMAIN-SUFFIX,dxmlcf.com
+DOMAIN-SUFFIX,dxmlcfintech.com
+DOMAIN-SUFFIX,dxmpay.com
+DOMAIN-SUFFIX,dxmstatic.com
+DOMAIN-SUFFIX,dxmyqh.com
+DOMAIN-SUFFIX,jomoxc.com
+DOMAIN-SUFFIX,paydxm.com
+DOMAIN-SUFFIX,xdrtc.com
+DOMAIN-SUFFIX,yoojia.com
 ## >> Apollo
 DOMAIN-SUFFIX,apollo-platform.com
 DOMAIN-SUFFIX,apollo-share.com

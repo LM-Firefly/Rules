@@ -24,6 +24,13 @@ DOMAIN-SUFFIX,repo.new
 DOMAIN-SUFFIX,thegithubshop.com
 DOMAIN-SUFFIX,github-avatars.oss-cn-hongkong.aliyuncs.com
 DOMAIN-SUFFIX,github-cloud.s3.amazonaws.com
+DOMAIN-SUFFIX,gh.io
+DOMAIN-SUFFIX,ghe.com
+DOMAIN-SUFFIX,github.ai
+DOMAIN-SUFFIX,github.career
+DOMAIN-SUFFIX,githubsupport.com
+DOMAIN-SUFFIX,octocaptcha.com
+DOMAIN,github-api.arkoselabs.com
 ## >> Atom
 DOMAIN-SUFFIX,atom.io
 DOMAIN-SUFFIX,github-atom-io-herokuapp-com.freetls.fastly.net

@@ -134,6 +134,23 @@ DOMAIN-SUFFIX,thestationbymaker.com
 DOMAIN-SUFFIX,thewaltdisneycompany.com
 DOMAIN-SUFFIX,thisispolaris.com
 DOMAIN-SUFFIX,watchdisneyfe.com
+DOMAIN-SUFFIX,20thcenturystudios.com
+DOMAIN-SUFFIX,bamtech.net
+DOMAIN-SUFFIX,detpress.com
+DOMAIN-SUFFIX,disneyaccount.com
+DOMAIN-SUFFIX,disneyanimation.com
+DOMAIN-SUFFIX,freeform.com
+DOMAIN-SUFFIX,hongkongdisneyland.com
+DOMAIN-SUFFIX,hotstar-labs.com
+DOMAIN-SUFFIX,lucasfilm.com
+DOMAIN-SUFFIX,pixar.com
+DOMAIN-SUFFIX,searchlightpictures.com
+DOMAIN-SUFFIX,shanghaidisneyresort.com
+DOMAIN-SUFFIX,starott.com
+DOMAIN-SUFFIX,starplus.com
+DOMAIN-SUFFIX,tokyodisneyresort.jp
+DOMAIN-SUFFIX,waltdisneystudios.com
+DOMAIN-REGEX,^hses[1-7]?\.akamaized\.net$
 ## >> ABC
 PROCESS-NAME,com.disney.datg.videoplatforms.android.abc
 DOMAIN-SUFFIX,abc-studios.com

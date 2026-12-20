@@ -389,6 +389,10 @@ DOMAIN-SUFFIX,wwwfacebook.com
 DOMAIN-SUFFIX,wwwmfacebook.com
 DOMAIN-SUFFIX,zuckerberg.com
 DOMAIN-SUFFIX,zuckerberg.net
+DOMAIN-SUFFIX,fb.gg
+DOMAIN-SUFFIX,fb.watch
+DOMAIN-SUFFIX,fbwat.ch
+DOMAIN-SUFFIX,tfbnw.net
 ## >> Facebook-dev
 DOMAIN-SUFFIX,accountkit.com
 DOMAIN-SUFFIX,atscaleconference.com

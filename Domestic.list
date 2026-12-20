@@ -6579,6 +6579,16 @@ DOMAIN-SUFFIX,mihoyocg.com
 DOMAIN-SUFFIX,mihoyogift.com
 DOMAIN-SUFFIX,mihoyomall.com
 DOMAIN-SUFFIX,miyoushe.com
+DOMAIN-SUFFIX,bhsr.com
+DOMAIN-SUFFIX,genshinimpact.com
+DOMAIN-SUFFIX,honkaiimpact3.com
+DOMAIN-SUFFIX,honkaistarrail.com
+DOMAIN-SUFFIX,hoyo.link
+DOMAIN-SUFFIX,hoyolab.com
+DOMAIN-SUFFIX,hoyoverse.com
+DOMAIN-SUFFIX,juequling.com
+DOMAIN-SUFFIX,mhystatic.com
+DOMAIN-SUFFIX,n0vadesktop.com
 ## >> 崩坏2
 DOMAIN-SUFFIX,benghuai.com
 ## >> 崩坏3
@@ -6749,6 +6759,7 @@ DOMAIN-SUFFIX,gitee.io
 DOMAIN-SUFFIX,oschina.net
 DOMAIN-SUFFIX,runjs.cn
 DOMAIN-SUFFIX,giteeusercontent.com
+DOMAIN-SUFFIX,moark.com
 ## > 欧朋浏览器
 DOMAIN-SUFFIX,adbxb.cn
 DOMAIN-SUFFIX,adbxb.com

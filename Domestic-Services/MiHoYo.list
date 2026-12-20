@@ -7,6 +7,15 @@ DOMAIN-SUFFIX,mihoyo.com
 DOMAIN-SUFFIX,mihoyocg.com
 DOMAIN-SUFFIX,mihoyocloud.com
 DOMAIN-SUFFIX,mihoyomall.com
+DOMAIN-SUFFIX,benghuai.com
+DOMAIN-SUFFIX,bh3.com
+DOMAIN-SUFFIX,mhyurl.cn
+DOMAIN-SUFFIX,mihayou.com
+DOMAIN-SUFFIX,mihoyogift.com
+DOMAIN-SUFFIX,miyoushe.com
+DOMAIN-SUFFIX,yuanshen.com
+DOMAIN-SUFFIX,zenlesszonezero.com
+DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$
 ## >> HoYoverse
 DOMAIN-SUFFIX,hoyoverse.com
 ## >> 崩壞3

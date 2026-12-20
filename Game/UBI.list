@@ -1,6 +1,7 @@
 ## > UBI
 DOMAIN-SUFFIX,ubi.com
 DOMAIN-SUFFIX,ubisoft.com
+DOMAIN-SUFFIX,ubisoftconnect.com
 ## >> UPlay
 DOMAIN-SUFFIX,uplay.com
 DOMAIN-SUFFIX,ubisoft-uplay-savegames.s3.amazonaws.com
