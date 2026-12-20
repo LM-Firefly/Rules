@@ -364,7 +364,7 @@
     { "file": "AI-Oversea.list", "group": "Perplexity", "slice": "AI-Oversea/Perplexity.list", "categories": ["perplexity"] },
     { "file": "AI-Oversea.list", "group": "Poe", "slice": "AI-Oversea/Poe.list", "categories": ["poe"] },
     { "file": "AI-Oversea.list", "group": "Windsurf", "slice": "AI-Oversea/Windsurf.list", "categories": ["windsurf"] },
-    { "file": "AI-Oversea.list", "group": "xAI", "slice": "AI-Oversea/xAI.list", "categories": ["xai"] },
+    { "file": "AI-Oversea.list", "group": "xAI", "slice": "AI-Oversea/XAI.list", "categories": ["xai"] },
     { "file": "AI-Oversea.list", "group": "YouMind", "slice": "AI-Oversea/YouMind.list", "categories": ["youmind"] },
     { "file": "AI-Oversea.list", "group": "其他海外 AI 服务", "slice": "AI-Oversea/AIServices-Oversea.list", "categories": ["category-ai-!cn"] }
   ]
