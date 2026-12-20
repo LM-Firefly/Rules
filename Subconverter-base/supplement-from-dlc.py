@@ -243,6 +243,72 @@ def collect_target_rules(path: Path):
     return suffix, exact, keyword, regex
 
 
+def collect_group_rules(path: Path, group: str, header_text: str = ""):
+    """只收集大表中某个分组的规则（按标题定位，包含其下所有子分组）。"""
+    lines, _ = read_text_keep_newline(path)
+    target = header_text.strip() if header_text else ("## > " + group)
+    tcf = target.casefold()
+    start = next((i for i, l in enumerate(lines) if l.strip().casefold() == tcf), -1)
+    if start == -1:
+        return None
+    boundary = max(header_level(lines[start]) or 0, 1)
+    end = len(lines)
+    for i in range(start + 1, len(lines)):
+        lv = header_level(lines[i])
+        if lv is not None and lv <= boundary:
+            end = i
+            break
+    suffix: Set[str] = set()
+    exact: Set[str] = set()
+    keyword: Set[str] = set()
+    regex: Set[str] = set()
+    _accumulate_rules(lines[start:end], suffix, exact, keyword, regex)
+    return suffix, exact, keyword, regex
+
+
+def sig_covered(clash_type: str, value: str, cov) -> bool:
+    """按「已有更宽规则也算覆盖」判断一条规则是否已存在。"""
+    suffix, exact, keyword, regex = cov
+    if clash_type == "DOMAIN-SUFFIX":
+        return value in suffix or covered_by_suffix(value, suffix) or covered_by_keyword(value, keyword)
+    if clash_type == "DOMAIN":
+        return value in exact or covered_by_suffix(value, suffix) or covered_by_keyword(value, keyword)
+    if clash_type == "DOMAIN-KEYWORD":
+        return value in keyword or any(k in value for k in keyword)
+    return value in regex
+
+
+def sig_member(clash_type: str, value: str, cov) -> bool:
+    """精确成员判断：双边补全只补另一侧确实存在的原样规则，避免按覆盖关系无限扩张。"""
+    suffix, exact, keyword, regex = cov
+    pool = {"DOMAIN-SUFFIX": suffix, "DOMAIN": exact,
+            "DOMAIN-KEYWORD": keyword, "DOMAIN-REGEX": regex}[clash_type]
+    return value in pool
+
+
+def add_lines_to_cov(cov, lines: List[str]) -> None:
+    """把刚写入的行累加进内存中的规则集合（模拟写入，dry-run 也要保持一致）。"""
+    suffix, exact, keyword, regex = cov
+    pools = {"DOMAIN-SUFFIX": suffix, "DOMAIN": exact,
+             "DOMAIN-KEYWORD": keyword, "DOMAIN-REGEX": regex}
+    for line in lines:
+        clash_type, _, value = line.partition(",")
+        pools.get(clash_type, set()).add(value)
+
+
+def dedup_rule_map(rules: Dict[str, List[str]], suffix_base: Set[str]) -> None:
+    """就地整理某一侧的规则：后缀保留最宽者，exact 被后缀覆盖时丢弃。"""
+    all_suffix = set(suffix_base) | set(rules["DOMAIN-SUFFIX"])
+    rules["DOMAIN-SUFFIX"] = sorted(
+        d for d in set(rules["DOMAIN-SUFFIX"])
+        if not any(d != o and d.endswith("." + o) for o in all_suffix)
+    )
+    cover = set(rules["DOMAIN-SUFFIX"]) | suffix_base
+    rules["DOMAIN"] = sorted({d for d in rules["DOMAIN"] if not covered_by_suffix(d, cover)})
+    rules["DOMAIN-KEYWORD"] = sorted(set(rules["DOMAIN-KEYWORD"]))
+    rules["DOMAIN-REGEX"] = sorted(set(rules["DOMAIN-REGEX"]))
+
+
 def covered_by_suffix(domain: str, suffix_set: Set[str]) -> bool:
     parts = domain.split(".")
     for i in range(len(parts)):
@@ -413,6 +479,13 @@ def main() -> int:
     cache: Dict[str, List[Rule]] = {}
     # include_attrs 镜像条目按各自目标文件收集的规则集（见下方说明），跨条目复用
     mirror_cache: Dict[str, Tuple[Set[str], Set[str], Set[str], Set[str]]] = {}
+    # 双边补全用的单文件规则缓存（切片/大表各一份，模拟写入后就地更新）
+    file_cov_cache: Dict[Path, Tuple[Set[str], Set[str], Set[str], Set[str]]] = {}
+
+    def file_cov(path: Path):
+        if path not in file_cov_cache:
+            file_cov_cache[path] = collect_target_rules(path)
+        return file_cov_cache[path]
 
     report_rows: List[str] = []
     total_added = 0
@@ -454,11 +527,8 @@ def main() -> int:
         if missing_cat and not raw_rules:
             continue
 
-        # 2) 属性过滤 + 转 Clash + 全局去重
-        new_suffix: List[str] = []
-        new_exact: List[str] = []
-        new_keyword: List[str] = []
-        new_regex: List[str] = []
+        # 2) 属性过滤 + 转 Clash：先得到完整候选集，再分别做全局去重与双边补全
+        candidates: Dict[str, List[str]] = {t: [] for t in CLASH_ORDER}
         local_seen: Set[Tuple[str, str]] = set()
         rule_meta: Dict[Tuple[str, str], Rule] = {}
 
@@ -472,54 +542,29 @@ def main() -> int:
             sig = (clash_type, value)
             if sig in local_seen:
                 continue
+            local_seen.add(sig)
+            rule_meta[sig] = rule
+            candidates[clash_type].append(value)
 
-            if clash_type == "DOMAIN-SUFFIX":
-                if value in cov_suffix or covered_by_suffix(value, cov_suffix) or covered_by_keyword(value, cov_keyword):
-                    continue
-                local_seen.add(sig)
-                rule_meta[sig] = rule
-                new_suffix.append(value)
-            elif clash_type == "DOMAIN":
-                if value in cov_exact or covered_by_suffix(value, cov_suffix) or covered_by_keyword(value, cov_keyword):
-                    continue
-                local_seen.add(sig)
-                rule_meta[sig] = rule
-                new_exact.append(value)
-            elif clash_type == "DOMAIN-KEYWORD":
-                # 已有更宽的关键字（是它的子串）时无需重复
-                if value in cov_keyword or any(k in value for k in cov_keyword):
-                    continue
-                local_seen.add(sig)
-                rule_meta[sig] = rule
-                new_keyword.append(value)
-            else:  # DOMAIN-REGEX
-                if value in cov_regex:
-                    continue
-                local_seen.add(sig)
-                rule_meta[sig] = rule
-                new_regex.append(value)
+        cov = (cov_suffix, cov_exact, cov_keyword, cov_regex)
+        additions: Dict[str, List[str]] = {
+            t: [v for v in candidates[t] if not sig_covered(t, v, cov)]
+            for t in CLASH_ORDER
+        }
 
         # 3) 候选内部去重：被同批次后缀覆盖的子域 / exact 丢弃
-        batch_suffix = set(new_suffix)
-        new_suffix = sorted(
-            d for d in new_suffix
+        batch_suffix = set(additions["DOMAIN-SUFFIX"])
+        additions["DOMAIN-SUFFIX"] = sorted(
+            d for d in additions["DOMAIN-SUFFIX"]
             if not any(
                 ".".join(d.split(".")[i:]) in batch_suffix
                 for i in range(1, len(d.split(".")))
             )
         )
-        batch_suffix = set(new_suffix)
-        new_exact = sorted(d for d in new_exact if not covered_by_suffix(d, batch_suffix))
-        new_keyword = sorted(new_keyword)
-        new_regex = sorted(new_regex)
-
-        additions = {
-            "DOMAIN-SUFFIX": new_suffix,
-            "DOMAIN": new_exact,
-            "DOMAIN-KEYWORD": new_keyword,
-            "DOMAIN-REGEX": new_regex,
-        }
-        count = sum(len(v) for v in additions.values())
+        batch_suffix = set(additions["DOMAIN-SUFFIX"])
+        additions["DOMAIN"] = sorted(d for d in additions["DOMAIN"] if not covered_by_suffix(d, batch_suffix))
+        additions["DOMAIN-KEYWORD"] = sorted(additions["DOMAIN-KEYWORD"])
+        additions["DOMAIN-REGEX"] = sorted(additions["DOMAIN-REGEX"])
 
         # 4) 分流数据流向：dlc -> 小切片（按分组标题定位）-> 聚合进大表
         #    同一批去重后的新条目同时写入切片与大表，维持「大表 ⊇ 切片」不变式
@@ -540,10 +585,35 @@ def main() -> int:
             if slice_dir:
                 slice_path = build_slice_index(repo_root, slice_dir).get(group.casefold())
 
+        # 4b) 双边补全：配对映射（切片 + 大表分组）两侧互相补齐。
+        #     切片侧：规则在大表分组里、切片文件里没有 -> 补切片；
+        #     大表侧：规则在切片里、整个大表文件都没有 -> 补大表分组
+        #     （大表侧按文件而非分组判断，避免把同一文件其它分组的规则重复灌进来）。
+        slice_repair: Dict[str, List[str]] = {t: [] for t in CLASH_ORDER}
+        big_repair: Dict[str, List[str]] = {t: [] for t in CLASH_ORDER}
+        if slice_path is not None and not include_attrs:
+            slice_cov = file_cov(slice_path)
+            big_file_cov = file_cov(target_path)
+            big_group_cov = collect_group_rules(target_path, group, entry.get("header", ""))
+            added_sigs = {(t, v) for t in CLASH_ORDER for v in additions[t]}
+            if big_group_cov is not None:
+                for t in CLASH_ORDER:
+                    for v in candidates[t]:
+                        if (t, v) in added_sigs:
+                            continue
+                        if sig_member(t, v, big_group_cov) and not sig_member(t, v, slice_cov):
+                            slice_repair[t].append(v)
+                        elif sig_member(t, v, slice_cov) and not sig_member(t, v, big_file_cov):
+                            big_repair[t].append(v)
+            new_suffix = set(additions["DOMAIN-SUFFIX"])
+            dedup_rule_map(slice_repair, new_suffix | slice_cov[0])
+            dedup_rule_map(big_repair, new_suffix | big_file_cov[0])
+
         # 4a) 生成写入目标：默认整组一个目标；配置 subgroups 时按 dlc 属性/注释段拆分。
         #     条目按 mapping 顺序匹配，attrs/sections 为空的分组是兜底
         #     （如 { "attrs": ["!cn"] } -> 库洛国际服，其余 -> 库洛中国）。
-        targets: List[Tuple[str, List[str]]] = []
+        #     每个目标带三份行：both=两侧都写，slice/big=仅补缺失的那一侧。
+        targets: List[Tuple[str, List[str], List[str], List[str], str]] = []
         if subgroups:
             buckets = [
                 {
@@ -551,44 +621,55 @@ def main() -> int:
                     "attrs": [a.lower() for a in sg.get("attrs", [])],
                     "sections": [s.casefold() for s in sg.get("sections", [])],
                     "position": sg.get("position", DEFAULT_POSITION),
-                    "lines": [],
+                    "both": [], "slice": [], "big": [],
                 }
                 for sg in subgroups
             ]
             for clash_type in CLASH_ORDER:
-                for value in additions[clash_type]:
-                    rule = rule_meta[(clash_type, value)]
-                    line = f"{clash_type},{value}"
-                    hit = next(
-                        (b for b in buckets if bucket_matches(b, rule)),
-                        None,
-                    )
-                    if hit is None:
-                        print(f"[warn] 无匹配子分组，跳过: {line} ({rel_file}/{group})", file=sys.stderr)
-                        continue
-                    hit["lines"].append(line)
-            targets = [(b["header"], b["lines"], b["position"]) for b in buckets if b["lines"]]
+                for side, values in (("both", additions[clash_type]),
+                                     ("slice", slice_repair[clash_type]),
+                                     ("big", big_repair[clash_type])):
+                    for value in values:
+                        rule = rule_meta[(clash_type, value)]
+                        line = f"{clash_type},{value}"
+                        hit = next(
+                            (b for b in buckets if bucket_matches(b, rule)),
+                            None,
+                        )
+                        if hit is None:
+                            print(f"[warn] 无匹配子分组，跳过: {line} ({rel_file}/{group})", file=sys.stderr)
+                            continue
+                        hit[side].append(line)
+            targets = [(b["header"], b["both"], b["slice"], b["big"], b["position"])
+                       for b in buckets if b["both"] or b["slice"] or b["big"]]
         else:
-            targets = [(header_text, [f"{t},{v}" for t in CLASH_ORDER for v in additions[t]],
+            targets = [(header_text,
+                        [f"{t},{v}" for t in CLASH_ORDER for v in additions[t]],
+                        [f"{t},{v}" for t in CLASH_ORDER for v in slice_repair[t]],
+                        [f"{t},{v}" for t in CLASH_ORDER for v in big_repair[t]],
                         entry.get("position", DEFAULT_POSITION))]
 
         # 先定位全部目标分组：大表缺失时绝不只写切片，否则下次运行会因全局去重而无法补回大表
-        missing = [hdr or ("## > " + group) for hdr, _, pos in targets
+        missing = [hdr or ("## > " + group) for hdr, _, _, _, pos in targets
                    if locate_group(target_path, group, hdr, pos) is None]
         if missing:
             print(f"[error] 未找到分组 {', '.join(repr(m) for m in missing)} in {rel_file}")
             errors += 1
             continue
-        if count == 0:
+        if not any(both or sl or bg for _, both, sl, bg, _ in targets):
             # 主目标无新增时仍继续：属性镜像按自身文件去重，可能仍有内容要写。
             targets = []
 
         written = 0
+        written_slice_repair = 0
+        written_big_repair = 0
         slice_ok = False
         big_ok = False
-        for hdr, lines, pos in targets:
+        for hdr, both, slice_lines, big_lines, pos in targets:
+            want_slice = both + slice_lines
+            want_big = both + big_lines
             # 切片侧：subgroups 必须精确命中子分组标题；普通条目沿用「先 group 后 header」的兼容顺序
-            if slice_path is not None:
+            if slice_path is not None and want_slice:
                 slice_loc = None
                 slice_header = ""
                 if subgroups and hdr:
@@ -601,16 +682,24 @@ def main() -> int:
                         slice_header = hdr
                 if slice_loc is None:
                     want = hdr or ("## > " + group)
-                    print(f"[warn] 切片 {slice_path.relative_to(repo_root).as_posix()} 未找到分组 '{want}'，仅写大表")
-                elif insert_into_group(slice_path, group, slice_header, lines, args.dry_run, pos):
+                    # 仅补切片的行：大表已有该规则，切片结构不接收时静默跳过，
+                    # 避免稳态下每次运行都重复告警。
+                    if both:
+                        print(f"[warn] 切片 {slice_path.relative_to(repo_root).as_posix()} 未找到分组 '{want}'，仅写大表")
+                elif insert_into_group(slice_path, group, slice_header, want_slice, args.dry_run, pos):
                     files_changed.add(slice_path.relative_to(repo_root).as_posix())
                     slice_ok = True
+                    written += len(slice_lines)
+                    written_slice_repair += len(slice_lines)
+                    add_lines_to_cov(file_cov(slice_path), want_slice)
 
-            if insert_into_group(target_path, group, hdr, lines, args.dry_run, pos):
+            if want_big and insert_into_group(target_path, group, hdr, want_big, args.dry_run, pos):
                 files_changed.add(rel_file)
                 big_ok = True
-                written += len(lines)
-            else:  # 预检通过后仍失败：运行期间文件被外部修改等
+                written += len(both) + len(big_lines)
+                written_big_repair += len(big_lines)
+                add_lines_to_cov(file_cov(target_path), want_big)
+            elif want_big:  # 预检通过后仍失败：运行期间文件被外部修改等
                 want = hdr or ("## > " + group)
                 print(f"[warn] 写入失败 '{want}' in {rel_file}")
                 errors += 1
@@ -619,20 +708,26 @@ def main() -> int:
         # 5) 更新运行态集合，避免跨分组/跨文件重复补全
         #    普通条目时 cov_* 与全局集合是同一对象，重复 update 无副作用；
         #    镜像条目时同时更新目标文件集合，保证后续镜像条目不重复写入。
-        suffix.update(new_suffix)
-        exact.update(new_exact)
-        keyword.update(new_keyword)
-        regex.update(new_regex)
-        cov_suffix.update(new_suffix)
-        cov_exact.update(new_exact)
-        cov_keyword.update(new_keyword)
-        cov_regex.update(new_regex)
+        #    双边补全的规则本来就在仓库某处，单文件缓存已在写入时就地更新。
+        suffix.update(additions["DOMAIN-SUFFIX"])
+        exact.update(additions["DOMAIN"])
+        keyword.update(additions["DOMAIN-KEYWORD"])
+        regex.update(additions["DOMAIN-REGEX"])
+        cov_suffix.update(additions["DOMAIN-SUFFIX"])
+        cov_exact.update(additions["DOMAIN"])
+        cov_keyword.update(additions["DOMAIN-KEYWORD"])
+        cov_regex.update(additions["DOMAIN-REGEX"])
 
         total_added += written
         if written:
-            detail = ", ".join(f"{t}:{len(v)}" for t, v in additions.items() if v)
+            parts = [f"{t}:{len(v)}" for t, v in additions.items() if v]
+            if written_slice_repair:
+                parts.append(f"补切片:{written_slice_repair}")
+            if written_big_repair:
+                parts.append(f"补大表:{written_big_repair}")
+            detail = ", ".join(parts)
             slice_label = slice_path.relative_to(repo_root).as_posix() if (slice_ok and slice_path is not None) else "—"
-            print(f"[+{written:>4}] {group:<24} 切片={slice_label}  大表={rel_file if big_ok else '未命中'}  ({detail})")
+            print(f"[+{written:>4}] {group:<24} 切片={slice_label}  大表={rel_file if big_ok else '—'}  ({detail})")
             report_rows.append(
                 f"| `{rel_file}` | {group} | {', '.join(categories)} | "
                 f"{'✓' if slice_ok else '—'} | {written} | {detail} |"
