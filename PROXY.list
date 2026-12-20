@@ -3609,6 +3609,12 @@ PROCESS-NAME,com.google.android.gms
 PROCESS-NAME,com.google.android.gsf
 PROCESS-NAME,com.google.android.play.games
 PROCESS-NAME,GoogleDriveFS.exe
+DOMAIN-SUFFIX,googleads-cn.com
+DOMAIN-SUFFIX,googleadservices-cn.com
+DOMAIN-SUFFIX,googleadsserving.cn
+DOMAIN-SUFFIX,googletagservices-cn.com
+DOMAIN-SUFFIX,googlevads-cn.com
+DOMAIN-SUFFIX,youtube-3rd-party.com
 ## >> AMP
 DOMAIN-SUFFIX,amp.dev
 DOMAIN-SUFFIX,ampproject.com
