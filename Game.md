@@ -102,6 +102,12 @@ Game
 
   - ## 原神
 
+- # [KuroGames](https://github.com/LM-Firefly/Rules/blob/master/Game/KuroGames.list)
+
+  - ## 库洛中国
+
+  - ## 库洛国际服
+
 - # [Nintendo](https://github.com/LM-Firefly/Rules/blob/master/Game/Nintendo.list)
 
   - ## Animal Croosing 动物森友会

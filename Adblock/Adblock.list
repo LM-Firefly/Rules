@@ -3133,6 +3133,8 @@ DOMAIN-SUFFIX,adbkwai.com
 DOMAIN-SUFFIX,adkwai.com
 DOMAIN-SUFFIX,adukwai.com
 DOMAIN-SUFFIX,e.kuaishou.cn
+## > KuroGames-ads
+DOMAIN-SUFFIX,kurogames-ads.com
 ## > [快搜] com.questions.liteai
 DOMAIN,lf-cdn-tos.bytescm.com
 DOMAIN,mssdk.volces.com

@@ -60,15 +60,23 @@ BIGLIST_TO_SLICE_DIR = {
 
 
 class Rule:
-    __slots__ = ("rtype", "value", "attrs")
+    __slots__ = ("rtype", "value", "attrs", "neg_attrs")
 
-    def __init__(self, rtype: str, value: str, attrs: Set[str]):
+    def __init__(self, rtype: str, value: str, attrs: Set[str], neg_attrs: Optional[Set[str]] = None):
         self.rtype = rtype
         self.value = value
         self.attrs = attrs
+        self.neg_attrs = neg_attrs or set()
 
     def key(self) -> Tuple[str, str]:
         return (self.rtype, self.value)
+
+    def matches_attr(self, attr: str) -> bool:
+        """属性匹配：'cn' 对应 @cn，'!cn' 对应 @!cn / @-cn。"""
+        attr = attr.lower()
+        if attr.startswith("!"):
+            return attr[1:] in self.neg_attrs
+        return attr in self.attrs
 
 
 # --------------------------------------------------------------------------- #
@@ -111,13 +119,15 @@ def _parse_line(line: str):
         return None
 
     attrs: Set[str] = set()
+    neg_attrs: Set[str] = set()
     for tok in rest:
         if tok.startswith("@-") or tok.startswith("@!"):
+            neg_attrs.add(tok[2:].lower())
             continue
         if tok.startswith("@"):
             attrs.add(tok[1:].lower())
         # '&affiliation' 仅用于数据管理，忽略
-    return ("rule", Rule(rtype, value, attrs))
+    return ("rule", Rule(rtype, value, attrs, neg_attrs))
 
 
 def parse_category(name: str, data_dir: Path, cache: Dict[str, List[Rule]],
@@ -133,7 +143,7 @@ def parse_category(name: str, data_dir: Path, cache: Dict[str, List[Rule]],
         raise FileNotFoundError(f"dlc category not found: {name}")
 
     collected: List[Rule] = []
-    seen: Set[Tuple[str, str, frozenset]] = set()
+    seen: Set[Tuple[str, str, frozenset, frozenset]] = set()
     stack.add(name)
     try:
         for raw in path.read_text(encoding="utf-8").splitlines():
@@ -142,7 +152,7 @@ def parse_category(name: str, data_dir: Path, cache: Dict[str, List[Rule]],
                 continue
             if parsed[0] == "rule":
                 rule: Rule = parsed[1]
-                sig = (rule.rtype, rule.value.lower(), frozenset(rule.attrs))
+                sig = (rule.rtype, rule.value.lower(), frozenset(rule.attrs), frozenset(rule.neg_attrs))
                 if sig not in seen:
                     seen.add(sig)
                     collected.append(rule)
@@ -153,7 +163,7 @@ def parse_category(name: str, data_dir: Path, cache: Dict[str, List[Rule]],
                         continue
                     if exclude and (exclude & inc.attrs):
                         continue
-                    sig = (inc.rtype, inc.value.lower(), frozenset(inc.attrs))
+                    sig = (inc.rtype, inc.value.lower(), frozenset(inc.attrs), frozenset(inc.neg_attrs))
                     if sig not in seen:
                         seen.add(sig)
                         collected.append(inc)
@@ -411,6 +421,7 @@ def main() -> int:
         new_keyword: List[str] = []
         new_regex: List[str] = []
         local_seen: Set[Tuple[str, str]] = set()
+        rule_meta: Dict[Tuple[str, str], Rule] = {}
 
         for rule in raw_rules:
             if rule.attrs & exclude_attrs:
@@ -427,22 +438,26 @@ def main() -> int:
                 if value in cov_suffix or covered_by_suffix(value, cov_suffix) or covered_by_keyword(value, cov_keyword):
                     continue
                 local_seen.add(sig)
+                rule_meta[sig] = rule
                 new_suffix.append(value)
             elif clash_type == "DOMAIN":
                 if value in cov_exact or covered_by_suffix(value, cov_suffix) or covered_by_keyword(value, cov_keyword):
                     continue
                 local_seen.add(sig)
+                rule_meta[sig] = rule
                 new_exact.append(value)
             elif clash_type == "DOMAIN-KEYWORD":
                 # 已有更宽的关键字（是它的子串）时无需重复
                 if value in cov_keyword or any(k in value for k in cov_keyword):
                     continue
                 local_seen.add(sig)
+                rule_meta[sig] = rule
                 new_keyword.append(value)
             else:  # DOMAIN-REGEX
                 if value in cov_regex:
                     continue
                 local_seen.add(sig)
+                rule_meta[sig] = rule
                 new_regex.append(value)
 
         # 3) 候选内部去重：被同批次后缀覆盖的子域 / exact 丢弃
@@ -469,8 +484,8 @@ def main() -> int:
 
         # 4) 分流数据流向：dlc -> 小切片（按分组标题定位）-> 聚合进大表
         #    同一批去重后的新条目同时写入切片与大表，维持「大表 ⊇ 切片」不变式
-        new_lines = [f"{t},{v}" for t in CLASH_ORDER for v in additions[t]]
         header_text = entry.get("header", "")
+        subgroups = entry.get("subgroups") or []
 
         # 显式 slice 优先：子分组（## >> X）在切片目录里可能重名（如 BMW 的 Alphabet
         # 与 Alphabet Inc.），不能靠文件名猜测。
@@ -486,41 +501,79 @@ def main() -> int:
             if slice_dir:
                 slice_path = build_slice_index(repo_root, slice_dir).get(group.casefold())
 
-        # 先定位两侧分组：大表缺失时绝不只写切片，否则下次运行会因全局去重而无法补回大表
-        big_loc = locate_group(target_path, group, header_text)
-        slice_loc = locate_group(slice_path, group) if slice_path is not None else None
-        slice_header = ""
-        if slice_loc is None and slice_path is not None and header_text:
-            # 切片里的同名分组可能是同样的子分组标题（## >> X）
-            slice_loc = locate_group(slice_path, group, header_text)
-            if slice_loc is not None:
-                slice_header = header_text
-        if big_loc is None:
-            want = header_text or ("## > " + group)
-            extra = "（切片命中，但为保证「大表 ⊇ 切片」两处都不写）" if slice_loc is not None else ""
-            print(f"[error] 未找到分组 '{want}' in {rel_file}{extra}")
+        # 4a) 生成写入目标：默认整组一个目标；配置 subgroups 时按 dlc 属性拆分。
+        #     条目按 mapping 顺序匹配，attrs 为空的分组是兜底
+        #     （如 { "attrs": ["!cn"] } -> 库洛国际服，其余 -> 库洛中国）。
+        targets: List[Tuple[str, List[str]]] = []
+        if subgroups:
+            buckets = [
+                {
+                    "header": sg.get("header", ""),
+                    "attrs": [a.lower() for a in sg.get("attrs", [])],
+                    "lines": [],
+                }
+                for sg in subgroups
+            ]
+            for clash_type in CLASH_ORDER:
+                for value in additions[clash_type]:
+                    rule = rule_meta[(clash_type, value)]
+                    line = f"{clash_type},{value}"
+                    hit = next(
+                        (b for b in buckets
+                         if not b["attrs"] or any(rule.matches_attr(a) for a in b["attrs"])),
+                        None,
+                    )
+                    if hit is None:
+                        print(f"[warn] 无匹配子分组，跳过: {line} ({rel_file}/{group})", file=sys.stderr)
+                        continue
+                    hit["lines"].append(line)
+            targets = [(b["header"], b["lines"]) for b in buckets if b["lines"]]
+        else:
+            targets = [(header_text, [f"{t},{v}" for t in CLASH_ORDER for v in additions[t]])]
+
+        # 先定位全部目标分组：大表缺失时绝不只写切片，否则下次运行会因全局去重而无法补回大表
+        missing = [hdr or ("## > " + group) for hdr, _ in targets
+                   if locate_group(target_path, group, hdr) is None]
+        if missing:
+            print(f"[error] 未找到分组 {', '.join(repr(m) for m in missing)} in {rel_file}")
             errors += 1
             continue
         if count == 0:
-            continue
-        if slice_path is not None and slice_loc is None:
-            want = header_text or ("## > " + group)
-            print(f"[warn] 切片 {slice_path.relative_to(repo_root).as_posix()} 未找到分组 '{want}'，仅写大表")
+            # 主目标无新增时仍继续：属性镜像按自身文件去重，可能仍有内容要写。
+            targets = []
 
+        written = 0
         slice_ok = False
-        if slice_loc is not None:
-            slice_ok = insert_into_group(slice_path, group, slice_header, new_lines, args.dry_run)
-            if slice_ok:
-                files_changed.add(slice_path.relative_to(repo_root).as_posix())
+        big_ok = False
+        for hdr, lines in targets:
+            # 切片侧：subgroups 必须精确命中子分组标题；普通条目沿用「先 group 后 header」的兼容顺序
+            if slice_path is not None:
+                slice_loc = None
+                slice_header = ""
+                if subgroups and hdr:
+                    slice_loc = locate_group(slice_path, group, hdr)
+                    slice_header = hdr
+                else:
+                    slice_loc = locate_group(slice_path, group)
+                    if slice_loc is None and hdr:
+                        slice_loc = locate_group(slice_path, group, hdr)
+                        slice_header = hdr
+                if slice_loc is None:
+                    want = hdr or ("## > " + group)
+                    print(f"[warn] 切片 {slice_path.relative_to(repo_root).as_posix()} 未找到分组 '{want}'，仅写大表")
+                elif insert_into_group(slice_path, group, slice_header, lines, args.dry_run):
+                    files_changed.add(slice_path.relative_to(repo_root).as_posix())
+                    slice_ok = True
 
-        big_ok = insert_into_group(target_path, group, header_text, new_lines, args.dry_run)
-        if big_ok:
-            files_changed.add(rel_file)
-        else:  # 预检通过后仍失败：运行期间文件被外部修改等
-            want = header_text or ("## > " + group)
-            print(f"[warn] 写入失败 '{want}' in {rel_file}")
-            errors += 1
-            continue
+            if insert_into_group(target_path, group, hdr, lines, args.dry_run):
+                files_changed.add(rel_file)
+                big_ok = True
+                written += len(lines)
+            else:  # 预检通过后仍失败：运行期间文件被外部修改等
+                want = hdr or ("## > " + group)
+                print(f"[warn] 写入失败 '{want}' in {rel_file}")
+                errors += 1
+                break
 
         # 5) 更新运行态集合，避免跨分组/跨文件重复补全
         #    普通条目时 cov_* 与全局集合是同一对象，重复 update 无副作用；
@@ -534,14 +587,82 @@ def main() -> int:
         cov_keyword.update(new_keyword)
         cov_regex.update(new_regex)
 
-        total_added += count
-        detail = ", ".join(f"{t}:{len(v)}" for t, v in additions.items() if v)
-        slice_label = slice_path.relative_to(repo_root).as_posix() if (slice_ok and slice_path is not None) else "—"
-        print(f"[+{count:>4}] {group:<24} 切片={slice_label}  大表={rel_file if big_ok else '未命中'}  ({detail})")
-        report_rows.append(
-            f"| `{rel_file}` | {group} | {', '.join(categories)} | "
-            f"{'✓' if slice_ok else '—'} | {count} | {detail} |"
-        )
+        total_added += written
+        if written:
+            detail = ", ".join(f"{t}:{len(v)}" for t, v in additions.items() if v)
+            slice_label = slice_path.relative_to(repo_root).as_posix() if (slice_ok and slice_path is not None) else "—"
+            print(f"[+{written:>4}] {group:<24} 切片={slice_label}  大表={rel_file if big_ok else '未命中'}  ({detail})")
+            report_rows.append(
+                f"| `{rel_file}` | {group} | {', '.join(categories)} | "
+                f"{'✓' if slice_ok else '—'} | {written} | {detail} |"
+            )
+
+        # 6) 属性镜像：把带指定属性的条目额外写入另一个文件的分组
+        #    （如 @ads -> Adblock 的 X-ads 分组）。镜像目标按自身文件去重，
+        #    与 include_attrs 条目一致；目标缺失时只告警，不影响主目标写入。
+        for mirror in entry.get("mirrors") or []:
+            m_file = mirror["file"]
+            m_group = mirror["group"]
+            m_header = mirror.get("header", "")
+            m_attrs = [a.lower() for a in mirror.get("attrs", [])]
+            m_path = repo_root / m_file
+            if not m_path.is_file():
+                print(f"[warn] 镜像目标不存在: {m_file} ({rel_file}/{group})", file=sys.stderr)
+                continue
+            m_suffix, m_exact, m_keyword, m_regex = mirror_cache.setdefault(
+                m_file, collect_target_rules(m_path))
+            m_new: Dict[str, List[str]] = {t: [] for t in CLASH_ORDER}
+            m_seen: Set[Tuple[str, str]] = set()
+            # 镜像可自带 categories（如 Google-ads 同时覆盖 google/alphabet/youtube），
+            # 未指定时继承主条目的分类。
+            m_raw: List[Rule] = []
+            for cat in (mirror.get("categories") or categories):
+                try:
+                    m_raw.extend(parse_category(cat, data_dir, cache, set()))
+                except FileNotFoundError:
+                    print(f"[warn] dlc 分类不存在: {cat} (mirror={m_group})", file=sys.stderr)
+            # 直接基于 dlc 原始条目（而非主目标去重后的 additions），
+            # 这样即使域名已存在于别处，也能像 include_attrs 条目一样镜像进来。
+            for rule in m_raw:
+                if m_attrs and not any(rule.matches_attr(a) for a in m_attrs):
+                    continue
+                clash_type = TYPE_TO_CLASH[rule.rtype]
+                value = rule.value if clash_type == "DOMAIN-REGEX" else rule.value.lower()
+                sig = (clash_type, value)
+                if sig in m_seen:
+                    continue
+                if clash_type == "DOMAIN-SUFFIX":
+                    if value in m_suffix or covered_by_suffix(value, m_suffix) or covered_by_keyword(value, m_keyword):
+                        continue
+                    m_suffix.add(value)
+                elif clash_type == "DOMAIN":
+                    if value in m_exact or covered_by_suffix(value, m_suffix) or covered_by_keyword(value, m_keyword):
+                        continue
+                    m_exact.add(value)
+                elif clash_type == "DOMAIN-KEYWORD":
+                    if value in m_keyword or any(k in value for k in m_keyword):
+                        continue
+                    m_keyword.add(value)
+                else:  # DOMAIN-REGEX
+                    if value in m_regex:
+                        continue
+                    m_regex.add(value)
+                m_seen.add(sig)
+                m_new[clash_type].append(value)
+            m_lines = [f"{t},{v}" for t in CLASH_ORDER for v in m_new[t]]
+            if not m_lines:
+                continue
+            if locate_group(m_path, m_group, m_header) is None:
+                want = m_header or ("## > " + m_group)
+                print(f"[warn] 镜像分组未找到 '{want}' in {m_file}", file=sys.stderr)
+                continue
+            if insert_into_group(m_path, m_group, m_header, m_lines, args.dry_run):
+                files_changed.add(m_file)
+                m_detail = ", ".join(f"{t}:{len(v)}" for t, v in m_new.items() if v)
+                print(f"[mirror +{len(m_lines):>3}] {m_group:<24} -> {m_file}  ({m_detail})")
+                report_rows.append(
+                    f"| `{m_file}` | {m_group} | {', '.join(categories)} | — | {len(m_lines)} | {m_detail} |"
+                )
 
     print(f"\n完成。新增 {total_added} 条，涉及 {len(files_changed)} 个文件"
           + ("（dry-run，未写入）" if args.dry_run else ""))

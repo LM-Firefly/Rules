@@ -102,6 +102,12 @@ Game
 
   - ## 原神
 
+- # [KuroGames](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/Game/KuroGames.domain.mrs)
+
+  - ## 库洛中国
+
+  - ## 库洛国际服
+
 - # [Nintendo](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/Game/Nintendo.domain.mrs)
 
   - ## Animal Croosing 动物森友会
