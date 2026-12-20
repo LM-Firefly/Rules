@@ -8,7 +8,7 @@
     "categories": "dlc data/ 目录下的分类文件名数组；include 会被递归展开",
     "exclude_attrs": "可选。按属性排除（默认 []，不排除任何属性）",
     "include_attrs": "可选（历史字段，现有条目已改用 mirrors）。只保留带指定属性的条目（如 [\"ads\"]）；镜像条目按目标文件自身去重、不按全仓库去重",
-    "subgroups": "可选。把条目按 dlc 属性拆进同一分组下的子分组：[{ \"header\": \"## >> X\", \"attrs\": [\"cn\"] }, { \"header\": \"## >> Y\" }]；按顺序匹配，attrs 为空表示兜底；'!cn' 匹配 @!cn/@-cn",
+    "subgroups": "可选。把条目按 dlc 属性/注释段拆进同一分组下的子分组：[{ \"header\": \"## >> X\", \"attrs\": [\"cn\"] }, { \"header\": \"## >> Y\", \"sections\": [\"Valorant\"] }, { \"header\": \"\" }]；按顺序匹配，attrs/sections 均留空表示兜底（header 为空 = 主分组）；'!cn' 匹配 @!cn/@-cn；sections 匹配 dlc 文件里 `# 段名` 注释（大小写不敏感）；position 默认为 before-subgroups（插到第一个子分组之前），可设 end 插到分组末尾",
     "mirrors": "可选。属性镜像：[{ \"attrs\": [\"ads\"], \"file\": \"Adblock/Adblock.list\", \"group\": \"X-ads\" }]，把带指定属性的条目额外写入镜像分组；镜像目标按自身文件去重，缺失时仅告警"
   },
   "_note": "脚本对本仓库全量规则去重，仅补全缺失域名；dlc 分类不存在会告警跳过。新增 google/microsoft 等大型分类前请评估改动量。Alphabet Inc. 必须排在 Google 之后（alphabet 分类 include google，先跑会抢占 Google 域名）。AI-Oversea 的 include 子分类必须排在 category-ai-!cn 之前（后者 include 全部子分类）；category-ai-chat-!cn 是 category-ai-!cn 的向后兼容别名，不单独映射。 Adblock/Adblock.list 的 ads 镜像用 mirrors 字段声明在对应普通条目上（如 KuroGames），镜像按目标文件自身去重、不受主目标全局去重影响。",
@@ -310,7 +310,7 @@
     { "file": "Game.list", "group": "OP", "categories": ["op"] },
     { "file": "Game.list", "group": "Playstation", "categories": ["playstation"] },
     { "file": "Game.list", "group": "Purikonejp", "categories": ["purikonejp"] },
-    { "file": "Game.list", "group": "Riot", "categories": ["riot"] },
+    { "file": "Game.list", "group": "Riot", "categories": ["riot"], "subgroups": [{ "header": "## >> League of Lengends", "sections": ["League of Legends"] }, { "header": "## >> Valorant", "sections": ["Valorant"] }, { "header": "## >> Riot Forge", "sections": ["Riot Forge"] }, { "header": "", "position": "before-subgroups" }] },
     { "file": "Game.list", "group": "Rockstar", "categories": ["rockstar"] },
     { "file": "Game.list", "group": "Steam", "categories": ["steam"] },
     { "file": "Game.list", "group": "UBI", "categories": ["ubisoft"] },

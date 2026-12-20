@@ -43,6 +43,9 @@ TYPE_TO_CLASH = {
 }
 # 新增条目的输出顺序（与人工维护风格一致：后缀优先）
 CLASH_ORDER = ["DOMAIN-SUFFIX", "DOMAIN", "DOMAIN-KEYWORD", "DOMAIN-REGEX"]
+# 新条目默认插到目标分组内第一个子分组之前，保持「主分组条目 -> 子分组」的层次；
+# mapping 条目/子分组可用 "position": "end" 改回末尾插入。
+DEFAULT_POSITION = "before-subgroups"
 # 默认不排除任何属性：dlc 的 @ads 等域名保留在各分组切片与大表中；
 # 需要丢弃时可在 mapping 条目里用 exclude_attrs 覆盖（如 ["ads"]）。
 DEFAULT_EXCLUDE_ATTRS = []
@@ -60,13 +63,17 @@ BIGLIST_TO_SLICE_DIR = {
 
 
 class Rule:
-    __slots__ = ("rtype", "value", "attrs", "neg_attrs")
+    __slots__ = ("rtype", "value", "attrs", "neg_attrs", "section")
 
-    def __init__(self, rtype: str, value: str, attrs: Set[str], neg_attrs: Optional[Set[str]] = None):
+    def __init__(self, rtype: str, value: str, attrs: Set[str], neg_attrs: Optional[Set[str]] = None,
+                 section: str = ""):
         self.rtype = rtype
         self.value = value
         self.attrs = attrs
         self.neg_attrs = neg_attrs or set()
+        # dlc 文件用 `# 段名` 注释分段（如 data/riot 的 `# Valorant`），
+        # mapping 的 subgroups 可按该段名拆分。
+        self.section = section
 
     def key(self) -> Tuple[str, str]:
         return (self.rtype, self.value)
@@ -82,7 +89,7 @@ class Rule:
 # --------------------------------------------------------------------------- #
 # dlc 解析（含 include 递归与属性筛选）
 # --------------------------------------------------------------------------- #
-def _parse_line(line: str):
+def _parse_line(line: str, section: str = ""):
     """返回 ('rule', Rule) / ('include', name, require_set, exclude_set) / None。"""
     # 去掉注释
     hash_idx = line.find("#")
@@ -127,7 +134,7 @@ def _parse_line(line: str):
         if tok.startswith("@"):
             attrs.add(tok[1:].lower())
         # '&affiliation' 仅用于数据管理，忽略
-    return ("rule", Rule(rtype, value, attrs, neg_attrs))
+    return ("rule", Rule(rtype, value, attrs, neg_attrs, section))
 
 
 def parse_category(name: str, data_dir: Path, cache: Dict[str, List[Rule]],
@@ -146,8 +153,14 @@ def parse_category(name: str, data_dir: Path, cache: Dict[str, List[Rule]],
     seen: Set[Tuple[str, str, frozenset, frozenset]] = set()
     stack.add(name)
     try:
+        section = ""
         for raw in path.read_text(encoding="utf-8").splitlines():
-            parsed = _parse_line(raw)
+            stripped = raw.strip()
+            if stripped.startswith("#"):
+                # 整行注释 = 分段标记；行尾注释不改变当前段。
+                section = stripped.lstrip("#").strip()
+                continue
+            parsed = _parse_line(raw, section)
             if parsed is None:
                 continue
             if parsed[0] == "rule":
@@ -257,12 +270,14 @@ def header_level(line: str):
     return n
 
 
-def find_group_block(lines: List[str], group: str, header_text: str = "") -> Tuple[int, int]:
+def find_group_block(lines: List[str], group: str, header_text: str = "",
+                     position: str = DEFAULT_POSITION) -> Tuple[int, int]:
     """返回 (header_index, insert_index)。找不到返回 (-1, -1)。
 
     未指定 header_text 时匹配顶级分组 `## > {group}`；指定时按完整标题行匹配
     （支持子分组 `## >> X` 或顶级段）。边界 = 下一个层级 <= 目标层级的标题行。
-    insert_index 指向分组内容末尾（跳过尾部空行）之后的位置。
+    insert_index 默认指向第一个子分组标题之前（主分组条目排在子分组前），
+    无子分组时即分组内容末尾（跳过尾部空行）；position="end" 时始终插到末尾。
     """
     target = header_text.strip() if header_text else ("## > " + group)
     target_cf = target.casefold()
@@ -286,6 +301,17 @@ def find_group_block(lines: List[str], group: str, header_text: str = "") -> Tup
         if lv is not None and lv <= boundary:
             end = i
             break
+
+    if position == "before-subgroups":
+        insert = end
+        for i in range(header + 1, end):
+            lv = header_level(lines[i])
+            if lv is not None and lv > boundary:
+                insert = i
+                break
+        while insert - 1 > header and lines[insert - 1].strip() == "":
+            insert -= 1
+        return header, insert
 
     insert = end
     while insert - 1 > header and lines[insert - 1].strip() == "":
@@ -313,10 +339,11 @@ def build_slice_index(repo_root: Path, slice_dir: str) -> Dict[str, Path]:
 
 
 def insert_into_group(path: Path, group: str, header_text: str,
-                      new_lines: List[str], dry_run: bool) -> bool:
+                      new_lines: List[str], dry_run: bool,
+                      position: str = DEFAULT_POSITION) -> bool:
     """把 new_lines 插入目标文件对应分组末尾；分组不存在返回 False。"""
     lines, newline = read_text_keep_newline(path)
-    header, insert = find_group_block(lines, group, header_text)
+    header, insert = find_group_block(lines, group, header_text, position)
     if header == -1:
         return False
     if not dry_run:
@@ -325,11 +352,23 @@ def insert_into_group(path: Path, group: str, header_text: str,
     return True
 
 
-def locate_group(path: Path, group: str, header_text: str = "") -> Optional[Tuple[int, int]]:
+def locate_group(path: Path, group: str, header_text: str = "",
+                 position: str = DEFAULT_POSITION) -> Optional[Tuple[int, int]]:
     """预检目标分组，返回 (header_index, insert_index)；不存在返回 None。"""
     lines, _ = read_text_keep_newline(path)
-    header, insert = find_group_block(lines, group, header_text)
+    header, insert = find_group_block(lines, group, header_text, position)
     return None if header == -1 else (header, insert)
+
+
+def bucket_matches(bucket: dict, rule: Rule) -> bool:
+    """subgroups 匹配：attrs 与 sections 都需满足，留空表示不限制。"""
+    attrs: List[str] = bucket["attrs"]
+    if attrs and not any(rule.matches_attr(a) for a in attrs):
+        return False
+    sections: List[str] = bucket["sections"]
+    if sections and rule.section.casefold() not in sections:
+        return False
+    return True
 
 
 # --------------------------------------------------------------------------- #
@@ -501,8 +540,8 @@ def main() -> int:
             if slice_dir:
                 slice_path = build_slice_index(repo_root, slice_dir).get(group.casefold())
 
-        # 4a) 生成写入目标：默认整组一个目标；配置 subgroups 时按 dlc 属性拆分。
-        #     条目按 mapping 顺序匹配，attrs 为空的分组是兜底
+        # 4a) 生成写入目标：默认整组一个目标；配置 subgroups 时按 dlc 属性/注释段拆分。
+        #     条目按 mapping 顺序匹配，attrs/sections 为空的分组是兜底
         #     （如 { "attrs": ["!cn"] } -> 库洛国际服，其余 -> 库洛中国）。
         targets: List[Tuple[str, List[str]]] = []
         if subgroups:
@@ -510,6 +549,8 @@ def main() -> int:
                 {
                     "header": sg.get("header", ""),
                     "attrs": [a.lower() for a in sg.get("attrs", [])],
+                    "sections": [s.casefold() for s in sg.get("sections", [])],
+                    "position": sg.get("position", DEFAULT_POSITION),
                     "lines": [],
                 }
                 for sg in subgroups
@@ -519,21 +560,21 @@ def main() -> int:
                     rule = rule_meta[(clash_type, value)]
                     line = f"{clash_type},{value}"
                     hit = next(
-                        (b for b in buckets
-                         if not b["attrs"] or any(rule.matches_attr(a) for a in b["attrs"])),
+                        (b for b in buckets if bucket_matches(b, rule)),
                         None,
                     )
                     if hit is None:
                         print(f"[warn] 无匹配子分组，跳过: {line} ({rel_file}/{group})", file=sys.stderr)
                         continue
                     hit["lines"].append(line)
-            targets = [(b["header"], b["lines"]) for b in buckets if b["lines"]]
+            targets = [(b["header"], b["lines"], b["position"]) for b in buckets if b["lines"]]
         else:
-            targets = [(header_text, [f"{t},{v}" for t in CLASH_ORDER for v in additions[t]])]
+            targets = [(header_text, [f"{t},{v}" for t in CLASH_ORDER for v in additions[t]],
+                        entry.get("position", DEFAULT_POSITION))]
 
         # 先定位全部目标分组：大表缺失时绝不只写切片，否则下次运行会因全局去重而无法补回大表
-        missing = [hdr or ("## > " + group) for hdr, _ in targets
-                   if locate_group(target_path, group, hdr) is None]
+        missing = [hdr or ("## > " + group) for hdr, _, pos in targets
+                   if locate_group(target_path, group, hdr, pos) is None]
         if missing:
             print(f"[error] 未找到分组 {', '.join(repr(m) for m in missing)} in {rel_file}")
             errors += 1
@@ -545,27 +586,27 @@ def main() -> int:
         written = 0
         slice_ok = False
         big_ok = False
-        for hdr, lines in targets:
+        for hdr, lines, pos in targets:
             # 切片侧：subgroups 必须精确命中子分组标题；普通条目沿用「先 group 后 header」的兼容顺序
             if slice_path is not None:
                 slice_loc = None
                 slice_header = ""
                 if subgroups and hdr:
-                    slice_loc = locate_group(slice_path, group, hdr)
+                    slice_loc = locate_group(slice_path, group, hdr, pos)
                     slice_header = hdr
                 else:
-                    slice_loc = locate_group(slice_path, group)
+                    slice_loc = locate_group(slice_path, group, position=pos)
                     if slice_loc is None and hdr:
-                        slice_loc = locate_group(slice_path, group, hdr)
+                        slice_loc = locate_group(slice_path, group, hdr, pos)
                         slice_header = hdr
                 if slice_loc is None:
                     want = hdr or ("## > " + group)
                     print(f"[warn] 切片 {slice_path.relative_to(repo_root).as_posix()} 未找到分组 '{want}'，仅写大表")
-                elif insert_into_group(slice_path, group, slice_header, lines, args.dry_run):
+                elif insert_into_group(slice_path, group, slice_header, lines, args.dry_run, pos):
                     files_changed.add(slice_path.relative_to(repo_root).as_posix())
                     slice_ok = True
 
-            if insert_into_group(target_path, group, hdr, lines, args.dry_run):
+            if insert_into_group(target_path, group, hdr, lines, args.dry_run, pos):
                 files_changed.add(rel_file)
                 big_ok = True
                 written += len(lines)
