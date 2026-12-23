@@ -470,6 +470,9 @@ DOMAIN-SUFFIX,playstation.com
 DOMAIN-SUFFIX,playstation.net
 DOMAIN-SUFFIX,playstationnetwork.com
 DOMAIN-SUFFIX,sonyentertainmentnetwork.com
+## > ProjectSEKAI
+DOMAIN-SUFFIX,pjsekai.sega.jp
+DOMAIN-SUFFIX,sekai.colorfulpalette.org
 ## > Purikonejp
 DOMAIN-SUFFIX,api-priconne-redive.cygames.jp
 DOMAIN-SUFFIX,omotenashi.cygames.jp

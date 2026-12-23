@@ -132,6 +132,8 @@ Game
 
 - # [PlayStation](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Game/PlayStation.yaml)
 
+- # [ProjectSEKAI](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Game/ProjectSEKAI.yaml)
+
 - # [Purikonejp](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Game/Purikonejp.yaml)
 
 - # [Riot](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Game/Riot.yaml)

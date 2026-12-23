@@ -132,6 +132,8 @@ Game
 
 - # [PlayStation](https://github.com/LM-Firefly/Rules/blob/master/Game/PlayStation.list)
 
+- # [ProjectSEKAI](https://github.com/LM-Firefly/Rules/blob/master/Game/ProjectSEKAI.list)
+
 - # [Purikonejp](https://github.com/LM-Firefly/Rules/blob/master/Game/Purikonejp.list)
 
 - # [Riot](https://github.com/LM-Firefly/Rules/blob/master/Game/Riot.list)

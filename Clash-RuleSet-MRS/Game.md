@@ -132,6 +132,8 @@ Game
 
 - # [PlayStation](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/Game/PlayStation.domain.mrs)
 
+- # [ProjectSEKAI](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/Game/ProjectSEKAI.domain.mrs)
+
 - # [Purikonejp](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/Game/Purikonejp.domain.mrs)
 
 - # [Riot](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/Game/Riot.domain.mrs)

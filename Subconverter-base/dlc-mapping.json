@@ -309,6 +309,7 @@
     { "file": "Game.list", "group": "KuroGames", "categories": ["kurogames"], "subgroups": [{ "header": "## >> 库洛国际服", "attrs": ["!cn"] }, { "header": "## >> 库洛中国" }], "mirrors": [{ "attrs": ["ads"], "file": "Adblock/Adblock.list", "group": "KuroGames-ads" }] },
     { "file": "Game.list", "group": "OP", "categories": ["op"] },
     { "file": "Game.list", "group": "Playstation", "categories": ["playstation"] },
+    { "file": "Game.list", "group": "ProjectSEKAI", "categories": ["projectsekai"] },
     { "file": "Game.list", "group": "Purikonejp", "categories": ["purikonejp"] },
     { "file": "Game.list", "group": "Riot", "categories": ["riot"], "subgroups": [{ "header": "## >> League of Lengends", "sections": ["League of Legends"] }, { "header": "## >> Valorant", "sections": ["Valorant"] }, { "header": "## >> Riot Forge", "sections": ["Riot Forge"] }, { "header": "", "position": "before-subgroups" }] },
     { "file": "Game.list", "group": "Rockstar", "categories": ["rockstar"] },
