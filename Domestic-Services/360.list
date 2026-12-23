@@ -259,14 +259,24 @@ DOMAIN-SUFFIX,g9hc4.cn
 DOMAIN-SUFFIX,360pay.cn
 DOMAIN-SUFFIX,qftexpay.cn
 ## >> 奇虎360
+DOMAIN-SUFFIX,360jie.com
+DOMAIN-SUFFIX,360taojin.com
 DOMAIN-SUFFIX,360zhushou.com
 DOMAIN-SUFFIX,kouxin.cn
 DOMAIN-SUFFIX,kouxin.com
 DOMAIN-SUFFIX,kouxin.net
+DOMAIN-SUFFIX,ludashi.com
+DOMAIN-SUFFIX,nzwgs.com
 DOMAIN-SUFFIX,qhimg.com
+DOMAIN-SUFFIX,qhimgs5.com
+DOMAIN-SUFFIX,qhimgs6.com
 DOMAIN-SUFFIX,qihoo.com
 DOMAIN-SUFFIX,shanghaiqihu.cn
 DOMAIN-SUFFIX,shanghaiqihu.com
+DOMAIN-SUFFIX,useso.com
+DOMAIN-SUFFIX,xiaoluyouxuan.com
+DOMAIN-SUFFIX,xiaoluzhidian.com
+DOMAIN-SUFFIX,youhua.com
 ## >> 奇虎api
 DOMAIN-SUFFIX,qihuapi.cn
 DOMAIN-SUFFIX,qihuapi.com

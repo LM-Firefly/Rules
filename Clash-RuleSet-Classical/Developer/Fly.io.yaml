@@ -1,0 +1,5 @@
+﻿payload:
+  ## >> Fly.io
+  - DOMAIN-SUFFIX,fly-metrics.net
+  - DOMAIN-SUFFIX,fly.dev
+  - DOMAIN-SUFFIX,fly.io

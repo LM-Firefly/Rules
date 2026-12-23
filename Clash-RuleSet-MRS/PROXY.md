@@ -642,7 +642,7 @@
 
 - # [Google](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Google.domain.mrs)
 
-  - ## AMP
+  - ## Alphabet Inc.
 
   - ## Android
 

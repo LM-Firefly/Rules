@@ -1,0 +1,4 @@
+﻿payload:
+  ## >> Homebrew
+  - DOMAIN-SUFFIX,brew.sh
+  - DOMAIN,homebrew.bintray.com

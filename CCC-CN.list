@@ -1,5 +1,5 @@
 ## > CDN-CN
-# 360云
+## > 360云
 IP-CIDR,101.197.0.0/16,no-resolve
 IP-CIDR,101.198.0.0/17,no-resolve
 IP-CIDR,101.198.128.0/24,no-resolve
@@ -2702,7 +2702,7 @@ IP-CIDR6,2402:4e00::/32,no-resolve
 IP-CIDR6,2402:4e00::/33,no-resolve
 IP-CIDR6,2402:4e00::/35,no-resolve
 IP-CIDR6,2402:4e00:d018::/45,no-resolve
-# 网易云
+## > 网易云
 IP-CIDR,42.186.0.0/17,no-resolve
 IP-CIDR,42.186.0.0/16,no-resolve
 IP-CIDR,42.186.128.0/17,no-resolve
@@ -2809,3 +2809,11 @@ IP-CIDR,223.252.210.0/23,no-resolve
 IP-CIDR,223.252.212.0/24,no-resolve
 IP-CIDR,223.252.221.0/24,no-resolve
 IP-CIDR,223.252.222.0/24,no-resolve
+## > Others
+DOMAIN-SUFFIX,aocde.com
+DOMAIN-SUFFIX,chuangcache.com
+DOMAIN-SUFFIX,chuangcdn.com
+DOMAIN-SUFFIX,dfyun.com.cn
+DOMAIN-SUFFIX,funcdn.com
+DOMAIN-SUFFIX,hydun.com
+DOMAIN-SUFFIX,jiashule.com

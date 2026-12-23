@@ -124,8 +124,6 @@
 
   - ## 网站宝
 
-- # [Qihoo360](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Domestic-Services/Qihoo360.yaml)
-
 - # [36kr](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Domestic-Services/36kr.yaml)
 
 - # [4399](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Domestic-Services/4399.yaml)
@@ -788,23 +786,37 @@
 
 - # [米哈游](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Domestic-Services/MiHoYo.yaml)
 
-  - ## HoYoverse
+  - ## 崩坏2
 
-  - ## 崩壞3
+  - ## 崩坏3
 
-  - ## 短网址
-
-  - ## HoYoLab
-
-  - ## 绝区零
-
-  - ## n0va
+  - ## 星穹铁道
 
   - ## 未定事件簿
 
+  - ## 原神
+
+  - ## 绝区零
+
+  - ## MiHoYo-ads
+
+  - ## HoYoverse
+
+  - ## 原神-OverSea
+
+  - ## 崩壞3
+
   - ## 星穹鐵道
 
-  - ## 原神
+  - ## 短網址
+
+  - ## HoYoLab
+
+  - ## n0va
+
+  - ## 絕區零(Zenless Zone Zero)
+
+  - ## MiHoYo-ads-OverSea
 
 - # [米物](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Domestic-Services/MiWu.yaml)
 
@@ -878,8 +890,6 @@
 
 - # [苏宁](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Domestic-Services/SuNing.yaml)
 
-- # [Teambition](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Domestic-Services/Teambition.yaml)
-
 - # [UC](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Domestic-Services/UC.yaml)
 
   - ## Quark浏览器
@@ -899,6 +909,8 @@
 - # [红马传媒(大麦网)](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Domestic-Services/DaMai.yaml)
 
 - # [钉钉](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Domestic-Services/DingTalk.yaml)
+
+- # [Teambition](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Domestic-Services/Teambition.yaml)
 
 - # [菜鸟裹裹](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/Domestic-Services/CaiNiao.yaml)
 

@@ -2,16 +2,23 @@
   "_source": "https://github.com/v2fly/domain-list-community",
   "_schema": {
     "file": "目标 .list 文件相对仓库根路径",
-    "group": "目标分组名（## > 后面的文本，匹配时仅大小写不敏感）",
-    "header": "可选。直接指定完整标题行（用于子分组 '## >> X' 或顶级段），优先于 group",
-    "slice": "可选。切片文件相对仓库根路径；用于切片内同名分组无法按 group 唯一定位的情况",
-    "categories": "dlc data/ 目录下的分类文件名数组；include 会被递归展开",
+    "group": "目标分组名（`## >` 后的文本，匹配时仅大小写不敏感）；mappings 条目必填",
+    "header": "可选。直接指定完整标题行（用于子分组 `## >> X` 或顶级段），优先于 group",
+    "slice": "可选。切片文件相对仓库根路径；省略时按大表对应的切片目录自动按 group 匹配。用于写入及与大表分组的双边补全",
+    "categories": "dlc data/ 目录下的分类文件名数组（兼容旧字段名 dlc）；include 会被递归展开",
     "exclude_attrs": "可选。按属性排除（默认 []，不排除任何属性）",
-    "include_attrs": "可选（历史字段，现有条目已改用 mirrors）。只保留带指定属性的条目（如 [\"ads\"]）；镜像条目按目标文件自身去重、不按全仓库去重",
-    "subgroups": "可选。把条目按 dlc 属性/注释段拆进同一分组下的子分组：[{ \"header\": \"## >> X\", \"attrs\": [\"cn\"] }, { \"header\": \"## >> Y\", \"sections\": [\"Valorant\"] }, { \"header\": \"\" }]；按顺序匹配，attrs/sections 均留空表示兜底（header 为空 = 主分组）；'!cn' 匹配 @!cn/@-cn；sections 匹配 dlc 文件里 `# 段名` 注释（大小写不敏感）；position 默认为 before-subgroups（插到第一个子分组之前），可设 end 插到分组末尾",
-    "mirrors": "可选。属性镜像：[{ \"attrs\": [\"ads\"], \"file\": \"Adblock/Adblock.list\", \"group\": \"X-ads\" }]，把带指定属性的条目额外写入镜像分组；镜像目标按自身文件去重，缺失时仅告警"
+    "include_attrs": "可选（历史字段，现有条目已改用 mirrors）。只保留带指定属性的条目（如 [\"ads\"]）；该条目按目标文件自身去重、不按全仓库去重",
+    "subgroups": "可选。把条目按 dlc 属性/注释段拆进同一分组下的子分组：[{ \"header\": \"## >> X\", \"attrs\": [\"cn\"] }, { \"header\": \"## >> Y\", \"sections\": [\"Valorant\"] }, { \"header\": \"\" }]；按顺序匹配，attrs/sections 均留空表示兜底（header 为空 = 主分组）；'!cn' 匹配 @!cn/@-cn；sections 匹配 dlc 文件里 `# 段名` 注释（大小写不敏感）；position 默认为 before-subgroups，可设 end",
+    "position": "可选。插入位置：before-subgroups（默认，主分组条目插到第一个子分组之前）或 end（分组末尾）",
+    "mirrors": "可选。额外写入：[{ \"attrs\": [\"ads\"], \"file\": \"Adblock/Adblock.list\", \"group\": \"X-ads\" }]，把匹配属性的条目再写入镜像分组；attrs 留空表示全部规则（用于把分类 fan-out 到多个切片），可用 header 指定子分组、categories 覆盖来源分类；镜像目标按自身文件去重，不受全仓库去重影响，缺失时仅告警",
+    "slice_dir": "可选。切片目录相对仓库根路径；该文件内每个标题与目录下同名标题的 .list 双向同步（在 mappings 之后执行，同一轮生效）；skip_headers 可跳过指定标题",
+    "skip_headers": "可选（slice_dir / slice_dirs 条目内）。同步时跳过的标题行数组，例如 [\"## > UC\"]",
+    "route_includes": "可选。按 dlc include 溯源把新规则写进最匹配的子分组 Header（同名 -> 唯一前缀 -> 规则重叠率），通常与 slice_dir 配合",
+    "route_fallback": "可选。route_includes 匹配不到时写入的 Header（留空 = 主分组）",
+    "slice_dirs": "顶层可选。独立的切片同步声明 [{ \"file\": \"AI-Oversea.list\", \"slice_dir\": \"AI-Oversea\" }]，不依赖 dlc 分类",
+    "syncs": "顶层可选。多分组双向同步：[{ \"members\": [{ \"file\": \"X.list\", \"group\": \"Y\", \"header\": \"## >> Z\" }], \"types\": [\"DOMAIN-SUFFIX\"] }]；成员取并集后互相补齐，types 默认四种域名规则"
   },
-  "_note": "脚本对本仓库全量规则去重，仅补全缺失域名；dlc 分类不存在会告警跳过。新增 google/microsoft 等大型分类前请评估改动量。Alphabet Inc. 必须排在 Google 之后（alphabet 分类 include google，先跑会抢占 Google 域名）。AI-Oversea 的 include 子分类必须排在 category-ai-!cn 之前（后者 include 全部子分类）；category-ai-chat-!cn 是 category-ai-!cn 的向后兼容别名，不单独映射。 Adblock/Adblock.list 的 ads 镜像用 mirrors 字段声明在对应普通条目上（如 KuroGames），镜像按目标文件自身去重、不受主目标全局去重影响。",
+  "_note": "脚本对本仓库全量规则去重，仅补全缺失域名；dlc 分类不存在会告警跳过。mirrors / include_attrs 按目标文件自身去重，不受全仓库去重影响（Adblock/Adblock.list 的 ads 镜像用 mirrors 声明在对应普通条目上，如 KuroGames）。新增 google/microsoft 等大型分类前请评估改动量。Alphabet Inc. 必须排在 Google 之后（alphabet 分类 include google，先跑会抢占 Google 域名）。AI-Oversea 的具体 include 子分类必须排在 category-ai-!cn 之前（后者 include 全部子分类）；category-ai-chat-!cn 是 category-ai-!cn 的向后兼容别名，不单独映射。slice_dir / slice_dirs 按标题精确配对做双向并集，大表侧不会重复写入文件内其它分组已有的规则；skip_headers 用于排除粒度不合适的标题（如 `## > UC`）。route_includes 在 mappings 之后按 include 溯源分流，匹配不到时用 route_fallback。",
   "mappings": [
     { "file": "GlobalMedia.list", "group": "AbemaTV", "categories": ["abema"] },
     { "file": "GlobalMedia.list", "group": "AFP", "categories": ["afp"] },
@@ -89,7 +96,7 @@
     { "file": "PROXY.list", "group": "Gitlab", "categories": ["gitlab"] },
     { "file": "PROXY.list", "group": "Globalsign", "categories": ["globalsign"] },
     { "file": "PROXY.list", "group": "Godaddy", "categories": ["godaddy"] },
-    { "file": "PROXY.list", "group": "Google", "header": "## 🙈 Google", "slice": "PROXY/Google.list", "categories": ["google"], "mirrors": [{ "attrs": ["ads"], "file": "Adblock/Adblock.list", "group": "Google-ads", "categories": ["google", "alphabet", "youtube"] }] },
+    { "file": "PROXY.list", "group": "Google", "header": "## 🙈 Google", "slice": "PROXY/Google.list", "categories": ["google"], "mirrors": [{ "attrs": ["ads"], "file": "Adblock/Adblock.list", "group": "Google-ads", "categories": ["google", "alphabet", "youtube"] }, { "attrs": [], "file": "Developer/Android.list", "group": "Android", "header": "## >> Android", "categories": ["android"] }, { "attrs": [], "file": "Developer/Category-container.list", "group": "Category-container", "header": "## >> Category-container", "categories": ["category-container"] }, { "attrs": [], "file": "Developer/Dart.list", "group": "Dart", "header": "## >> Dart", "categories": ["dart"] }, { "attrs": [], "file": "Developer/Fastlane.list", "group": "Fastlane", "header": "## >> Fastlane", "categories": ["fastlane"] }, { "attrs": [], "file": "Developer/Firebase.list", "group": "Firebase", "header": "## >> Firebase", "categories": ["firebase"] }, { "attrs": [], "file": "Developer/Flutter.list", "group": "Flutter", "header": "## >> Flutter", "categories": ["flutter"] }, { "attrs": [], "file": "Developer/Golang.list", "group": "Golang", "header": "## >> Golang", "categories": ["golang"] }, { "attrs": [], "file": "Developer/Polymer.list", "group": "Polymer", "header": "## >> Polymer", "categories": ["polymer"] }, { "attrs": [], "file": "Developer/V8.list", "group": "V8", "header": "## >> V8", "categories": ["v8"] }] },
     { "file": "PROXY.list", "group": "Alphabet Inc.", "header": "## >> Alphabet Inc.", "slice": "PROXY/Google.list", "categories": ["alphabet"] },
     { "file": "PROXY.list", "group": "Gucci", "categories": ["gucci"] },
     { "file": "PROXY.list", "group": "HashiCorp", "categories": ["hashicorp"] },
@@ -124,7 +131,6 @@
     { "file": "PROXY.list", "group": "Mozilla", "categories": ["mozilla"], "mirrors": [{ "attrs": ["ads"], "file": "Adblock/Adblock.list", "group": "Mozilla-ads" }] },
     { "file": "PROXY.list", "group": "Naver", "categories": ["naver"] },
     { "file": "PROXY.list", "group": "Nike", "categories": ["nike"] },
-    { "file": "PROXY.list", "group": "NixOS", "header": "## >> NixOS", "categories": ["nixos"] },
     { "file": "PROXY.list", "group": "OpenAI", "categories": ["openai"], "mirrors": [{ "attrs": ["ads"], "file": "Adblock/Adblock.list", "group": "OpenAI-ads", "categories": ["openai", "category-ai-!cn"] }] },
     { "file": "PROXY.list", "group": "PayPal", "categories": ["paypal"] },
     { "file": "PROXY.list", "group": "Pinterest", "categories": ["pinterest"] },
@@ -217,7 +223,7 @@
     { "file": "Domestic.list", "group": "美图网", "categories": ["meitu"] },
     { "file": "Domestic.list", "group": "美团", "categories": ["meituan"] },
     { "file": "Domestic.list", "group": "魅族", "categories": ["meizu"] },
-    { "file": "Domestic.list", "group": "米哈游", "categories": ["mihoyo"], "mirrors": [{ "attrs": ["ads"], "file": "Adblock/Adblock.list", "group": "米哈游-ads", "categories": ["mihoyo", "hoyoverse"] }] },
+    { "file": "Domestic.list", "group": "米哈游", "slice": "Domestic-Services/MiHoYo.list", "categories": ["mihoyo-cn"], "mirrors": [{ "attrs": ["ads"], "file": "Adblock/Adblock.list", "group": "米哈游-ads", "categories": ["mihoyo", "hoyoverse"] }] },
     { "file": "Domestic.list", "group": "蘑菇街", "categories": ["mogujie"] },
     { "file": "Domestic.list", "group": "墨迹天气", "categories": ["moji"], "mirrors": [{ "attrs": ["ads"], "file": "Adblock/Adblock.list", "group": "墨迹-ads" }] },
     { "file": "Domestic.list", "group": "奶牛快传", "categories": ["cowtransfer"] },
@@ -230,7 +236,7 @@
     { "file": "Domestic.list", "group": "TapTap", "categories": ["taptap"] },
     { "file": "Domestic.list", "group": "腾讯", "categories": ["tencent"], "mirrors": [{ "attrs": ["ads"], "file": "Adblock/Adblock.list", "group": "腾讯-ads" }] },
     { "file": "Domestic.list", "group": "Vivo", "categories": ["vivo"] },
-    { "file": "Domestic.list", "group": "网易", "categories": ["netease"], "mirrors": [{ "attrs": ["ads"], "file": "Adblock/Adblock.list", "group": "网易-ads" }] },
+    { "file": "Domestic.list", "group": "网易", "slice": "Domestic-Services/Netease.list", "categories": ["netease"], "mirrors": [{ "attrs": ["ads"], "file": "Adblock/Adblock.list", "group": "网易-ads" }] },
     { "file": "Domestic.list", "group": "喜马拉雅", "categories": ["ximalaya"], "mirrors": [{ "attrs": ["ads"], "file": "Adblock/Adblock.list", "group": "喜马拉雅-ads" }] },
     { "file": "Domestic.list", "group": "小米", "categories": ["xiaomi"], "mirrors": [{ "attrs": ["ads"], "file": "Adblock/Adblock.list", "group": "小米-ads" }] },
     { "file": "Domestic.list", "group": "Sina (新浪)", "categories": ["sina"], "mirrors": [{ "attrs": ["ads"], "file": "Adblock/Adblock.list", "group": "新浪-ads" }] },
@@ -288,7 +294,7 @@
     { "file": "Domestic.list", "header": "## >> Teambition", "group": "Teambition", "categories": ["teambition"] },
     { "file": "Domestic.list", "group": "TigerFintech 老虎证券", "categories": ["itiger"] },
     { "file": "Domestic.list", "group": "同程", "categories": ["tongcheng"] },
-    { "file": "Domestic.list", "group": "UC", "categories": ["uc"], "mirrors": [{ "attrs": ["ads"], "file": "Adblock/Adblock.list", "group": "UC-ads" }] },
+    { "file": "Domestic.list", "group": "UC", "header": "## >> UC", "slice": "Domestic-Services/UC.list", "categories": ["uc"], "mirrors": [{ "attrs": ["ads"], "file": "Adblock/Adblock.list", "group": "UC-ads" }] },
     { "file": "Domestic.list", "group": "UCloud", "categories": ["ucloud"] },
     { "file": "Domestic.list", "group": "UnionPay (中国银联)", "categories": ["unionpay"] },
     { "file": "Domestic.list", "group": "凡客诚品", "categories": ["vancl"] },
@@ -317,7 +323,7 @@
     { "file": "Game.list", "group": "UBI", "categories": ["ubisoft"] },
     { "file": "Game.list", "group": "Xbox", "categories": ["xbox"] },
     { "file": "Game.list", "header": "## > Nintendo", "group": "Nintendo", "categories": ["nintendo"] },
-    { "file": "Game.list", "header": "## >> HoYoverse", "group": "HoYoverse", "categories": ["hoyoverse"] },
+    { "file": "Game.list", "header": "## >> HoYoverse", "group": "HoYoverse", "slice": "Game/MiHoYo.list", "categories": ["hoyoverse"] },
     { "file": "Game.list", "header": "## >> Mojang", "group": "Mojang", "categories": ["mojang"] },
     { "file": "Game.list", "header": "## >> Bethesda", "group": "Bethesda", "categories": ["bethesda"] },
 
@@ -337,7 +343,7 @@
     { "file": "GlobalMedia.list", "group": "NYPost", "categories": ["nypost"] },
     { "file": "GlobalMedia.list", "group": "NY Times", "categories": ["nytimes"] },
     { "file": "GlobalMedia.list", "group": "PBS", "categories": ["pbs"] },
-    { "file": "GlobalMedia.list", "group": "Pornhub", "categories": ["pornhub"] },
+    { "file": "GlobalMedia.list", "group": "Pornhub", "slice": "Global-Services/Pornhub.list", "categories": ["pornhub"] },
     { "file": "GlobalMedia.list", "group": "RTHK 香港电台", "categories": ["rthk"] },
     { "file": "GlobalMedia.list", "group": "TVB", "categories": ["tvb"] },
     { "file": "GlobalMedia.list", "group": "TVER", "categories": ["tver"] },
@@ -346,6 +352,7 @@
     { "file": "GlobalMedia.list", "group": "Voxmedia", "categories": ["voxmedia"] },
     { "file": "GlobalMedia.list", "group": "YouTube", "categories": ["youtube"] },
     { "file": "GlobalMedia.list", "group": "ZeeTV", "categories": ["zeetv"] },
+
     { "file": "AI-Oversea.list", "group": "Anthropic", "slice": "AI-Oversea/Anthropic.list", "categories": ["anthropic"] },
     { "file": "AI-Oversea.list", "group": "ByteDance AI OverSea", "slice": "AI-Oversea/ByteDanceAIOverseas.list", "categories": ["bytedance-ai-!cn"] },
     { "file": "AI-Oversea.list", "group": "Cerebras", "slice": "AI-Oversea/Cerebras.list", "categories": ["cerebras"] },
@@ -367,7 +374,21 @@
     { "file": "AI-Oversea.list", "group": "Windsurf", "slice": "AI-Oversea/Windsurf.list", "categories": ["windsurf"] },
     { "file": "AI-Oversea.list", "group": "xAI", "slice": "AI-Oversea/XAI.list", "categories": ["xai"] },
     { "file": "AI-Oversea.list", "group": "YouMind", "slice": "AI-Oversea/YouMind.list", "categories": ["youmind"] },
-    { "file": "AI-Oversea.list", "group": "其他海外 AI 服务", "slice": "AI-Oversea/AIServices-Oversea.list", "categories": ["category-ai-!cn"] }
+    { "file": "AI-Oversea.list", "group": "其他海外 AI 服务", "slice": "AI-Oversea/AIServices-Oversea.list", "categories": ["category-ai-!cn"] },
+
+    { "file": "CCC-CN.list", "group": "CDN-CN", "categories": ["category-cdn-cn"], "route_includes": true, "route_fallback": "## > Others" },
+    { "file": "CCC-Global.list", "group": "CDN-Global", "categories": ["category-cdn-!cn"], "route_includes": true, "route_fallback": "## > Others" },
+    { "file": "Developer.list", "group": "Developer", "categories": ["category-dev"], "slice_dir": "Developer", "route_includes": true, "route_fallback": "## > Others", "mirrors": [{ "attrs": [], "file": "Developer/Facebook-dev.list", "group": "Facebook-dev", "header": "## >> Facebook-dev", "categories": ["facebook-dev"] }, { "attrs": [], "file": "Developer/Github.list", "group": "Github", "header": "## >> Github", "categories": ["github"] }, { "attrs": [], "file": "Developer/Stackexchange.list", "group": "Stackexchange", "header": "## >> Stackexchange", "categories": ["stackexchange"] }, { "attrs": [], "file": "Developer/Vercel.list", "group": "Vercel", "header": "## >> Vercel", "categories": ["vercel"] }, { "attrs": [], "file": "Developer/Jetbrains.list", "group": "Jetbrains", "header": "## >> Jetbrains", "categories": ["jetbrains"] }, { "attrs": [], "file": "Developer/Intel-dev.list", "group": "Intel-dev", "header": "## >> Intel-dev", "categories": ["intel-dev"] }, { "attrs": [], "file": "Developer/WIX.list", "group": "WIX", "header": "## >> WIX", "categories": ["wix"] }, { "attrs": [], "file": "Developer/Hashicorp.list", "group": "Hashicorp", "header": "## >> Hashicorp", "categories": ["hashicorp"] }, { "attrs": [], "file": "Developer/Wordpress.list", "group": "Wordpress", "header": "## >> Wordpress", "categories": ["wordpress"] }, { "attrs": [], "file": "Developer/Canonical.list", "group": "Canonical", "header": "## >> Canonical", "categories": ["canonical"] }, { "attrs": [], "file": "Developer/Python.list", "group": "Python", "header": "## >> Python", "categories": ["python"] }, { "attrs": [], "file": "Developer/Gitlab.list", "group": "Gitlab", "header": "## >> Gitlab", "categories": ["gitlab"] }, { "attrs": [], "file": "Developer/Rust.list", "group": "Rust", "header": "## >> Rust", "categories": ["rust"] }, { "attrs": [], "file": "Developer/Sourceforge.list", "group": "Sourceforge", "header": "## >> Sourceforge", "categories": ["sourceforge"] }, { "attrs": [], "file": "Developer/Docker.list", "group": "Docker", "header": "## >> Docker", "categories": ["docker"] }, { "attrs": [], "file": "Developer/Java.list", "group": "Java", "header": "## >> Java", "categories": ["java"] }, { "attrs": [], "file": "Developer/Jfrog.list", "group": "Jfrog", "header": "## >> Jfrog", "categories": ["jfrog"] }, { "attrs": [], "file": "Developer/Thelinuxfoundation.list", "group": "Thelinuxfoundation", "header": "## >> Thelinuxfoundation", "categories": ["thelinuxfoundation"] }, { "attrs": [], "file": "Developer/Gitbook.list", "group": "Gitbook", "header": "## >> Gitbook", "categories": ["gitbook"] }, { "attrs": [], "file": "Developer/Unity.list", "group": "Unity", "header": "## >> Unity", "categories": ["unity"] }, { "attrs": [], "file": "Developer/Redhat.list", "group": "Redhat", "header": "## >> Redhat", "categories": ["redhat"] }, { "attrs": [], "file": "Developer/Sentry.list", "group": "Sentry", "header": "## >> Sentry", "categories": ["sentry"] }] }
+  ],
+  "slice_dirs": [
+    { "file": "AI-Oversea.list", "slice_dir": "AI-Oversea" },
+    { "file": "CCC-CN.list", "slice_dir": "CCC-CN" },
+    { "file": "CCC-Global.list", "slice_dir": "CCC-Global" },
+    { "file": "PROXY.list", "slice_dir": "PROXY" },
+    { "file": "Domestic.list", "slice_dir": "Domestic-Services" },
+    { "file": "GlobalMedia.list", "slice_dir": "Global-Services" },
+    { "file": "Apple.list", "slice_dir": "Apple" },
+    { "file": "Game.list", "slice_dir": "Game" }
   ],
   "syncs": [
     { "members": [
@@ -411,6 +432,17 @@
       { "file": "PROXY/Google.list", "group": "Google", "header": "## >> YouTube" } ] },
     { "members": [
       { "file": "Adblock/Adblock.list", "group": "Google-ads" },
-      { "file": "PROXY/Google.list", "group": "Google", "header": "## >> Google-ads" } ] }
+      { "file": "PROXY/Google.list", "group": "Google", "header": "## >> Google-ads" } ] },
+    { "members": [
+      { "file": "Domestic.list", "group": "米哈游" },
+      { "file": "Game.list", "group": "米哈游" },
+      { "file": "Domestic-Services/MiHoYo.list", "group": "米哈游" },
+      { "file": "Game/MiHoYo.list", "group": "米哈游" } ] },
+    { "members": [
+      { "file": "Game.list", "group": "HoYoverse", "header": "## >> HoYoverse" },
+      { "file": "PROXY.list", "group": "HoYoverse", "header": "## >> HoYoverse" } ] },
+    { "members": [
+      { "file": "PROXY/Github.list", "group": "Github", "header": "## > Github" },
+      { "file": "Developer/Github.list", "group": "Github", "header": "## >> Github" } ] }
   ]
 }

@@ -14,6 +14,8 @@ dlc 条目 -> Clash 规则映射：
 
 去重：候选域名若已被任意现有 DOMAIN-SUFFIX（含父域）、DOMAIN、DOMAIN-KEYWORD 覆盖则跳过。
 天然幂等：补进去的条目在下次运行时已属于现有规则，不会被重复添加。
+slice_dir：mapping 条目可指定切片目录，大表内每个标题与目录下同名标题的 .list 双向同步（在 mappings 之后执行）。
+route_includes：按 dlc include 溯源把新规则写进对应 Header（同名 -> 唯一前缀 -> 规则重叠率）。
 
 用法：
   python supplement-from-dlc.py --data-dir path/to/domain-list-community/data
@@ -462,6 +464,166 @@ def bucket_matches(bucket: dict, rule: Rule) -> bool:
     return True
 
 
+def header_name(line: str) -> str:
+    """去掉 `##` 与 `>` 标记，返回标题名。"""
+    s = line.strip().lstrip("#").strip()
+    return s.lstrip(">").strip()
+
+
+def first_header_line(path: Path) -> str:
+    """返回文件里第一个标题行（用于把切片与同名分组配对）。"""
+    for line in path.read_bytes().decode("utf-8", "ignore").splitlines():
+        if header_level(line) is not None:
+            return line.strip()
+    return ""
+
+
+def normalize_name(name: str) -> str:
+    """标题/分类名归一化：忽略大小写、空格、点、横线与标点。"""
+    return re.sub(r"[^a-z0-9]", "", name.casefold())
+
+
+def cov_pairs(cov) -> Set[Tuple[str, str]]:
+    """把 collect_target_rules 的四个集合还原成 (类型, 值) 集合。"""
+    suffix, exact, keyword, regex = cov
+    return ({("DOMAIN-SUFFIX", v) for v in suffix}
+            | {("DOMAIN", v) for v in exact}
+            | {("DOMAIN-KEYWORD", v) for v in keyword}
+            | {("DOMAIN-REGEX", v) for v in regex})
+
+
+def include_provenance(categories: List[str], data_dir: Path):
+    """按 include 递归溯源，返回 (规则 -> 最深 include 名, include 名 -> 规则集合)。
+
+    展开顺序与 parse_category 一致：同一规则多次出现时，归入首次命中的最深 include。
+    """
+    prov: Dict[Tuple[str, str], str] = {}
+    by_include: Dict[str, Set[Tuple[str, str]]] = {}
+
+    def walk(name: str, stack: Set[str]) -> None:
+        path = data_dir / name
+        if name in stack or not path.is_file():
+            return
+        stack = stack | {name}
+        section = ""
+        for raw in path.read_text(encoding="utf-8").splitlines():
+            stripped = raw.strip()
+            if stripped.startswith("#"):
+                section = stripped.lstrip("#").strip()
+                continue
+            parsed = _parse_line(raw, section)
+            if parsed is None:
+                continue
+            if parsed[0] == "include":
+                walk(parsed[1], stack)
+                continue
+            rule: Rule = parsed[1]
+            clash_type = TYPE_TO_CLASH[rule.rtype]
+            value = rule.value if clash_type == "DOMAIN-REGEX" else rule.value.lower()
+            sig = (clash_type, value)
+            if sig in prov:
+                continue
+            prov[sig] = name
+            by_include.setdefault(name, set()).add(sig)
+
+    for cat in categories:
+        walk(cat, set())
+    return prov, by_include
+
+
+def route_include(include: str, headers: List[str],
+                  header_rules: Dict[str, Set[Tuple[str, str]]],
+                  include_rules: Set[Tuple[str, str]], threshold: float = 0.8) -> str:
+    """把 dlc include 归到最匹配的 Header：同名 -> 唯一前缀 -> 规则重叠率。"""
+    norm = normalize_name(include)
+    exact = [h for h in headers if normalize_name(h) == norm]
+    if len(exact) == 1:
+        return exact[0]
+    prefix = [h for h in headers
+              if normalize_name(h).startswith(norm) or norm.startswith(normalize_name(h))]
+    if len(prefix) == 1:
+        return prefix[0]
+    if not include_rules:
+        return ""
+    scored = sorted(((len(include_rules & header_rules.get(h, set())), h) for h in headers),
+                    reverse=True)
+    best, name = scored[0]
+    second = scored[1][0] if len(scored) > 1 else 0
+    if best > second and best >= threshold * len(include_rules):
+        return name
+    return ""
+
+
+def apply_slice_dir_syncs(entries, repo_root: Path, dry_run: bool, file_cov,
+                          files_changed: Set[str]) -> Tuple[int, int, List[str]]:
+    """按 slice_dir 声明把大表与其切片目录双向同步。
+
+    大表内每个标题与切片目录下「首个标题相同」的 .list 配对，复用 apply_syncs
+    的并集补全。该步骤在 mappings 之后执行，因此本轮刚补进分组的规则会在同一次
+    运行内同步到同名切片；目录里没有对应标题的切片不会被动到。
+    """
+    total = 0
+    errors = 0
+    rows: List[str] = []
+    for entry in entries or []:
+        slice_dir = entry.get("slice_dir")
+        if not slice_dir:
+            continue
+        rel_file = entry["file"]
+        big = repo_root / rel_file
+        sdir = repo_root / slice_dir
+        if not big.is_file() or not sdir.is_dir():
+            print(f"[warn] slice_dir 目标不存在: {rel_file} / {slice_dir}", file=sys.stderr)
+            errors += 1
+            continue
+
+        index: Dict[str, Path] = {}
+        for sp in sorted(sdir.rglob("*.list")):
+            head = first_header_line(sp)
+            if not head:
+                continue
+            key = head.casefold()
+            if key in index:
+                print(f"[warn] 切片标题重复: {head} ({index[key]} / {sp})", file=sys.stderr)
+                continue
+            index[key] = sp
+
+        target = (entry.get("header")
+                  or (("## > " + entry["group"]) if entry.get("group") else "")).strip().casefold()
+        skip_headers = {h.strip().casefold() for h in entry.get("skip_headers") or []}
+        pairs = []
+        seen: Set[str] = set()
+        unmatched: List[str] = []
+        for line in big.read_bytes().decode("utf-8", "ignore").splitlines():
+            if header_level(line) is None:
+                continue
+            head = line.strip()
+            key = head.casefold()
+            # 跳过条目自身的目标标题与重复标题
+            if key == target or key in seen or key in skip_headers:
+                continue
+            seen.add(key)
+            sp = index.get(key)
+            if sp is None:
+                unmatched.append(head)
+                continue
+            pairs.append({"members": [
+                {"file": rel_file, "group": entry.get("group", ""), "header": head},
+                {"file": sp.relative_to(repo_root).as_posix(),
+                 "group": header_name(head), "header": head},
+            ]})
+        if unmatched:
+            shown = ", ".join(unmatched[:5]) + (" …" if len(unmatched) > 5 else "")
+            print(f"[warn] {len(unmatched)} 个标题无同名切片（跳过）: {shown} ({slice_dir})",
+                  file=sys.stderr)
+
+        t, e, r = apply_syncs(pairs, repo_root, dry_run, file_cov, files_changed)
+        total += t
+        errors += e
+        rows.extend(r)
+    return total, errors, rows
+
+
 # --------------------------------------------------------------------------- #
 # 主流程
 # --------------------------------------------------------------------------- #
@@ -534,8 +696,11 @@ def apply_syncs(syncs, repo_root: Path, dry_run: bool, file_cov,
 
         for side in sides:
             have = {rule_key(l) for l in side["lines"]}
+            # 同一文件其它分组已有、或被更宽规则覆盖的条目不再重复写入
+            side_cov = side.get("skip_cov") or file_cov(side["path"])
             missing = sorted(
-                (k for k in union if k not in have),
+                (k for k in union
+                 if k not in have and not sig_covered(k[0], k[1], side_cov)),
                 key=lambda k: (order.get(k[0], len(order)), k[1]),
             )
             if not missing:
@@ -751,6 +916,34 @@ def main() -> int:
                         hit[side].append(line)
             targets = [(b["header"], b["both"], b["slice"], b["big"], b["position"])
                        for b in buckets if b["both"] or b["slice"] or b["big"]]
+        elif entry.get("route_includes") and not include_attrs:
+            # 按 include 溯源路由：新规则写进最匹配的子分组 Header，
+            # 再由 slice_dir 同步进同名切片；匹配不到时落到 route_fallback（默认主分组）。
+            prov, by_include = include_provenance(categories, data_dir)
+            headers = [l.strip() for l in
+                       target_path.read_bytes().decode("utf-8", "ignore").splitlines()
+                       if header_level(l) is not None]
+            own = (header_text or ("## > " + group)).strip().casefold()
+            headers = [h for h in headers if h.casefold() != own]
+            header_rules = {h: (lambda c: set() if c is None else cov_pairs(c))(
+                                collect_group_rules(target_path, group, h))
+                            for h in headers}
+            order = {h: i for i, h in enumerate(headers)}
+            fallback = entry.get("route_fallback", "")
+            route_cache: Dict[str, str] = {}
+            routed: Dict[str, List[str]] = {}
+            root_cat = categories[0] if categories else ""
+            for clash_type in CLASH_ORDER:
+                for value in additions[clash_type]:
+                    inc = prov.get((clash_type, value), root_cat)
+                    if inc not in route_cache:
+                        route_cache[inc] = (route_include(
+                            inc, headers, header_rules, by_include.get(inc, set()))
+                            or fallback)
+                    routed.setdefault(route_cache[inc], []).append(f"{clash_type},{value}")
+            targets = [(hdr, lines, [], [], entry.get("position", DEFAULT_POSITION))
+                       for hdr, lines in sorted(
+                           routed.items(), key=lambda kv: order.get(kv[0], len(headers)))]
         else:
             targets = [(header_text,
                         [f"{t},{v}" for t in CLASH_ORDER for v in additions[t]],
@@ -908,6 +1101,14 @@ def main() -> int:
                 report_rows.append(
                     f"| `{m_file}` | {m_group} | {', '.join(categories)} | — | {len(m_lines)} | {m_detail} |"
                 )
+
+    # slice_dir：在 mappings 之后同步，使本轮新增规则同一轮进入同名切片
+    dir_total, dir_errors, dir_rows = apply_slice_dir_syncs(
+        mappings + list(mapping_cfg.get("slice_dirs") or []),
+        repo_root, args.dry_run, file_cov, files_changed)
+    total_added += dir_total
+    errors += dir_errors
+    report_rows.extend(dir_rows)
 
     print(f"\n完成。新增 {total_added} 条，涉及 {len(files_changed)} 个文件"
           + ("（dry-run，未写入）" if args.dry_run else ""))

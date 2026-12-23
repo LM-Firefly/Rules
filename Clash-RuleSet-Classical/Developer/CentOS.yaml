@@ -1,0 +1,4 @@
+﻿payload:
+  ## >> CentOS
+  - DOMAIN-SUFFIX,centos-italia.org
+  - DOMAIN-SUFFIX,centos.org

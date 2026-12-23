@@ -5516,6 +5516,9 @@ IP-CIDR6,2a05:d050:e0c0::/46,no-resolve
 IP-CIDR6,2a05:d050:e0c4::/46,no-resolve
 IP-CIDR6,2a05:d050:e0c8::/46,no-resolve
 IP-CIDR6,2a05:d050:e0cc::/46,no-resolve
+## > Cdn77
+DOMAIN-SUFFIX,cdn77.com
+DOMAIN-SUFFIX,cdn77.org
 ## > Cloudflare
 IP-CIDR,8.6.112.0/24,no-resolve
 IP-CIDR,8.6.144.0/24,no-resolve
@@ -6614,6 +6617,16 @@ IP-CIDR6,2a09:bac0:218::/48,no-resolve
 IP-CIDR6,2a09:bac0:227::/48,no-resolve
 IP-CIDR6,2a09:bac0:232::/48,no-resolve
 IP-CIDR6,2a09:bac0:242::/48,no-resolve
+## > Fastly
+DOMAIN-SUFFIX,fastly-edge.com
+DOMAIN-SUFFIX,fastly-insights.com
+DOMAIN-SUFFIX,fastly-terrarium.com
+DOMAIN-SUFFIX,fastly.com
+DOMAIN-SUFFIX,fastly.io
+DOMAIN-SUFFIX,fastly.net
+DOMAIN-SUFFIX,fastlydns.net
+DOMAIN-SUFFIX,fastlylabs.com
+DOMAIN-SUFFIX,fastlylb.net
 ## > HiNet
 IP-CIDR,1.34.0.0/16,no-resolve
 IP-CIDR,1.34.0.0/15,no-resolve
@@ -7202,6 +7215,34 @@ IP-CIDR6,2001:b032:f800::/39,no-resolve
 IP-CIDR6,2001:b032:fa00::/39,no-resolve
 IP-CIDR6,2001:b032:fc00::/39,no-resolve
 IP-CIDR6,2001:b032:fe00::/39,no-resolve
+## > Imgix
+DOMAIN-SUFFIX,imgix.com
+DOMAIN-SUFFIX,imgix.net
+## > jsdelivr
+DOMAIN-SUFFIX,esm.run
+DOMAIN-SUFFIX,jsdelivr.com
+DOMAIN-SUFFIX,jsdelivr.net
+## > limelight
+DOMAIN-SUFFIX,delvenetworks.com
+DOMAIN-SUFFIX,limelight.com
+DOMAIN-SUFFIX,lldns.net
+DOMAIN-SUFFIX,llnw-trials.com
+DOMAIN-SUFFIX,llnw.com
+DOMAIN-SUFFIX,llnw.net
+DOMAIN-SUFFIX,llnwd.net
+DOMAIN-SUFFIX,llnwi.net
+## > pagecdn
+DOMAIN-SUFFIX,pagecdn.com
+DOMAIN-SUFFIX,pagecdn.io
+## > quantil
+DOMAIN-SUFFIX,quantil.com
+## > stackpath
+DOMAIN-SUFFIX,stackpath.com
+DOMAIN-SUFFIX,stackpath.dev
+## > vrcdn
+DOMAIN-SUFFIX,vrcdn.cloud
+DOMAIN-SUFFIX,vrcdn.live
+DOMAIN-SUFFIX,vrcdn.video
 ## > Verizon Media Platform
 IP-CIDR,5.104.64.0/24,no-resolve
 IP-CIDR,5.104.65.0/24,no-resolve
@@ -7640,23 +7681,31 @@ IP-CIDR6,2606:2800:7021::/48,no-resolve
 IP-CIDR6,2606:2800:7030::/48,no-resolve
 IP-CIDR6,2606:2800:7031::/48,no-resolve
 IP-CIDR6,2606:2800:7032::/48,no-resolve
+DOMAIN-SUFFIX,verizondigitalmedia.com
 ## > Others
-DOMAIN-SUFFIX,dog1.verystream.com
 DOMAIN-SUFFIX,1fhjlv1.oloadcdn.net
-DOMAIN-SUFFIX,gounlimited.to
-DOMAIN-SUFFIX,signal.netu.tv
-DOMAIN-SUFFIX,vkcache.com
+DOMAIN-SUFFIX,a.o333o.com
+DOMAIN-SUFFIX,b-cdn.net
+DOMAIN-SUFFIX,bunny.net
+DOMAIN-SUFFIX,bunnycdn.com
+DOMAIN-SUFFIX,cdn.vidarequre.com
+DOMAIN-SUFFIX,cdnjs.com
 DOMAIN-SUFFIX,deliver.vkcdnservice.com
+DOMAIN-SUFFIX,dog1.verystream.com
+DOMAIN-SUFFIX,esm.sh
+DOMAIN-SUFFIX,freepornhdonlinegay.com
+DOMAIN-SUFFIX,gcore.com
+DOMAIN-SUFFIX,gcore.pro
+DOMAIN-SUFFIX,gounlimited.to
 DOMAIN-SUFFIX,megapornfreehd.com
 DOMAIN-SUFFIX,openload.co
-DOMAIN-SUFFIX,streamcherry.com
-DOMAIN-SUFFIX,freepornhdonlinegay.com
-DOMAIN-SUFFIX,vidcpm.com
-DOMAIN-SUFFIX,a.o333o.com
-DOMAIN-SUFFIX,rapidvideo.com
 DOMAIN-SUFFIX,playercdn.net
 DOMAIN-SUFFIX,propvideo.net
-DOMAIN-SUFFIX,thumb.oloadcdn.net
-DOMAIN-SUFFIX,streamango.com
-DOMAIN-SUFFIX,cdn.vidarequre.com
+DOMAIN-SUFFIX,rapidvideo.com
+DOMAIN-SUFFIX,signal.netu.tv
 DOMAIN-SUFFIX,speedcurve.com
+DOMAIN-SUFFIX,streamango.com
+DOMAIN-SUFFIX,streamcherry.com
+DOMAIN-SUFFIX,thumb.oloadcdn.net
+DOMAIN-SUFFIX,vidcpm.com
+DOMAIN-SUFFIX,vkcache.com

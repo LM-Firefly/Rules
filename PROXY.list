@@ -1690,6 +1690,7 @@ DOMAIN-SUFFIX,chinapower.csis.org
 ## > CHT (中华电信)
 DOMAIN-SUFFIX,cht.com.tw
 DOMAIN-SUFFIX,chtf.org.tw
+DOMAIN-SUFFIX,ofiii.com
 ## >> HamiVideo
 DOMAIN-SUFFIX,apl-hamivideo.cdn.hinet.net
 DOMAIN-SUFFIX,hamivideo.hinet.net
@@ -2336,6 +2337,7 @@ DOMAIN-SUFFIX,compose-spec.io
 DOMAIN,d1q6f0aelx0por.cloudfront.net
 DOMAIN,d36jcksde1wxzq.cloudfront.net
 DOMAIN-SUFFIX,dockerstatic.com
+DOMAIN,d2wy8f7a9ursnm.cloudfront.net
 ## > Dood
 DOMAIN-SUFFIX,dood.so
 DOMAIN-SUFFIX,dood.video
@@ -3556,13 +3558,6 @@ DOMAIN-SUFFIX,repo.new
 DOMAIN-SUFFIX,thegithubshop.com
 DOMAIN-SUFFIX,github-avatars.oss-cn-hongkong.aliyuncs.com
 DOMAIN-SUFFIX,github-cloud.s3.amazonaws.com
-## >> Atom
-DOMAIN-SUFFIX,atom.io
-DOMAIN-SUFFIX,github-atom-io-herokuapp-com.freetls.fastly.net
-## >> Npmjs
-DOMAIN-SUFFIX,npm.community
-DOMAIN-SUFFIX,npmjs.com
-DOMAIN-SUFFIX,npmjs.org
 DOMAIN-SUFFIX,gh.io
 DOMAIN-SUFFIX,ghe.com
 DOMAIN-SUFFIX,github.ai
@@ -3570,6 +3565,40 @@ DOMAIN-SUFFIX,github.career
 DOMAIN-SUFFIX,githubsupport.com
 DOMAIN-SUFFIX,octocaptcha.com
 DOMAIN,github-api.arkoselabs.com
+DOMAIN,copilotprodattachments.blob.core.windows.net
+DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com
+DOMAIN,github-production-repository-file-5c1aeb.s3.amazonaws.com
+DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com
+DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
+DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com
+DOMAIN,production-copilot-host-westus.webpubsub.azure.com
+DOMAIN,productionresultssa0.blob.core.windows.net
+DOMAIN,productionresultssa1.blob.core.windows.net
+DOMAIN,productionresultssa10.blob.core.windows.net
+DOMAIN,productionresultssa11.blob.core.windows.net
+DOMAIN,productionresultssa12.blob.core.windows.net
+DOMAIN,productionresultssa13.blob.core.windows.net
+DOMAIN,productionresultssa14.blob.core.windows.net
+DOMAIN,productionresultssa15.blob.core.windows.net
+DOMAIN,productionresultssa16.blob.core.windows.net
+DOMAIN,productionresultssa17.blob.core.windows.net
+DOMAIN,productionresultssa18.blob.core.windows.net
+DOMAIN,productionresultssa19.blob.core.windows.net
+DOMAIN,productionresultssa2.blob.core.windows.net
+DOMAIN,productionresultssa3.blob.core.windows.net
+DOMAIN,productionresultssa4.blob.core.windows.net
+DOMAIN,productionresultssa5.blob.core.windows.net
+DOMAIN,productionresultssa6.blob.core.windows.net
+DOMAIN,productionresultssa7.blob.core.windows.net
+DOMAIN,productionresultssa8.blob.core.windows.net
+DOMAIN,productionresultssa9.blob.core.windows.net
+## >> Atom
+DOMAIN-SUFFIX,atom.io
+DOMAIN-SUFFIX,github-atom-io-herokuapp-com.freetls.fastly.net
+## >> Npmjs
+DOMAIN-SUFFIX,npm.community
+DOMAIN-SUFFIX,npmjs.com
+DOMAIN-SUFFIX,npmjs.org
 ## > Gitlab
 DOMAIN-SUFFIX,gitlab.com
 DOMAIN-SUFFIX,gitlab.io
@@ -3609,17 +3638,71 @@ PROCESS-NAME,com.google.android.gms
 PROCESS-NAME,com.google.android.gsf
 PROCESS-NAME,com.google.android.play.games
 PROCESS-NAME,GoogleDriveFS.exe
-DOMAIN-SUFFIX,googleads-cn.com
-DOMAIN-SUFFIX,googleadservices-cn.com
-DOMAIN-SUFFIX,googleadsserving.cn
-DOMAIN-SUFFIX,googletagservices-cn.com
-DOMAIN-SUFFIX,googlevads-cn.com
-DOMAIN-SUFFIX,youtube-3rd-party.com
-## >> AMP
-DOMAIN-SUFFIX,amp.dev
-DOMAIN-SUFFIX,ampproject.com
-DOMAIN-SUFFIX,ampproject.net
-DOMAIN-SUFFIX,ampproject.org
+DOMAIN-SUFFIX,actifio.com
+DOMAIN-SUFFIX,ai.studio
+DOMAIN-SUFFIX,android
+DOMAIN-SUFFIX,app-ads-services.com
+DOMAIN-SUFFIX,app-analytics-services-att.com
+DOMAIN-SUFFIX,app-analytics-services.com
+DOMAIN-SUFFIX,app-measurement-cn.com
+DOMAIN-SUFFIX,docs.new
+DOMAIN-SUFFIX,doubleclick.cn
+DOMAIN-SUFFIX,doubleclick.ne.jp
+DOMAIN-SUFFIX,firebase.com
+DOMAIN-SUFFIX,firebase.dev
+DOMAIN-SUFFIX,firebase.io
+DOMAIN-SUFFIX,fitbit.com
+DOMAIN-SUFFIX,g.ai
+DOMAIN-SUFFIX,gemma.ai
+DOMAIN-SUFFIX,get.new
+DOMAIN-SUFFIX,get.rsvp
+DOMAIN-SUFFIX,google-access.net
+DOMAIN-SUFFIX,google-analytics-cn.com
+DOMAIN-SUFFIX,googleoptimize-cn.com
+DOMAIN-SUFFIX,googlesyndication-cn.com
+DOMAIN-SUFFIX,googletagmanager-cn.com
+DOMAIN-SUFFIX,googlezip.net
+DOMAIN-SUFFIX,gvt1-cn.com
+DOMAIN-SUFFIX,gvt2-cn.com
+DOMAIN-SUFFIX,haplorrhini.com
+DOMAIN-SUFFIX,hey.boo
+DOMAIN-SUFFIX,idx.dev
+DOMAIN-SUFFIX,kaggle.net
+DOMAIN-SUFFIX,kaggleusercontent.com
+DOMAIN-SUFFIX,new.day
+DOMAIN-SUFFIX,openxla.org
+DOMAIN-SUFFIX,pub.dev
+DOMAIN-SUFFIX,sheets.new
+DOMAIN-SUFFIX,slides.new
+DOMAIN-SUFFIX,whats.new
+DOMAIN-SUFFIX,xn--flw351e
+DOMAIN,apps5.oingo.com
+DOMAIN,avail.googleflights.net
+DOMAIN,dartsearch-cn.net
+DOMAIN,gongyichuangyi.net
+DOMAIN,googleapis-cn.com
+DOMAIN,googleapps-cn.com
+DOMAIN,googleflights-cn.net
+DOMAIN,gstatic-cn.com
+DOMAIN,qiao-cn.com
+DOMAIN,qpx.googleflights.net
+DOMAIN,recaptcha-cn.net
+DOMAIN,www.destinationurl.com
+DOMAIN,www.pxcc.com
+DOMAIN,www.recaptcha-cn.net
+DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$
+DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$
+## >> Alphabet Inc.
+DOMAIN-SUFFIX,abc.xyz
+DOMAIN-SUFFIX,calicolabs.com
+DOMAIN-SUFFIX,capitalg.com
+DOMAIN-SUFFIX,gfiber.com
+DOMAIN-SUFFIX,gv.com
+DOMAIN-SUFFIX,isomorphiclabs.com
+DOMAIN-SUFFIX,verily.com
+DOMAIN-SUFFIX,waymo.com
+DOMAIN-SUFFIX,webpass.net
+DOMAIN-SUFFIX,wing.com
 ## >> Android
 DOMAIN-SUFFIX,android.com
 DOMAIN-SUFFIX,androidify.com
@@ -3720,29 +3803,151 @@ DOMAIN-SUFFIX,golang.net
 DOMAIN-SUFFIX,golang.org
 ## >> google-ads
 DOMAIN-SUFFIX,2mdn.net
+DOMAIN-SUFFIX,a.admob.com
+DOMAIN-SUFFIX,ad.doubleclick.net
 DOMAIN-SUFFIX,admob.com
+DOMAIN-SUFFIX,ads.gmodules.com
+DOMAIN-SUFFIX,ads.google.cn
+DOMAIN-SUFFIX,ads.google.com
+DOMAIN-SUFFIX,ads.youtube.com
+DOMAIN-SUFFIX,adscaspion.appspot.com
 DOMAIN-SUFFIX,adsense.com
+DOMAIN-SUFFIX,adsense.google.cn
 DOMAIN-SUFFIX,adsensecustomsearchads.com
 DOMAIN-SUFFIX,adsenseformobileapps.com
+DOMAIN-SUFFIX,adservice.google.cn
+DOMAIN-SUFFIX,adservice.google.com
+DOMAIN-SUFFIX,adservice.google.com.hk
+DOMAIN-SUFFIX,adtrafficquality.google
+DOMAIN-SUFFIX,advancedtracker.appspot.com
 DOMAIN-SUFFIX,advertisercommunity.com
 DOMAIN-SUFFIX,advertiserscommunity.com
 DOMAIN-SUFFIX,adwords-community.com
 DOMAIN-SUFFIX,adwords.com
 DOMAIN-SUFFIX,adwordsexpress.com
+DOMAIN-SUFFIX,afd.l.google.com
+DOMAIN-SUFFIX,afs.googlesyndication.com
+DOMAIN-SUFFIX,amp-error-reporting.appspot.com
+DOMAIN-SUFFIX,analytics-alv.google.com
+DOMAIN-SUFFIX,analytics.admob.com
+DOMAIN-SUFFIX,analytics.google.com
+DOMAIN-SUFFIX,api.admob.com
 DOMAIN-SUFFIX,app-measurement.com
+DOMAIN-SUFFIX,attributiontrackingga.googlecode.com
+DOMAIN-SUFFIX,axislogger.appspot.com
+DOMAIN-SUFFIX,azabu-u.ac.jp
+DOMAIN-SUFFIX,badad.googleplex.com
+DOMAIN-SUFFIX,bitdash-reporting.appspot.com
+DOMAIN-SUFFIX,blaaaa12.googlecode.com
+DOMAIN-SUFFIX,bloggergreetbox.googlecode.com
+DOMAIN-SUFFIX,c.admob.com
+DOMAIN-SUFFIX,caspionlog.appspot.com
 DOMAIN-SUFFIX,clickserver.googleads.com
+DOMAIN-SUFFIX,clientservices.googleapis.com
+DOMAIN-SUFFIX,clouderrorreporting.googleapis.com
+DOMAIN-SUFFIX,couchcoaster.jp
+DOMAIN-SUFFIX,crashlyticsreports-pa.googleapis.com
+DOMAIN-SUFFIX,csi.gstatic.com
+DOMAIN-SUFFIX,csp-collector.appspot.com
+DOMAIN-SUFFIX,delivery.dmkt-sp.jp
+DOMAIN-SUFFIX,doubleclick-net.com
 DOMAIN-SUFFIX,doubleclick.com
 DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,doubleclick1.xyz
+DOMAIN-SUFFIX,doubleclick2.xyz
+DOMAIN-SUFFIX,doubleclick3.xyz
+DOMAIN-SUFFIX,doubleclick4.xyz
+DOMAIN-SUFFIX,doubleclick5.xyz
+DOMAIN-SUFFIX,doubleclick6.xyz
+DOMAIN-SUFFIX,doubleclickbygoogle.com
+DOMAIN-SUFFIX,doubleclicks.me
+DOMAIN-SUFFIX,e.admob.com
+DOMAIN-SUFFIX,ehg-youtube.hitbox.com
+DOMAIN-SUFFIX,event-reporting-dot-webylytics.appspot.com
+DOMAIN-SUFFIX,fcmatch.google.com
+DOMAIN-SUFFIX,fcmatch.youtube.com
+DOMAIN-SUFFIX,firebaselogging-pa.googleapis.com
+DOMAIN-SUFFIX,firebaselogging.googleapis.com
+DOMAIN-SUFFIX,footprints-pa.googleapis.com
+DOMAIN-SUFFIX,fourmtagservices.appspot.com
+DOMAIN-SUFFIX,ga-beacon.appspot.com
+DOMAIN-SUFFIX,geotargetly-1a441.appspot.com
+DOMAIN-SUFFIX,githubbadge.appspot.com
 DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,googleadapis.com
+DOMAIN-SUFFIX,googleadapis.l.google.com
+DOMAIN-SUFFIX,googleads-cn.com
+DOMAIN-SUFFIX,googleadservices-cn.com
 DOMAIN-SUFFIX,googleadservices.com
+DOMAIN-SUFFIX,googleadsserving.cn
 DOMAIN-SUFFIX,googleanalytics.com
+DOMAIN-SUFFIX,googleapi.club
+DOMAIN-SUFFIX,googlecommerce.com
 DOMAIN-SUFFIX,googleoptimize.com
+DOMAIN-SUFFIX,googleseo.life
 DOMAIN-SUFFIX,googlesyndication.com
 DOMAIN-SUFFIX,googletagmanager.com
+DOMAIN-SUFFIX,googletagservices-cn.com
 DOMAIN-SUFFIX,googletagservices.com
 DOMAIN-SUFFIX,googletraveladservices.com
+DOMAIN-SUFFIX,googlevads-cn.com
+DOMAIN-SUFFIX,gplusapi.appspot.com
+DOMAIN-SUFFIX,green-griffin-860.appspot.com
+DOMAIN-SUFFIX,gu-pix.appspot.com
+DOMAIN-SUFFIX,hnbutton.appspot.com
+DOMAIN-SUFFIX,ima3vpaid.appspot.com
+DOMAIN-SUFFIX,imasdk.googleapis.com
+DOMAIN-SUFFIX,imgpop.googlecode.com
+DOMAIN-SUFFIX,javascriptcounter.appspot.com
+DOMAIN-SUFFIX,literally-analytics.appspot.com
+DOMAIN-SUFFIX,m-78.jp
+DOMAIN-SUFFIX,m.doubleclick.net
+DOMAIN-SUFFIX,mail-ads.google.com
+DOMAIN-SUFFIX,marketingplatform.google.com
+DOMAIN-SUFFIX,media.admob.com
+DOMAIN-SUFFIX,mediavisor.doubleclick.net
+DOMAIN-SUFFIX,metric.gstatic.com
+DOMAIN-SUFFIX,mm.admob.com
+DOMAIN-SUFFIX,mmv.admob.com
+DOMAIN-SUFFIX,mobileads.google.com
+DOMAIN-SUFFIX,myscoop-tracking.googlecode.com
+DOMAIN-SUFFIX,nichibenren.or.jp
+DOMAIN-SUFFIX,nicorette.co.kr
+DOMAIN-SUFFIX,optimizely.appspot.com
+DOMAIN-SUFFIX,p.admob.com
+DOMAIN-SUFFIX,pagead-tpc.l.google.com
+DOMAIN-SUFFIX,pagead.google.com
+DOMAIN-SUFFIX,pagead.l.google.com
+DOMAIN-SUFFIX,pagead2.googleadservices.com
+DOMAIN-SUFFIX,pagead2.googlesyndication.com
+DOMAIN-SUFFIX,partnerad.l.google.com
+DOMAIN-SUFFIX,petitionermaster.appspot.com
+DOMAIN-SUFFIX,ping-dot-acp-magento.appspot.com
+DOMAIN-SUFFIX,plusone.google.com
+DOMAIN-SUFFIX,qubitanalytics.appspot.com
+DOMAIN-SUFFIX,r.admob.com
+DOMAIN-SUFFIX,revealads.appspot.com
+DOMAIN-SUFFIX,salefile.googlecode.com
+DOMAIN-SUFFIX,sales-pop-dot-autoketing-production-sdk.appspot.com
+DOMAIN-SUFFIX,service.urchin.com
+DOMAIN-SUFFIX,ssl-youtube.2cnt.net
+DOMAIN-SUFFIX,static.doubleclick.net
+DOMAIN-SUFFIX,stats.g.doubleclick.net
+DOMAIN-SUFFIX,suggestqueries.google.com
+DOMAIN-SUFFIX,trakksocial.googlecode.com
 DOMAIN-SUFFIX,urchin.com
+DOMAIN-SUFFIX,video-stats.video.google.com
+DOMAIN-SUFFIX,vkcdnservice.appspot.com
+DOMAIN-SUFFIX,www-google-analytics.l.google.com
+DOMAIN-SUFFIX,youtube.112.2o7.net
+DOMAIN-SUFFIX,youtube.2cnt.net
+DOMAIN,app-analytics-services.com
+DOMAIN,app-measurement-cn.com
+DOMAIN,google-analytics-cn.com
+DOMAIN,googleoptimize-cn.com
+DOMAIN,googlesyndication-cn.com
+DOMAIN,googletagmanager-cn.com
+DOMAIN-KEYWORD,googleads
 ## >> google-registry
 DOMAIN-SUFFIX,charlestonroadregistry.com
 DOMAIN-SUFFIX,get.app
@@ -4054,6 +4259,8 @@ DOMAIN-SUFFIX,ytimg.com
 IP-CIDR,172.110.32.0/21,no-resolve
 IP-CIDR,216.73.80.0/20,no-resolve
 IP-CIDR6,2620:120:e000::/40,no-resolve
+DOMAIN-SUFFIX,gvt2.com
+DOMAIN-SUFFIX,youtube-3rd-party.com
 ## >> All .and domains
 DOMAIN-SUFFIX,and
 ## >> All .chrome domains
@@ -4279,7 +4486,6 @@ DOMAIN-SUFFIX,466453.com
 DOMAIN-SUFFIX,咕果.com
 DOMAIN-SUFFIX,古博.com
 DOMAIN-SUFFIX,谷歌.com
-DOMAIN-SUFFIX,abc.xyz
 DOMAIN-SUFFIX,adgoogle.net
 DOMAIN-SUFFIX,admeld.com
 DOMAIN-SUFFIX,androidtv.com
@@ -4311,7 +4517,6 @@ DOMAIN-SUFFIX,bumptop.net
 DOMAIN-SUFFIX,bumptop.org
 DOMAIN-SUFFIX,bumptunes.com
 DOMAIN-SUFFIX,campuslondon.com
-DOMAIN-SUFFIX,capitalg.com
 DOMAIN-SUFFIX,certificate-transparency.org
 DOMAIN-SUFFIX,chat.gle
 DOMAIN-SUFFIX,chrome.com
@@ -4406,7 +4611,6 @@ DOMAIN-SUFFIX,googlecapital.com
 DOMAIN-SUFFIX,googlecert.net
 DOMAIN-SUFFIX,googlecnapps.cn
 DOMAIN-SUFFIX,googlecode.com
-DOMAIN-SUFFIX,googlecommerce.com
 DOMAIN-SUFFIX,googlecompare.co.uk
 DOMAIN-SUFFIX,googledanmark.com
 DOMAIN-SUFFIX,googledomains.com
@@ -4438,10 +4642,8 @@ DOMAIN-SUFFIX,gstatic.cn
 DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,gstaticcnapps.cn
 DOMAIN-SUFFIX,gsuite.com
-DOMAIN-SUFFIX,gv.com
 DOMAIN-SUFFIX,gvt0.com
 DOMAIN-SUFFIX,gvt1.com
-DOMAIN-SUFFIX,gvt2.com
 DOMAIN-SUFFIX,gvt3.com
 DOMAIN-SUFFIX,gvt5.com
 DOMAIN-SUFFIX,gvt6.com
@@ -4552,14 +4754,12 @@ DOMAIN-SUFFIX,useplannr.com
 DOMAIN-SUFFIX,usvimosquito.com
 DOMAIN-SUFFIX,usvimosquitoproject.com
 DOMAIN-SUFFIX,velostrata.com
-DOMAIN-SUFFIX,verily.com
 DOMAIN-SUFFIX,verilylifesciences.com
 DOMAIN-SUFFIX,verilystudyhub.com
 DOMAIN-SUFFIX,verilystudywatch.com
 DOMAIN-SUFFIX,verilystudywatch.org
 DOMAIN-SUFFIX,wallet.com
 DOMAIN-SUFFIX,waveprotocol.org
-DOMAIN-SUFFIX,waymo.com
 DOMAIN-SUFFIX,waze.com
 DOMAIN-SUFFIX,web.app
 DOMAIN-SUFFIX,web.dev
@@ -4590,72 +4790,6 @@ DOMAIN-SUFFIX,zukunftswerkstatt.de
 DOMAIN-SUFFIX,zynamics.com
 IP-CIDR,173.194.0.0/16,no-resolve
 IP-CIDR,74.125.0.0/16,no-resolve
-DOMAIN-SUFFIX,actifio.com
-DOMAIN-SUFFIX,ai.studio
-DOMAIN-SUFFIX,android
-DOMAIN-SUFFIX,docs.new
-DOMAIN-SUFFIX,firebase.com
-DOMAIN-SUFFIX,firebase.dev
-DOMAIN-SUFFIX,firebase.io
-DOMAIN-SUFFIX,fitbit.com
-DOMAIN-SUFFIX,g.ai
-DOMAIN-SUFFIX,gemma.ai
-DOMAIN-SUFFIX,get.new
-DOMAIN-SUFFIX,get.rsvp
-DOMAIN-SUFFIX,google-access.net
-DOMAIN-SUFFIX,googlezip.net
-DOMAIN-SUFFIX,gvt1-cn.com
-DOMAIN-SUFFIX,gvt2-cn.com
-DOMAIN-SUFFIX,haplorrhini.com
-DOMAIN-SUFFIX,hey.boo
-DOMAIN-SUFFIX,idx.dev
-DOMAIN-SUFFIX,kaggle.net
-DOMAIN-SUFFIX,kaggleusercontent.com
-DOMAIN-SUFFIX,new.day
-DOMAIN-SUFFIX,openxla.org
-DOMAIN-SUFFIX,pub.dev
-DOMAIN-SUFFIX,sheets.new
-DOMAIN-SUFFIX,slides.new
-DOMAIN-SUFFIX,whats.new
-DOMAIN-SUFFIX,xn--flw351e
-DOMAIN,app-analytics-services.com
-DOMAIN,app-measurement-cn.com
-DOMAIN,apps5.oingo.com
-DOMAIN,avail.googleflights.net
-DOMAIN,dartsearch-cn.net
-DOMAIN,gongyichuangyi.net
-DOMAIN,google-analytics-cn.com
-DOMAIN,googleapis-cn.com
-DOMAIN,googleapps-cn.com
-DOMAIN,googleflights-cn.net
-DOMAIN,googleoptimize-cn.com
-DOMAIN,googlesyndication-cn.com
-DOMAIN,googletagmanager-cn.com
-DOMAIN,gstatic-cn.com
-DOMAIN,qiao-cn.com
-DOMAIN,qpx.googleflights.net
-DOMAIN,recaptcha-cn.net
-DOMAIN,www.destinationurl.com
-DOMAIN,www.pxcc.com
-DOMAIN,www.recaptcha-cn.net
-DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$
-DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$
-## >> Alphabet Inc.
-DOMAIN-SUFFIX,calicolabs.com
-DOMAIN-SUFFIX,gfiber.com
-DOMAIN-SUFFIX,isomorphiclabs.com
-DOMAIN-SUFFIX,webpass.net
-DOMAIN-SUFFIX,wing.com
-DOMAIN-SUFFIX,app-ads-services.com
-DOMAIN-SUFFIX,app-analytics-services-att.com
-DOMAIN-SUFFIX,app-analytics-services.com
-DOMAIN-SUFFIX,app-measurement-cn.com
-DOMAIN-SUFFIX,doubleclick.cn
-DOMAIN-SUFFIX,doubleclick.ne.jp
-DOMAIN-SUFFIX,google-analytics-cn.com
-DOMAIN-SUFFIX,googleoptimize-cn.com
-DOMAIN-SUFFIX,googlesyndication-cn.com
-DOMAIN-SUFFIX,googletagmanager-cn.com
 ## > Gucci
 DOMAIN-SUFFIX,chimeforchange.org
 DOMAIN-SUFFIX,gucci.cn
@@ -4684,20 +4818,26 @@ DOMAIN-SUFFIX,speedtest.com.hk
 DOMAIN-SUFFIX,edcity.hk
 DOMAIN-SUFFIX,hkedcity.net
 DOMAIN-SUFFIX,hkreadingcity.net
-## > HoYoverse
+## > 米哈游
+## >> HoYoverse
 DOMAIN-SUFFIX,hoyoverse.com
-## >> 原神
+## >> 原神-OverSea
 DOMAIN-SUFFIX,genshinimpact.com
 ## >> 崩壞3
 DOMAIN-SUFFIX,honkaiimpact3.com
 ## >> 星穹鐵道
 DOMAIN-SUFFIX,honkaistarrail.com
-## >> 短网址
+DOMAIN-SUFFIX,starrails.com
+## >> 短網址
 DOMAIN-SUFFIX,hoyo.link
 ## >> HoYoLab
 DOMAIN-SUFFIX,hoyolab.com
 ## >> n0va
 DOMAIN-SUFFIX,n0vadesktop.com
+## >> 絕區零(Zenless Zone Zero)
+DOMAIN-SUFFIX,zenlesszonezero.com
+## >> MiHoYo-ads-OverSea
+DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
 ## > HP
 DOMAIN-SUFFIX,hp.com
 DOMAIN-SUFFIX,hpstore-china.com
@@ -5569,6 +5709,7 @@ DOMAIN-SUFFIX,llnw-trials.com
 DOMAIN-SUFFIX,llnw.com
 DOMAIN-SUFFIX,llnw.net
 DOMAIN-SUFFIX,llnwi.net
+DOMAIN-SUFFIX,llnwd.net
 ## > Linguee
 DOMAIN-SUFFIX,linguee.com
 DOMAIN-SUFFIX,deepl.com
@@ -6886,6 +7027,7 @@ DOMAIN-SUFFIX,venmo.s3.amazonaws.com
 DOMAIN-SUFFIX,pccw.com
 DOMAIN-SUFFIX,pccwglobal.com
 DOMAIN-SUFFIX,pccwsolutions.com
+DOMAIN-SUFFIX,mtg.now.com
 ## >> HKT
 DOMAIN-SUFFIX,1010.com.hk
 DOMAIN-SUFFIX,esmarthealth.com
@@ -7832,6 +7974,7 @@ DOMAIN-SUFFIX,ubuntulinux.jp
 DOMAIN-SUFFIX,ubuntulinux.org
 DOMAIN-SUFFIX,ubuntustats.com
 DOMAIN-SUFFIX,ubuntuusers.de
+DOMAIN-SUFFIX,askubuntu.com
 ## > Udn
 DOMAIN-SUFFIX,udn.com
 DOMAIN-SUFFIX,udn.com.tw
@@ -7934,6 +8077,24 @@ DOMAIN-SUFFIX,vidible.tv
 DOMAIN-SUFFIX,vzw.com
 DOMAIN-SUFFIX,xo.com
 DOMAIN-SUFFIX,yourdigitalrebatecenter.com
+DOMAIN-SUFFIX,aol.co.uk
+DOMAIN-SUFFIX,aol.com
+DOMAIN-SUFFIX,huffingtonpost.ca
+DOMAIN-SUFFIX,huffingtonpost.co.uk
+DOMAIN-SUFFIX,huffingtonpost.co.za
+DOMAIN-SUFFIX,huffingtonpost.com.au
+DOMAIN-SUFFIX,huffingtonpost.com.mx
+DOMAIN-SUFFIX,huffingtonpost.de
+DOMAIN-SUFFIX,huffingtonpost.es
+DOMAIN-SUFFIX,huffingtonpost.fr
+DOMAIN-SUFFIX,huffingtonpost.gr
+DOMAIN-SUFFIX,huffingtonpost.in
+DOMAIN-SUFFIX,huffingtonpost.it
+DOMAIN-SUFFIX,huffingtonpost.jp
+DOMAIN-SUFFIX,huffingtonpost.kr
+DOMAIN-SUFFIX,huffpostarabi.com
+DOMAIN-SUFFIX,huffpostbrasil.com
+DOMAIN-SUFFIX,huffpostmaghreb.com
 ## >> AutoBlog
 DOMAIN-SUFFIX,autoblog.com
 ## >> Engadget
@@ -8599,287 +8760,6 @@ DOMAIN-SUFFIX,zohowebstatic.com
 DOMAIN-SUFFIX,zoom.com
 DOMAIN-SUFFIX,zoom.com.cn
 DOMAIN-SUFFIX,zoom.us
-## > Linux Distros
-## >> Alpine Linux
-DOMAIN-SUFFIX,alpinelinux.org
-## >> AntiX
-DOMAIN-SUFFIX,antixforum.com
-DOMAIN-SUFFIX,antixlinux.com
-## >> Arch Linux
-DOMAIN-SUFFIX,archlinux-br.org
-DOMAIN-SUFFIX,archlinux-es.org
-DOMAIN-SUFFIX,archlinux.cl
-DOMAIN-SUFFIX,archlinux.de
-DOMAIN-SUFFIX,archlinux.dk
-DOMAIN-SUFFIX,archlinux.fr
-DOMAIN-SUFFIX,archlinux.fsf.hu
-DOMAIN-SUFFIX,archlinux.it
-DOMAIN-SUFFIX,archlinux.org
-DOMAIN-SUFFIX,archlinux.org.ru
-DOMAIN-SUFFIX,archlinuxarm.org
-DOMAIN-SUFFIX,archtr.org
-## >> ArcoLinux
-DOMAIN-SUFFIX,arcolinux.com
-DOMAIN-SUFFIX,arcolinux.info
-DOMAIN-SUFFIX,arcolinuxforum.com
-## >> Budgie
-DOMAIN-SUFFIX,budgie-desktop.org
-## >> CentOS
-DOMAIN-SUFFIX,centos-italia.org
-DOMAIN-SUFFIX,centos.org
-## >> Cinnamon
-DOMAIN-SUFFIX,cinnamon.org
-## >> Clear OS
-DOMAIN-SUFFIX,clear.co.com
-DOMAIN-SUFFIX,clearcenter.com
-DOMAIN-SUFFIX,clearfoundation.co.nz
-DOMAIN-SUFFIX,clearos.com
-DOMAIN-SUFFIX,clearunited.com
-DOMAIN-SUFFIX,clearvm.com
-## >> Debian
-DOMAIN-SUFFIX,aboutdebian.com
-DOMAIN-SUFFIX,debian-administration.org
-DOMAIN-SUFFIX,debian-fr.org
-DOMAIN-SUFFIX,debian-fr.xyz
-DOMAIN-SUFFIX,debian-handbook.info
-DOMAIN-SUFFIX,debian-linux.cz
-DOMAIN-SUFFIX,debian-linux.ro
-DOMAIN-SUFFIX,debian.cz
-DOMAIN-SUFFIX,debian.net
-DOMAIN-SUFFIX,debian.or.jp
-DOMAIN-SUFFIX,debian.org
-DOMAIN-SUFFIX,debian.pl
-DOMAIN-SUFFIX,debiancn.org
-DOMAIN-SUFFIX,debianforum.de
-DOMAIN-SUFFIX,debianforum.ru
-DOMAIN-SUFFIX,debianguiden.dk
-DOMAIN-SUFFIX,debianitalia.org
-DOMAIN-SUFFIX,debianizzati.org
-DOMAIN-SUFFIX,debianpt.org
-DOMAIN-SUFFIX,exdebian.org
-DOMAIN-SUFFIX,forum.dug.net.pl
-## >> Elementary OS
-DOMAIN-SUFFIX,elementary.io
-## >> Endeavour OS
-DOMAIN-SUFFIX,endeavouros.com
-## >> EuroLinux
-DOMAIN-SUFFIX,euro-linux.com
-## >> Fedora
-DOMAIN-SUFFIX,fedora-es.com
-DOMAIN-SUFFIX,fedora-fr.org
-DOMAIN-SUFFIX,fedora-hungary.org
-DOMAIN-SUFFIX,fedora.cz
-DOMAIN-SUFFIX,fedora.pl
-DOMAIN-SUFFIX,fedora.web.id
-DOMAIN-SUFFIX,fedoramagazine.org
-DOMAIN-SUFFIX,fedoraonline.it
-DOMAIN-SUFFIX,fedoraproject.org
-DOMAIN-SUFFIX,fedorausers.de
-DOMAIN-SUFFIX,fedoraforum.org
-DOMAIN-SUFFIX,getfedora.org
-DOMAIN-SUFFIX,rpm.pbone.net
-DOMAIN-SUFFIX,rpmfusion.org
-DOMAIN-SUFFIX,rpms.remirepo.net
-## >> FreeBSD
-DOMAIN-SUFFIX,bsdforen.de
-DOMAIN-SUFFIX,bsdguru.org
-DOMAIN-SUFFIX,bsdnexus.com
-DOMAIN-SUFFIX,daemonforums.org
-DOMAIN-SUFFIX,freebsd.org
-DOMAIN-SUFFIX,freebsddiary.org
-DOMAIN-SUFFIX,freebsdfoundation.org
-DOMAIN-SUFFIX,freebsdmall.com
-DOMAIN-SUFFIX,freebsdnews.com
-DOMAIN-SUFFIX,freebsdsoftware.org
-DOMAIN-SUFFIX,freshports.org
-DOMAIN-SUFFIX,mdoc.su
-DOMAIN-SUFFIX,unitedbsd.com
-## >> Garuda Linux
-DOMAIN-SUFFIX,garudalinux.org
-## >> Gentoo
-DOMAIN-SUFFIX,gentoo.de
-DOMAIN-SUFFIX,gentoo.gr.jp
-DOMAIN-SUFFIX,gentoo.org
-DOMAIN-SUFFIX,gentoo.ru
-DOMAIN-SUFFIX,gentoo.tw
-DOMAIN-SUFFIX,gentooforum.de
-DOMAIN-SUFFIX,gentoovps.net
-## >> Gnome
-DOMAIN-SUFFIX,flathub.org
-DOMAIN-SUFFIX,gnome.org
-## >> Kali Linux
-DOMAIN-SUFFIX,kalilinux.org
-## >> KDE
-DOMAIN-SUFFIX,kde.org
-## >> Kubuntu
-DOMAIN-SUFFIX,kubuntu-de.org
-DOMAIN-SUFFIX,kubuntu-es.org
-DOMAIN-SUFFIX,kubuntu.org
-DOMAIN-SUFFIX,kubuntu.ru
-DOMAIN-SUFFIX,kubuntuforums.net
-## >> Linuxfx
-DOMAIN-SUFFIX,linuxfx.org
-## >> Linux Lite
-DOMAIN-SUFFIX,linuxliteos.com
-DOMAIN-SUFFIX,linuxliteos.org
-## >> Linux Mint
-DOMAIN-SUFFIX,alternativalinux.it
-DOMAIN-SUFFIX,linux-mint-czech.cz
-DOMAIN-SUFFIX,linuxmint.com
-DOMAIN-SUFFIX,linuxmint.com.br
-DOMAIN-SUFFIX,linuxmint.com.ua
-DOMAIN-SUFFIX,linuxmint.hu
-DOMAIN-SUFFIX,linuxmint.pl
-DOMAIN-SUFFIX,linuxmintnl.nl
-DOMAIN-SUFFIX,linuxmintusers.de
-DOMAIN-SUFFIX,mintguide.org
-DOMAIN-SUFFIX,mintlinux.ru
-## >> Lubuntu
-DOMAIN-SUFFIX,lubuntu.me
-## >> LXDE
-DOMAIN-SUFFIX,lxde.org
-## >> LXQt
-DOMAIN-SUFFIX,lxqt.org
-## >> Mabox Linux
-DOMAIN-SUFFIX,maboxlinux.org
-## >> Manjaro Linux
-DOMAIN-SUFFIX,manjaro-forum.de
-DOMAIN-SUFFIX,manjaro-it.org
-DOMAIN-SUFFIX,manjaro-linux.com.br
-DOMAIN-SUFFIX,manjaro.cz
-DOMAIN-SUFFIX,manjaro.fr
-DOMAIN-SUFFIX,manjaro.org
-DOMAIN-SUFFIX,manjaro.pl
-DOMAIN-SUFFIX,manjaro.ru
-## >> MATE
-DOMAIN-SUFFIX,mate.org
-## >> MX Linux
-DOMAIN-SUFFIX,mxlinux.org
-DOMAIN-SUFFIX,mxrepo.com
-## >> NixOS
-DOMAIN-SUFFIX,nixos.org
-DOMAIN-SUFFIX,builtwithnix.org
-DOMAIN-SUFFIX,cachix.org
-DOMAIN-SUFFIX,mynixos.com
-DOMAIN-SUFFIX,nix-community.org
-DOMAIN-SUFFIX,nix.dev
-DOMAIN-SUFFIX,nix.store
-DOMAIN-SUFFIX,nixcon.org
-DOMAIN-SUFFIX,nixcon2017.org
-DOMAIN-SUFFIX,nixlang.com
-DOMAIN-SUFFIX,nixos.wiki
-DOMAIN-SUFFIX,nixpkgs.org
-## >> OpenSUSE
-DOMAIN-SUFFIX,alionet.org
-DOMAIN-SUFFIX,forosuse.org
-DOMAIN-SUFFIX,links2linux.de
-DOMAIN-SUFFIX,linux01.gwdg.de
-DOMAIN-SUFFIX,open-suse.ru
-DOMAIN-SUFFIX,opensuse-community.org
-DOMAIN-SUFFIX,opensuse-guide.org
-DOMAIN-SUFFIX,opensuse.hu
-DOMAIN-SUFFIX,opensuse.org
-DOMAIN-SUFFIX,susebr.org
-DOMAIN-SUFFIX,susegeek.com
-DOMAIN-SUFFIX,suseitalia.org
-DOMAIN-SUFFIX,susek.info
-DOMAIN-SUFFIX,suseportal.cz
-## >> Parrot OS
-DOMAIN-SUFFIX,parrotlinux.org
-## >> PCLinuxOS
-DOMAIN-SUFFIX,linfx.com
-DOMAIN-SUFFIX,pclinuxos-fr.tuxfamily.org
-DOMAIN-SUFFIX,pclinuxos.com
-DOMAIN-SUFFIX,pclinuxos.dk
-DOMAIN-SUFFIX,pclinuxos.it
-DOMAIN-SUFFIX,pclinuxos.nl
-DOMAIN-SUFFIX,pclinuxos.org.pl
-DOMAIN-SUFFIX,pclinuxos.su
-DOMAIN-SUFFIX,pclinuxosbrasil.com.br
-## >> Pop!_OS
-DOMAIN-SUFFIX,system76.com
-## >> Puppy Linux
-DOMAIN-SUFFIX,bkhome.org
-DOMAIN-SUFFIX,dotpups.de
-DOMAIN-SUFFIX,e-pup.5d6d.com
-DOMAIN-SUFFIX,minilinux.net
-DOMAIN-SUFFIX,puppylinux.org
-DOMAIN-SUFFIX,puppylinux.pl
-DOMAIN-SUFFIX,puppylinuxnews.org
-DOMAIN-SUFFIX,skamilinux.hu
-## >> Pure OS
-DOMAIN-SUFFIX,pureos.net
-## >> Raspberry Pi OS
-DOMAIN-SUFFIX,raspberrypi.org
-## >> ReactOS
-DOMAIN-SUFFIX,reactos.org
-## >> Reborn OS
-DOMAIN-SUFFIX,rebornos.org
-## >> Robo Linux
-DOMAIN-SUFFIX,robolinux.org
-## >> Rocky Linux
-DOMAIN-SUFFIX,rockylinux.org
-## >> Slackware
-DOMAIN-SUFFIX,droplinegnome.org
-DOMAIN-SUFFIX,rlworkman.net
-DOMAIN-SUFFIX,sbopkg.org
-DOMAIN-SUFFIX,slackblogs.blogspot.com
-DOMAIN-SUFFIX,slackbook.org
-DOMAIN-SUFFIX,slackbuilds.org
-DOMAIN-SUFFIX,slackware-fr.org
-DOMAIN-SUFFIX,slackware-id.org
-DOMAIN-SUFFIX,slackware-srbija.org
-DOMAIN-SUFFIX,slackware.com
-DOMAIN-SUFFIX,slackware.it
-DOMAIN-SUFFIX,slackware.pl
-DOMAIN-SUFFIX,slackwarelinux.se
-DOMAIN-SUFFIX,slacky.eu
-DOMAIN-SUFFIX,slint.fr
-## >> Ubuntu Budgie
-DOMAIN-SUFFIX,ubuntubudgie.org
-## >> Ubuntu MATE
-DOMAIN-SUFFIX,ubuntu-mate.community
-DOMAIN-SUFFIX,ubuntu-mate.org
-## >> Ubuntu Studio
-DOMAIN-SUFFIX,ubuntustudio.org
-## >> XFCE
-DOMAIN-SUFFIX,xfce.org
-## >> Xubuntu
-DOMAIN-SUFFIX,bluesabre.org
-DOMAIN-SUFFIX,xubuntu.org
-## >> Zorin OS
-DOMAIN-SUFFIX,zorin.com
-DOMAIN-SUFFIX,zorincdn.com
-## > Developer
-## >> back4app
-DOMAIN-SUFFIX,b4a.run
-DOMAIN-SUFFIX,back4app.com
-## >> Fly.io
-DOMAIN-SUFFIX,fly-metrics.net
-DOMAIN-SUFFIX,fly.dev
-DOMAIN-SUFFIX,fly.io
-## >> Koyeb
-DOMAIN-SUFFIX,koyeb.app
-DOMAIN-SUFFIX,koyeb.com
-## >> Netlify
-DOMAIN-SUFFIX,netlify.app
-DOMAIN-SUFFIX,netlify.com
-## >> Railway
-DOMAIN-SUFFIX,railway.app
-## >> Render
-DOMAIN-SUFFIX,onrender.com
-DOMAIN-SUFFIX,render.com
-## >> &more
-DOMAIN-SUFFIX,apache.org
-DOMAIN-SUFFIX,elastic.co
-DOMAIN-SUFFIX,elastic.com
-DOMAIN-SUFFIX,jitpack.io
-DOMAIN-SUFFIX,maven.org
-DOMAIN-SUFFIX,medium.com
-DOMAIN-SUFFIX,mvnrepository.com
-DOMAIN-SUFFIX,quay.io
-DOMAIN-SUFFIX,sonatype.org
-DOMAIN-SUFFIX,sourcegraph.com
 ## > Scholar 国内外学术网站
 ## >> ACM
 DOMAIN-SUFFIX,acm.org
@@ -9416,6 +9296,7 @@ DOMAIN-SUFFIX,porhub.com
 DOMAIN-SUFFIX,porngub.com
 DOMAIN-SUFFIX,pornhub-deutsch.net
 DOMAIN-SUFFIX,pornhub.com
+DOMAIN-SUFFIX,pornhub.org
 DOMAIN-SUFFIX,pornhubapparel.com
 DOMAIN-SUFFIX,pornhubpremium.com
 DOMAIN-SUFFIX,pronstore.com

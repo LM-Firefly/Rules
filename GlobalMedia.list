@@ -1778,6 +1778,7 @@ DOMAIN,sonyliveevents-nonssai.akamaized.net
 DOMAIN-SUFFIX,sndcdn.com
 DOMAIN-SUFFIX,soundcloud.com
 DOMAIN-SUFFIX,soundcloud.cloud
+DOMAIN-SUFFIX,p-cdn.us
 ## > Spotify
 PROCESS-NAME,com.spotify.music
 USER-AGENT,Spotify*

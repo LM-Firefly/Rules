@@ -84,29 +84,47 @@ Game
 
 - # [Gog](https://github.com/LM-Firefly/Rules/blob/master/Game/Gog.list)
 
-- # [HoYoverse](https://github.com/LM-Firefly/Rules/blob/master/Game/HoYoverse.list)
-
-  - ## 崩壞3
-
-  - ## 短网址
-
-  - ## HoYoLab
-
-  - ## 绝区零
-
-  - ## n0va
-
-  - ## 未定事件簿
-
-  - ## 星穹鐵道
-
-  - ## 原神
-
 - # [KuroGames](https://github.com/LM-Firefly/Rules/blob/master/Game/KuroGames.list)
 
   - ## 库洛中国
 
   - ## 库洛国际服
+
+- # [MiHoYo](https://github.com/LM-Firefly/Rules/blob/master/Game/MiHoYo.list)
+
+  - ## 米哈游
+
+  - ## 崩坏2
+
+  - ## 崩坏3
+
+  - ## 星穹铁道
+
+  - ## 未定事件簿
+
+  - ## 原神
+
+  - ## 绝区零
+
+  - ## MiHoYo-ads
+
+  - ## HoYoverse
+
+  - ## 原神-OverSea
+
+  - ## 崩壞3
+
+  - ## 星穹鐵道
+
+  - ## 短網址
+
+  - ## HoYoLab
+
+  - ## n0va
+
+  - ## 絕區零(Zenless Zone Zero)
+
+  - ## MiHoYo-ads-OverSea
 
 - # [Nintendo](https://github.com/LM-Firefly/Rules/blob/master/Game/Nintendo.list)
 

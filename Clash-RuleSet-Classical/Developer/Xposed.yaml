@@ -1,0 +1,3 @@
+﻿payload:
+  ## >> Xposed
+  - DOMAIN-SUFFIX,xposed.info

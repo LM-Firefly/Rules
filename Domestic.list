@@ -240,6 +240,16 @@ DOMAIN-SUFFIX,qikucdn.com
 DOMAIN-SUFFIX,wggames.cn
 DOMAIN-SUFFIX,xianousiqi.com
 DOMAIN-SUFFIX,yiwanzhushou.com
+DOMAIN-SUFFIX,360jie.com
+DOMAIN-SUFFIX,360taojin.com
+DOMAIN-SUFFIX,nzwgs.com
+DOMAIN-SUFFIX,qhimgs5.com
+DOMAIN-SUFFIX,qhimgs6.com
+DOMAIN-SUFFIX,xiaoluzhidian.com
+DOMAIN-SUFFIX,ludashi.com
+DOMAIN-SUFFIX,useso.com
+DOMAIN-SUFFIX,xiaoluyouxuan.com
+DOMAIN-SUFFIX,youhua.com
 ## >> 360CDN
 DOMAIN-SUFFIX,360dlcdn.com
 DOMAIN-SUFFIX,360gtm.com
@@ -2178,6 +2188,8 @@ DOMAIN-SUFFIX,anjuke.cn
 DOMAIN-SUFFIX,安居客.com
 DOMAIN-SUFFIX,jikejia.cn
 DOMAIN-SUFFIX,ajkinclude.com
+DOMAIN-SUFFIX,anjuke.com
+DOMAIN-SUFFIX,anjukestatic.com
 ## > 安天科技
 DOMAIN-SUFFIX,antiy.cn
 DOMAIN-SUFFIX,antiy.com
@@ -2559,6 +2571,7 @@ DOMAIN-SUFFIX,youyou001.com
 DOMAIN-SUFFIX,showstart.com
 DOMAIN-SUFFIX,taihemusic.cn
 DOMAIN-SUFFIX,th-music.com
+DOMAIN-SUFFIX,91q.com
 ## >> 作业帮
 DOMAIN-SUFFIX,zuoyebang.cc
 DOMAIN-SUFFIX,zuoyebang.com
@@ -6571,34 +6584,52 @@ DOMAIN-SUFFIX,mklink.com.cn
 DOMAIN-SUFFIX,mzres.com
 DOMAIN-SUFFIX,mzssp.cn
 ## > 米哈游
+DOMAIN-SUFFIX,hygxbgd.com
+DOMAIN-SUFFIX,mhystatic.com
 DOMAIN-SUFFIX,mhyurl.cn
 DOMAIN-SUFFIX,mihayo.com
 DOMAIN-SUFFIX,mihayou.com
 DOMAIN-SUFFIX,mihoyo.com
 DOMAIN-SUFFIX,mihoyocg.com
+DOMAIN-SUFFIX,mihoyocloud.com
 DOMAIN-SUFFIX,mihoyogift.com
 DOMAIN-SUFFIX,mihoyomall.com
 DOMAIN-SUFFIX,miyoushe.com
-DOMAIN-SUFFIX,bhsr.com
-DOMAIN-SUFFIX,genshinimpact.com
-DOMAIN-SUFFIX,honkaiimpact3.com
-DOMAIN-SUFFIX,honkaistarrail.com
-DOMAIN-SUFFIX,hoyo.link
-DOMAIN-SUFFIX,hoyolab.com
-DOMAIN-SUFFIX,hoyoverse.com
-DOMAIN-SUFFIX,juequling.com
-DOMAIN-SUFFIX,mhystatic.com
-DOMAIN-SUFFIX,n0vadesktop.com
+DOMAIN-SUFFIX,zenlesszonezero.com
+DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$
 ## >> 崩坏2
 DOMAIN-SUFFIX,benghuai.com
 ## >> 崩坏3
 DOMAIN-SUFFIX,bh3.com
+## >> 星穹铁道
+DOMAIN-SUFFIX,bhsr.com
 ## >> 未定事件簿
 DOMAIN-SUFFIX,themisweeps.com
 ## >> 原神
 DOMAIN-SUFFIX,yuanshen.com
+## >>绝区零
+DOMAIN-SUFFIX,juequling.com
+## >> MiHoYo-ads
+DOMAIN-SUFFIX,log-upload.mihoyo.com
+## >> HoYoverse
+DOMAIN-SUFFIX,hoyoverse.com
+## >> 原神-OverSea
+DOMAIN-SUFFIX,genshinimpact.com
+## >> 崩壞3
+DOMAIN-SUFFIX,honkaiimpact3.com
+## >> 星穹鐵道
+DOMAIN-SUFFIX,honkaistarrail.com
+DOMAIN-SUFFIX,starrails.com
+## >> 短網址
+DOMAIN-SUFFIX,hoyo.link
+## >> HoYoLab
+DOMAIN-SUFFIX,hoyolab.com
+## >> n0va
+DOMAIN-SUFFIX,n0vadesktop.com
+## >> 絕區零(Zenless Zone Zero)
 DOMAIN-SUFFIX,zenlesszonezero.com
-DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$
+## >> MiHoYo-ads-OverSea
+DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
 ## > 米物
 DOMAIN-SUFFIX,miiiw.cn
 DOMAIN-SUFFIX,miiiw.com
@@ -7158,7 +7189,7 @@ DOMAIN-SUFFIX,teambition.io
 DOMAIN-SUFFIX,teambition.net
 DOMAIN-SUFFIX,teambitionapis.com
 DOMAIN-SUFFIX,today.ai
-## > UC
+## >> UC
 DOMAIN-SUFFIX,appchaoshi.cn
 DOMAIN-SUFFIX,appsmall.mobi
 DOMAIN-SUFFIX,babybubble.cn
@@ -7196,6 +7227,7 @@ DOMAIN-SUFFIX,yun.cn
 DOMAIN-SUFFIX,zjbuc.cn
 DOMAIN-SUFFIX,zjbuc.com
 DOMAIN-SUFFIX,zjbuc.com.cn
+DOMAIN-SUFFIX,uczzd.cn
 ## >> Quark浏览器
 DOMAIN-SUFFIX,myquark.cn
 ## >> 菜鸟裹裹
@@ -7420,6 +7452,8 @@ DOMAIN-SUFFIX,soufun.com.cn
 DOMAIN-SUFFIX,houselight.cn
 DOMAIN-SUFFIX,villachina.com.cn
 DOMAIN-SUFFIX,villachina.com
+DOMAIN-SUFFIX,fang.com
+DOMAIN-SUFFIX,soufunimg.com
 ## > Stage1st
 DOMAIN-SUFFIX,saraba1st.com
 DOMAIN-SUFFIX,stage1st.com
@@ -10720,9 +10754,12 @@ DOMAIN-SUFFIX,xycdn.com
 DOMAIN-SUFFIX,xycloud.com
 ## > 网易
 DOMAIN-SUFFIX,163.com
+DOMAIN-SUFFIX,163cn.tv
 DOMAIN-SUFFIX,163img.cn
 DOMAIN-SUFFIX,163img.com
 DOMAIN-SUFFIX,163industry.com
+DOMAIN-SUFFIX,163qiyukf.com
+DOMAIN-SUFFIX,163yun.com
 DOMAIN-SUFFIX,21cntx.com
 DOMAIN-SUFFIX,321fenx.com
 DOMAIN-SUFFIX,gamehaopu.com
@@ -10735,9 +10772,15 @@ DOMAIN-SUFFIX,njdiip.com
 DOMAIN-SUFFIX,ntes53.net
 DOMAIN-SUFFIX,ntescdn.com
 DOMAIN-SUFFIX,playdisorder.com
+DOMAIN-SUFFIX,qiyukf.net.cn
 DOMAIN-SUFFIX,tx163.com
+DOMAIN-SUFFIX,weiyang.cn
+DOMAIN-SUFFIX,ydshengxue.com
 DOMAIN-SUFFIX,yeah.net
+DOMAIN-SUFFIX,yjwujian.cn
+DOMAIN-SUFFIX,youdaoads.com
 DOMAIN-SUFFIX,yqkk.link
+DOMAIN-SUFFIX,yysls.cn
 DOMAIN-SUFFIX,zhuanzfx.com
 ## >> 网易126
 DOMAIN-SUFFIX,126.am
@@ -10912,14 +10955,6 @@ IP-CIDR,182.92.170.253/32,no-resolve
 IP-CIDR,193.112.159.225/32,no-resolve
 IP-CIDR,223.252.199.66/32,no-resolve
 IP-CIDR,223.252.199.67/32,no-resolve
-DOMAIN-SUFFIX,163cn.tv
-DOMAIN-SUFFIX,163qiyukf.com
-DOMAIN-SUFFIX,qiyukf.net.cn
-DOMAIN-SUFFIX,weiyang.cn
-DOMAIN-SUFFIX,ydshengxue.com
-DOMAIN-SUFFIX,yjwujian.cn
-DOMAIN-SUFFIX,yysls.cn
-DOMAIN-SUFFIX,youdaoads.com
 ## > 威锋论坛
 DOMAIN-SUFFIX,feng.com
 DOMAIN-SUFFIX,fengimg.com
@@ -12247,6 +12282,8 @@ DOMAIN-SUFFIX,ttcdn-us.com
 DOMAIN-SUFFIX,ttlivecdn.com
 DOMAIN-SUFFIX,ttoverseaus.net
 DOMAIN-SUFFIX,ttwstatic.com
+DOMAIN-SUFFIX,b-gold-cdn.xitu.io
+DOMAIN-SUFFIX,mirror-gold-cdn.xitu.io
 ## >> 艾特迷
 DOMAIN-SUFFIX,amemv.cn
 DOMAIN-SUFFIX,amemv.com

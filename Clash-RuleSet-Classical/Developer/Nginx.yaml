@@ -1,0 +1,4 @@
+﻿payload:
+  ## >> Nginx
+  - DOMAIN-SUFFIX,nginx.com
+  - DOMAIN-SUFFIX,nginx.org

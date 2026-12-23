@@ -1,37 +1,47 @@
 ## > 米哈游
-DOMAIN-SUFFIX,bhsr.com
 DOMAIN-SUFFIX,hygxbgd.com
 DOMAIN-SUFFIX,mhystatic.com
+DOMAIN-SUFFIX,mhyurl.cn
 DOMAIN-SUFFIX,mihayo.com
+DOMAIN-SUFFIX,mihayou.com
 DOMAIN-SUFFIX,mihoyo.com
 DOMAIN-SUFFIX,mihoyocg.com
 DOMAIN-SUFFIX,mihoyocloud.com
-DOMAIN-SUFFIX,mihoyomall.com
-DOMAIN-SUFFIX,benghuai.com
-DOMAIN-SUFFIX,bh3.com
-DOMAIN-SUFFIX,mhyurl.cn
-DOMAIN-SUFFIX,mihayou.com
 DOMAIN-SUFFIX,mihoyogift.com
+DOMAIN-SUFFIX,mihoyomall.com
 DOMAIN-SUFFIX,miyoushe.com
-DOMAIN-SUFFIX,yuanshen.com
 DOMAIN-SUFFIX,zenlesszonezero.com
 DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$
-## >> HoYoverse
-DOMAIN-SUFFIX,hoyoverse.com
-## >> 崩壞3
-DOMAIN-SUFFIX,honkaiimpact3.com
-## >> 短网址
-DOMAIN-SUFFIX,hoyo.link
-## >> HoYoLab
-DOMAIN-SUFFIX,hoyolab.com
-## >> 绝区零
-DOMAIN-SUFFIX,juequling.com
-## >> n0va
-DOMAIN-SUFFIX,n0vadesktop.com
+## >> 崩坏2
+DOMAIN-SUFFIX,benghuai.com
+## >> 崩坏3
+DOMAIN-SUFFIX,bh3.com
+## >> 星穹铁道
+DOMAIN-SUFFIX,bhsr.com
 ## >> 未定事件簿
 DOMAIN-SUFFIX,themisweeps.com
+## >> 原神
+DOMAIN-SUFFIX,yuanshen.com
+## >>绝区零
+DOMAIN-SUFFIX,juequling.com
+## >> MiHoYo-ads
+DOMAIN-SUFFIX,log-upload.mihoyo.com
+## >> HoYoverse
+DOMAIN-SUFFIX,hoyoverse.com
+## >> 原神-OverSea
+DOMAIN-SUFFIX,genshinimpact.com
+## >> 崩壞3
+DOMAIN-SUFFIX,honkaiimpact3.com
 ## >> 星穹鐵道
 DOMAIN-SUFFIX,honkaistarrail.com
 DOMAIN-SUFFIX,starrails.com
-## >> 原神
-DOMAIN-SUFFIX,genshinimpact.com
+## >> 短網址
+DOMAIN-SUFFIX,hoyo.link
+## >> HoYoLab
+DOMAIN-SUFFIX,hoyolab.com
+## >> n0va
+DOMAIN-SUFFIX,n0vadesktop.com
+## >> 絕區零(Zenless Zone Zero)
+DOMAIN-SUFFIX,zenlesszonezero.com
+## >> MiHoYo-ads-OverSea
+DOMAIN-SUFFIX,log-upload-os.hoyoverse.com

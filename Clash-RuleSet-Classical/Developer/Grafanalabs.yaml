@@ -1,0 +1,4 @@
+﻿payload:
+  ## >> Grafanalabs
+  - DOMAIN-SUFFIX,grafana.com
+  - DOMAIN-SUFFIX,grafana.net
