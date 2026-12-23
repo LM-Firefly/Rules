@@ -111,7 +111,7 @@
     { "file": "PROXY.list", "group": "Intercom", "categories": ["intercom"] },
     { "file": "PROXY.list", "group": "Jetbrains", "categories": ["jetbrains"] },
     { "file": "PROXY.list", "group": "Jfrog", "categories": ["jfrog"] },
-    { "file": "PROXY.list", "group": "Jquery", "categories": ["jquery"] },
+    { "file": "PROXY.list", "group": "Thelinuxfoundation", "categories": ["jquery"] },
     { "file": "PROXY.list", "group": "Jsdelivr", "categories": ["jsdelivr"] },
     { "file": "PROXY.list", "group": "Jwplayer", "categories": ["jwplayer"] },
     { "file": "PROXY.list", "group": "Kakao", "categories": ["kakao"] },
@@ -161,7 +161,7 @@
     { "file": "PROXY.list", "group": "VISA", "categories": ["visa"] },
     { "file": "PROXY.list", "group": "Wikimedia", "categories": ["wikimedia"] },
     { "file": "PROXY.list", "group": "xhamster", "header": "## >> xhamster", "slice": "PROXY/Porn.list", "categories": ["xhamster"], "mirrors": [{ "attrs": ["ads"], "file": "Adblock/Adblock.list", "group": "Xhamster-ads" }] },
-    { "file": "PROXY.list", "group": "Yahoo", "header": "## >> Yahoo", "slice": "PROXY/Verizon.list", "categories": ["yahoo"], "mirrors": [{ "attrs": ["ads"], "file": "Adblock/Adblock.list", "group": "Yahoo-ads" }] },
+    { "file": "PROXY.list", "group": "Yahoo", "header": "## > Yahoo", "slice": "PROXY/Yahoo.list", "categories": ["yahoo"], "mirrors": [{ "attrs": ["ads"], "file": "Adblock/Adblock.list", "group": "Yahoo-ads" }] },
     { "file": "PROXY.list", "group": "Yandex", "categories": ["yandex"], "mirrors": [{ "attrs": ["ads"], "file": "Adblock/Adblock.list", "group": "Yandex-ads" }] },
 
     { "file": "Domestic.list", "group": "115", "categories": ["115"] },
@@ -378,7 +378,7 @@
 
     { "file": "CCC-CN.list", "group": "CDN-CN", "categories": ["category-cdn-cn"], "route_includes": true, "route_fallback": "## > Others" },
     { "file": "CCC-Global.list", "group": "CDN-Global", "categories": ["category-cdn-!cn"], "route_includes": true, "route_fallback": "## > Others" },
-    { "file": "Developer.list", "group": "Developer", "categories": ["category-dev"], "slice_dir": "Developer", "route_includes": true, "route_fallback": "## > Others", "mirrors": [{ "attrs": [], "file": "Developer/Facebook-dev.list", "group": "Facebook-dev", "header": "## >> Facebook-dev", "categories": ["facebook-dev"] }, { "attrs": [], "file": "Developer/Github.list", "group": "Github", "header": "## >> Github", "categories": ["github"] }, { "attrs": [], "file": "Developer/Stackexchange.list", "group": "Stackexchange", "header": "## >> Stackexchange", "categories": ["stackexchange"] }, { "attrs": [], "file": "Developer/Vercel.list", "group": "Vercel", "header": "## >> Vercel", "categories": ["vercel"] }, { "attrs": [], "file": "Developer/Jetbrains.list", "group": "Jetbrains", "header": "## >> Jetbrains", "categories": ["jetbrains"] }, { "attrs": [], "file": "Developer/Intel-dev.list", "group": "Intel-dev", "header": "## >> Intel-dev", "categories": ["intel-dev"] }, { "attrs": [], "file": "Developer/WIX.list", "group": "WIX", "header": "## >> WIX", "categories": ["wix"] }, { "attrs": [], "file": "Developer/Hashicorp.list", "group": "Hashicorp", "header": "## >> Hashicorp", "categories": ["hashicorp"] }, { "attrs": [], "file": "Developer/Wordpress.list", "group": "Wordpress", "header": "## >> Wordpress", "categories": ["wordpress"] }, { "attrs": [], "file": "Developer/Canonical.list", "group": "Canonical", "header": "## >> Canonical", "categories": ["canonical"] }, { "attrs": [], "file": "Developer/Python.list", "group": "Python", "header": "## >> Python", "categories": ["python"] }, { "attrs": [], "file": "Developer/Gitlab.list", "group": "Gitlab", "header": "## >> Gitlab", "categories": ["gitlab"] }, { "attrs": [], "file": "Developer/Rust.list", "group": "Rust", "header": "## >> Rust", "categories": ["rust"] }, { "attrs": [], "file": "Developer/Sourceforge.list", "group": "Sourceforge", "header": "## >> Sourceforge", "categories": ["sourceforge"] }, { "attrs": [], "file": "Developer/Docker.list", "group": "Docker", "header": "## >> Docker", "categories": ["docker"] }, { "attrs": [], "file": "Developer/Java.list", "group": "Java", "header": "## >> Java", "categories": ["java"] }, { "attrs": [], "file": "Developer/Jfrog.list", "group": "Jfrog", "header": "## >> Jfrog", "categories": ["jfrog"] }, { "attrs": [], "file": "Developer/Thelinuxfoundation.list", "group": "Thelinuxfoundation", "header": "## >> Thelinuxfoundation", "categories": ["thelinuxfoundation"] }, { "attrs": [], "file": "Developer/Gitbook.list", "group": "Gitbook", "header": "## >> Gitbook", "categories": ["gitbook"] }, { "attrs": [], "file": "Developer/Unity.list", "group": "Unity", "header": "## >> Unity", "categories": ["unity"] }, { "attrs": [], "file": "Developer/Redhat.list", "group": "Redhat", "header": "## >> Redhat", "categories": ["redhat"] }, { "attrs": [], "file": "Developer/Sentry.list", "group": "Sentry", "header": "## >> Sentry", "categories": ["sentry"] }] }
+    { "file": "Developer.list", "group": "Developer", "categories": ["category-dev"], "slice_dir": "Developer", "route_includes": true, "route_fallback": "## > Dev-Others", "mirrors": [{ "attrs": [], "file": "Developer/Facebook-dev.list", "group": "Facebook-dev", "header": "## >> Facebook-dev", "categories": ["facebook-dev"] }, { "attrs": [], "file": "Developer/Github.list", "group": "Github", "header": "## >> Github", "categories": ["github"] }, { "attrs": [], "file": "Developer/Stackexchange.list", "group": "Stackexchange", "header": "## >> Stackexchange", "categories": ["stackexchange"] }, { "attrs": [], "file": "Developer/Vercel.list", "group": "Vercel", "header": "## >> Vercel", "categories": ["vercel"] }, { "attrs": [], "file": "Developer/Jetbrains.list", "group": "Jetbrains", "header": "## >> Jetbrains", "categories": ["jetbrains"] }, { "attrs": [], "file": "Developer/Intel-dev.list", "group": "Intel-dev", "header": "## >> Intel-dev", "categories": ["intel-dev"] }, { "attrs": [], "file": "Developer/WIX.list", "group": "WIX", "header": "## >> WIX", "categories": ["wix"] }, { "attrs": [], "file": "Developer/Hashicorp.list", "group": "Hashicorp", "header": "## >> Hashicorp", "categories": ["hashicorp"] }, { "attrs": [], "file": "Developer/Wordpress.list", "group": "Wordpress", "header": "## >> Wordpress", "categories": ["wordpress"] }, { "attrs": [], "file": "Developer/Canonical.list", "group": "Canonical", "header": "## >> Canonical", "categories": ["canonical"] }, { "attrs": [], "file": "Developer/Python.list", "group": "Python", "header": "## >> Python", "categories": ["python"] }, { "attrs": [], "file": "Developer/Gitlab.list", "group": "Gitlab", "header": "## >> Gitlab", "categories": ["gitlab"] }, { "attrs": [], "file": "Developer/Rust.list", "group": "Rust", "header": "## >> Rust", "categories": ["rust"] }, { "attrs": [], "file": "Developer/Sourceforge.list", "group": "Sourceforge", "header": "## >> Sourceforge", "categories": ["sourceforge"] }, { "attrs": [], "file": "Developer/Docker.list", "group": "Docker", "header": "## >> Docker", "categories": ["docker"] }, { "attrs": [], "file": "Developer/Java.list", "group": "Java", "header": "## >> Java", "categories": ["java"] }, { "attrs": [], "file": "Developer/Jfrog.list", "group": "Jfrog", "header": "## >> Jfrog", "categories": ["jfrog"] }, { "attrs": [], "file": "Developer/Thelinuxfoundation.list", "group": "Thelinuxfoundation", "header": "## >> Thelinuxfoundation", "categories": ["thelinuxfoundation"] }, { "attrs": [], "file": "Developer/Gitbook.list", "group": "Gitbook", "header": "## >> Gitbook", "categories": ["gitbook"] }, { "attrs": [], "file": "Developer/Unity.list", "group": "Unity", "header": "## >> Unity", "categories": ["unity"] }, { "attrs": [], "file": "Developer/RedHat.list", "group": "RedHat", "header": "## >> RedHat", "categories": ["redhat"] }, { "attrs": [], "file": "Developer/Sentry.list", "group": "Sentry", "header": "## >> Sentry", "categories": ["sentry"] }] }
   ],
   "slice_dirs": [
     { "file": "AI-Oversea.list", "slice_dir": "AI-Oversea" },
@@ -408,7 +408,7 @@
       { "file": "PROXY/Jetbrains.list", "group": "JetBrains", "header": "## >> JetBrains AI" } ] },
     { "members": [
       { "file": "Global-Services/Huffpost.list", "group": "Huffpost" },
-      { "file": "PROXY/Verizon.list", "group": "Verizon", "header": "## >> Huffpost" } ] },
+      { "file": "PROXY/Yahoo.list", "group": "Yahoo", "header": "## >> Huffpost" } ] },
     { "members": [
       { "file": "Global-Services/LineTV.list", "group": "LineTV" },
       { "file": "PROXY/Naver.list", "group": "Naver", "header": "## >> LineTV" } ] },
@@ -443,6 +443,63 @@
       { "file": "PROXY.list", "group": "HoYoverse", "header": "## >> HoYoverse" } ] },
     { "members": [
       { "file": "PROXY/Github.list", "group": "Github", "header": "## > Github" },
-      { "file": "Developer/Github.list", "group": "Github", "header": "## >> Github" } ] }
+      { "file": "Developer/Github.list", "group": "Github", "header": "## >> Github" } ] },
+    { "members": [
+      { "file": "PROXY.list", "group": "FarEasTone" },
+      { "file": "GlobalMedia.list", "group": "FarEasTone" } ] },
+    { "members": [
+      { "file": "PROXY/Canonical.list", "group": "Canonical" },
+      { "file": "Developer/Canonical.list", "group": "Canonical", "header": "## >> Canonical" } ] },
+    { "members": [
+      { "file": "PROXY/Docker.list", "group": "Docker" },
+      { "file": "Developer/Docker.list", "group": "Docker", "header": "## >> Docker" } ] },
+    { "members": [
+      { "file": "PROXY/RedHat.list", "group": "RedHat" },
+      { "file": "Developer/RedHat.list", "group": "RedHat", "header": "## >> RedHat" } ] },
+    { "members": [
+      { "file": "PROXY/Thelinuxfoundation.list", "group": "Thelinuxfoundation" },
+      { "file": "Developer/Thelinuxfoundation.list", "group": "Thelinuxfoundation", "header": "## >> Thelinuxfoundation" } ] },
+    { "members": [
+      { "file": "PROXY/Unity.list", "group": "Unity" },
+      { "file": "Developer/Unity.list", "group": "Unity", "header": "## >> Unity" } ] },
+    { "members": [
+      { "file": "PROXY/Vercel.list", "group": "Vercel" },
+      { "file": "Developer/Vercel.list", "group": "Vercel", "header": "## >> Vercel" } ] },
+    { "members": [
+      { "file": "PROXY/Wordpress.list", "group": "Wordpress" },
+      { "file": "Developer/Wordpress.list", "group": "Wordpress", "header": "## >> Wordpress" } ] },
+    { "members": [
+      { "file": "PROXY/Garena.list", "group": "Garena" },
+      { "file": "Game/Garena.list", "group": "Garena" } ] },
+    { "members": [
+      { "file": "PROXY/HashiCorp.list", "group": "HashiCorp" },
+      { "file": "Developer/Hashicorp.list", "group": "Hashicorp", "header": "## >> Hashicorp" } ] },
+    { "members": [
+      { "file": "PROXY/Jetbrains.list", "group": "Jetbrains" },
+      { "file": "Developer/Jetbrains.list", "group": "Jetbrains", "header": "## >> Jetbrains" } ] },
+    { "members": [
+      { "file": "PROXY/Jfrog.list", "group": "Jfrog" },
+      { "file": "Developer/Jfrog.list", "group": "Jfrog", "header": "## >> Jfrog" } ] },
+    { "members": [
+      { "file": "PROXY/Python.list", "group": "Python" },
+      { "file": "Developer/Python.list", "group": "Python", "header": "## >> Python" } ] },
+    { "members": [
+      { "file": "PROXY/SourceForge.list", "group": "SourceForge" },
+      { "file": "Developer/Sourceforge.list", "group": "Sourceforge", "header": "## >> Sourceforge" } ] },
+    { "members": [
+      { "file": "PROXY/Stackexchange.list", "group": "Stackexchange" },
+      { "file": "Developer/Stackexchange.list", "group": "Stackexchange", "header": "## >> Stackexchange" } ] },
+    { "members": [
+      { "file": "PROXY/WIX.list", "group": "WIX" },
+      { "file": "Developer/WIX.list", "group": "WIX", "header": "## >> WIX" } ] },
+    { "members": [
+      { "file": "Apple/AppleDev.list", "group": "Apple Dev" },
+      { "file": "Developer/Apple-dev.list", "group": "Apple-dev", "header": "## >> Apple-dev" } ] },
+    { "members": [
+      { "file": "AI-Oversea/OpenAI.list", "group": "OpenAI" },
+      { "file": "PROXY/OpenAI.list", "group": "OpenAI" } ] },
+    { "members": [
+      { "file": "Developer/Gitlab.list", "group": "Gitlab", "header": "## >> Gitlab" },
+      { "file": "PROXY/Gitlab.list", "group": "Gitlab" } ] }
   ]
 }

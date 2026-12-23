@@ -324,6 +324,7 @@ DOMAIN-SUFFIX,skycdn.com.cn
 DOMAIN-SUFFIX,soasta-dswb.com
 DOMAIN-SUFFIX,srtcdn.net
 ## > Amazon
+DOMAIN-KEYWORD,avoddashs
 ## >> All .amazon domains
 DOMAIN-SUFFIX,amazon
 ## >> All .アマゾン domains
@@ -467,7 +468,6 @@ DOMAIN-SUFFIX,amazonvideo.com
 DOMAIN-SUFFIX,atv-ps.amazon.com
 DOMAIN-SUFFIX,avodmp4s3ww-a.akamaihd.net
 DOMAIN-SUFFIX,fls-na.amazon.com
-DOMAIN-SUFFIX,llnwd.net
 DOMAIN-SUFFIX,media-amazon.com
 DOMAIN-SUFFIX,prime-video.com
 DOMAIN-SUFFIX,primevideo.cc
@@ -481,7 +481,12 @@ DOMAIN,d22qjgkvxw22r6.cloudfront.net
 DOMAIN,d25xi40x97liuc.cloudfront.net
 DOMAIN,d27xxe7juh1us6.cloudfront.net
 DOMAIN,dmqdd6hw24ucf.cloudfront.net
-DOMAIN-KEYWORD,avoddashs
+DOMAIN,images-eu.ssl-images-amazon.com
+DOMAIN,images-fe.ssl-images-amazon.com
+DOMAIN,images-na.ssl-images-amazon.com
+DOMAIN,msh.amazon.co.uk
+DOMAIN,prod.service.minerva.devices.a2z.com
+DOMAIN,static.siege-amazon.com
 ## >> Audible
 DOMAIN-SUFFIX,audible.com
 ## >> AWS
@@ -616,11 +621,6 @@ DOMAIN-SUFFIX,ati.com
 DOMAIN-SUFFIX,radeon.com
 ## > Amplitude
 DOMAIN-SUFFIX,amplitude.com
-## > AOL
-DOMAIN-SUFFIX,aol.ca
-DOMAIN-SUFFIX,aol.co.uk
-DOMAIN-SUFFIX,aol.com
-DOMAIN-SUFFIX,aolnews.com
 ## > APKCombo
 DOMAIN-SUFFIX,apkcombo.com
 DOMAIN-SUFFIX,down-apk.com
@@ -2330,14 +2330,16 @@ DOMAIN-SUFFIX,impact-ad.jp
 DOMAIN-SUFFIX,ladsp.com
 DOMAIN-SUFFIX,microad.jp
 ## > Docker
+DOMAIN-SUFFIX,compose-spec.io
 DOMAIN-SUFFIX,docker.com
 DOMAIN-SUFFIX,docker.io
 DOMAIN-SUFFIX,dockerhub.com
-DOMAIN-SUFFIX,compose-spec.io
+DOMAIN-SUFFIX,dockerstatic.com
 DOMAIN,d1q6f0aelx0por.cloudfront.net
 DOMAIN,d36jcksde1wxzq.cloudfront.net
-DOMAIN-SUFFIX,dockerstatic.com
 DOMAIN,d2wy8f7a9ursnm.cloudfront.net
+DOMAIN,docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
+DOMAIN,docker-pinata-support.s3.amazonaws.com
 ## > Dood
 DOMAIN-SUFFIX,dood.so
 DOMAIN-SUFFIX,dood.video
@@ -3254,7 +3256,6 @@ DOMAIN-SUFFIX,botorch.org
 DOMAIN-SUFFIX,buck.build
 DOMAIN-SUFFIX,buckbuild.com
 DOMAIN-SUFFIX,componentkit.org
-DOMAIN-SUFFIX,developers.facebook.com
 DOMAIN-SUFFIX,draftjs.org
 DOMAIN-SUFFIX,f8.com
 DOMAIN-SUFFIX,facebookappcenter.info
@@ -3292,6 +3293,7 @@ DOMAIN-SUFFIX,rocksdb.com
 DOMAIN-SUFFIX,rocksdb.net
 DOMAIN-SUFFIX,rocksdb.org
 DOMAIN-SUFFIX,yogalayout.com
+DOMAIN,developers.facebook.com
 ## >> Instagram
 DOMAIN-SUFFIX,achat-followers-instagram.com
 DOMAIN-SUFFIX,acheter-followers-instagram.com
@@ -3481,7 +3483,7 @@ DOMAIN-SUFFIX,faststone.org
 DOMAIN-SUFFIX,neulion.com
 DOMAIN-SUFFIX,icntv.xyz
 DOMAIN-SUFFIX,flzbcdn.xyz
-## > FetNet
+## > FarEasTone
 DOMAIN-SUFFIX,fetnet.net
 DOMAIN-SUFFIX,friday.tw
 ## > FlipBoard
@@ -3492,8 +3494,22 @@ DOMAIN-SUFFIX,fontawesome.com
 DOMAIN-SUFFIX,fortawesome.com
 ## > FTChinese
 DOMAIN-SUFFIX,ftchinese.com
-## > Getcomposer
-DOMAIN-SUFFIX,getcomposer.org
+## > Garena
+DOMAIN-SUFFIX,garena.co.id
+DOMAIN-SUFFIX,garena.co.th
+DOMAIN-SUFFIX,garena.com
+DOMAIN-SUFFIX,garena.live
+DOMAIN-SUFFIX,garena.my
+DOMAIN-SUFFIX,garena.ph
+DOMAIN-SUFFIX,garena.sg
+DOMAIN-SUFFIX,garena.tv
+DOMAIN-SUFFIX,garena.tw
+DOMAIN-SUFFIX,garena.vn
+DOMAIN-SUFFIX,garenanow.com
+DOMAIN-SUFFIX,seagroup.com
+DOMAIN-SUFFIX,avatargarenanow-a.akamaihd.net
+DOMAIN-SUFFIX,cdngarenanow-a.akamaihd.net
+DOMAIN-SUFFIX,dlmobilegarena-a.akamaihd.net
 ## > Gettyimages
 DOMAIN-SUFFIX,gettyimages.ae
 DOMAIN-SUFFIX,gettyimages.at
@@ -3604,6 +3620,7 @@ DOMAIN-SUFFIX,gitlab.com
 DOMAIN-SUFFIX,gitlab.io
 DOMAIN-SUFFIX,gitlab.net
 DOMAIN-SUFFIX,gitlab-static.net
+DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
 DOMAIN-SUFFIX,gitlab-assets.oss-cn-hongkong.aliyuncs.com
 ## >> Gitter
 DOMAIN-SUFFIX,gitter-static.net
@@ -3706,6 +3723,7 @@ DOMAIN-SUFFIX,wing.com
 ## >> Android
 DOMAIN-SUFFIX,android.com
 DOMAIN-SUFFIX,androidify.com
+DOMAIN,android.googlesource.com
 ## >> Blogspot
 DOMAIN-SUFFIX,blogblog.com
 DOMAIN-SUFFIX,blogger.com
@@ -5443,6 +5461,7 @@ DOMAIN-SUFFIX,jetbrains.space
 DOMAIN-SUFFIX,jetbrains.team
 DOMAIN-SUFFIX,kotlinconf.com
 DOMAIN-SUFFIX,kotlinlang.org
+DOMAIN-SUFFIX,cdn.jetbrains.com
 ## >> JetBrains AI
 DOMAIN-SUFFIX,grazie.ai
 DOMAIN-SUFFIX,grazie.aws.intellij.net
@@ -5462,10 +5481,25 @@ DOMAIN-SUFFIX,youtrack.cloud
 DOMAIN-SUFFIX,jfrog.com
 DOMAIN-SUFFIX,jfrog.org
 DOMAIN-SUFFIX,bintray.com
-## > Jquery
+DOMAIN,d29vzk4ow07wi7.cloudfront.net
+## > Thelinuxfoundation
+DOMAIN-SUFFIX,amp.dev
+DOMAIN-SUFFIX,ampproject.com
+DOMAIN-SUFFIX,ampproject.net
+DOMAIN-SUFFIX,ampproject.org
+DOMAIN-SUFFIX,electronjs.org
 DOMAIN-SUFFIX,jquery.com
 DOMAIN-SUFFIX,jquerymobile.com
 DOMAIN-SUFFIX,jqueryui.com
+DOMAIN-SUFFIX,kernel.org
+DOMAIN-SUFFIX,lfai.foundation
+DOMAIN-SUFFIX,linux.org
+DOMAIN-SUFFIX,linuxfoundation.org
+DOMAIN-SUFFIX,mochajs.org
+DOMAIN-SUFFIX,nodejs.org
+DOMAIN-SUFFIX,openjsf.org
+DOMAIN,amp.akamaized.net
+DOMAIN,cdn.ampproject.org
 ## > Jsdelivr
 DOMAIN-SUFFIX,esm.run
 DOMAIN-SUFFIX,jsdelivr.com
@@ -6763,8 +6797,6 @@ DOMAIN-SUFFIX,oreilly.com.cn
 DOMAIN-SUFFIX,oreilly.review
 DOMAIN-SUFFIX,oreillystatic.com
 DOMAIN-SUFFIX,orl.ly
-## > Packagist
-DOMAIN-SUFFIX,packagist.org
 ## > Pagecdn
 DOMAIN-SUFFIX,pagecdn.com
 DOMAIN-SUFFIX,pagecdn.io
@@ -7299,13 +7331,14 @@ DOMAIN-SUFFIX,reddithelp.com
 DOMAIN-SUFFIX,redditinc.com
 DOMAIN-SUFFIX,redditspace.com
 DOMAIN-SUFFIX,redditstatus.com
-## > Red Hat
+## > RedHat
 DOMAIN-SUFFIX,3scale.net
 DOMAIN-SUFFIX,ansible.com
 DOMAIN-SUFFIX,feedhenry.org
 DOMAIN-SUFFIX,jboss.org
 DOMAIN-SUFFIX,noobaa.io
 DOMAIN-SUFFIX,redhat.com
+DOMAIN-SUFFIX,redhat.org
 DOMAIN-SUFFIX,stackrox.io
 ## > Ruleoflaw
 DOMAIN-SUFFIX,rolfoundation.org
@@ -7920,7 +7953,7 @@ IP-CIDR,209.237.192.0/19,no-resolve
 ## > Uber
 DOMAIN-SUFFIX,uber.com
 DOMAIN-SUFFIX,ubereats.com
-## > Ubuntu
+## > Canonical
 DOMAIN-SUFFIX,aerialline.com
 DOMAIN-SUFFIX,canonical.com
 DOMAIN-SUFFIX,debianadmin.com
@@ -7974,14 +8007,11 @@ DOMAIN-SUFFIX,ubuntulinux.jp
 DOMAIN-SUFFIX,ubuntulinux.org
 DOMAIN-SUFFIX,ubuntustats.com
 DOMAIN-SUFFIX,ubuntuusers.de
-DOMAIN-SUFFIX,askubuntu.com
 ## > Udn
 DOMAIN-SUFFIX,udn.com
 DOMAIN-SUFFIX,udn.com.tw
 DOMAIN-SUFFIX,udndata.com
 DOMAIN-SUFFIX,udnfunlife.com
-## > Unpkg
-DOMAIN-SUFFIX,unpkg.com
 ## > Unsplash
 DOMAIN-SUFFIX,unsplash.com
 ## > Unity
@@ -7994,23 +8024,39 @@ DOMAIN-SUFFIX,unitychina.cn
 DOMAIN-SUFFIX,unityedu.cn
 DOMAIN-SUFFIX,unityedu.com
 DOMAIN-SUFFIX,unityedu.com.cn
+DOMAIN-SUFFIX,vivox.com
+DOMAIN-SUFFIX,analytics.cloud.unity3d.com
+DOMAIN-SUFFIX,cdp.cloud.unity3d.com
+DOMAIN-SUFFIX,perf-events.cloud.unity3d.com
+DOMAIN-SUFFIX,perf.cloud.unity3d.com
+DOMAIN-SUFFIX,config.uca.cloud.unity3d.com
+DOMAIN-SUFFIX,iads.unity3d.com
+DOMAIN-SUFFIX,prd-lender.cdp.internal.unity3d.com
+DOMAIN-SUFFIX,unityads.unity3d.com
 ## > V2EX
 DOMAIN-SUFFIX,v2ex.co
 DOMAIN-SUFFIX,v2ex.com
 ## > Vercel
+DOMAIN-SUFFIX,ai-sdk.dev
 DOMAIN-SUFFIX,err.sh
 DOMAIN-SUFFIX,hyper.is
 DOMAIN-SUFFIX,now.sh
+DOMAIN-SUFFIX,skills.sh
 DOMAIN-SUFFIX,static.fun
 DOMAIN-SUFFIX,title.sh
+DOMAIN-SUFFIX,turborepo.dev
 DOMAIN-SUFFIX,turborepo.org
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,v0.com
 DOMAIN-SUFFIX,vercel-analytics.com
 DOMAIN-SUFFIX,vercel-dns.com
 DOMAIN-SUFFIX,vercel-insights.com
 DOMAIN-SUFFIX,vercel-status.com
+DOMAIN-SUFFIX,vercel-storage.com
 DOMAIN-SUFFIX,vercel.app
 DOMAIN-SUFFIX,vercel.blog
 DOMAIN-SUFFIX,vercel.com
+DOMAIN-SUFFIX,vercel.dev
 DOMAIN-SUFFIX,vercel.events
 DOMAIN-SUFFIX,vercel.link
 DOMAIN-SUFFIX,vercel.live
@@ -8077,209 +8123,6 @@ DOMAIN-SUFFIX,vidible.tv
 DOMAIN-SUFFIX,vzw.com
 DOMAIN-SUFFIX,xo.com
 DOMAIN-SUFFIX,yourdigitalrebatecenter.com
-DOMAIN-SUFFIX,aol.co.uk
-DOMAIN-SUFFIX,aol.com
-DOMAIN-SUFFIX,huffingtonpost.ca
-DOMAIN-SUFFIX,huffingtonpost.co.uk
-DOMAIN-SUFFIX,huffingtonpost.co.za
-DOMAIN-SUFFIX,huffingtonpost.com.au
-DOMAIN-SUFFIX,huffingtonpost.com.mx
-DOMAIN-SUFFIX,huffingtonpost.de
-DOMAIN-SUFFIX,huffingtonpost.es
-DOMAIN-SUFFIX,huffingtonpost.fr
-DOMAIN-SUFFIX,huffingtonpost.gr
-DOMAIN-SUFFIX,huffingtonpost.in
-DOMAIN-SUFFIX,huffingtonpost.it
-DOMAIN-SUFFIX,huffingtonpost.jp
-DOMAIN-SUFFIX,huffingtonpost.kr
-DOMAIN-SUFFIX,huffpostarabi.com
-DOMAIN-SUFFIX,huffpostbrasil.com
-DOMAIN-SUFFIX,huffpostmaghreb.com
-## >> AutoBlog
-DOMAIN-SUFFIX,autoblog.com
-## >> Engadget
-DOMAIN-SUFFIX,engadget.com
-DOMAIN-SUFFIX,engagedaily.org
-## >> Huffpost
-DOMAIN-SUFFIX,huffingtonpost.com
-DOMAIN-SUFFIX,huffpost.com
-## >> In The Know
-DOMAIN-SUFFIX,intheknow.com
-## >> Oath
-DOMAIN-SUFFIX,aol.de
-DOMAIN-SUFFIX,aol.fr
-DOMAIN-SUFFIX,aolcdn.com
-DOMAIN-SUFFIX,oath.cloud
-DOMAIN-SUFFIX,oath.com
-DOMAIN-SUFFIX,ouroath.com
-## >> Techcrunch
-DOMAIN-SUFFIX,techcrunch.com
-## >> Yahoo
-DOMAIN-SUFFIX,flurry.com
-DOMAIN-SUFFIX,myguide.hk
-DOMAIN-SUFFIX,yahoo-news.com.hk
-DOMAIN-SUFFIX,yahoo.ae
-DOMAIN-SUFFIX,yahoo.am
-DOMAIN-SUFFIX,yahoo.as
-DOMAIN-SUFFIX,yahoo.at
-DOMAIN-SUFFIX,yahoo.az
-DOMAIN-SUFFIX,yahoo.ba
-DOMAIN-SUFFIX,yahoo.be
-DOMAIN-SUFFIX,yahoo.bg
-DOMAIN-SUFFIX,yahoo.bi
-DOMAIN-SUFFIX,yahoo.bs
-DOMAIN-SUFFIX,yahoo.bt
-DOMAIN-SUFFIX,yahoo.by
-DOMAIN-SUFFIX,yahoo.ca
-DOMAIN-SUFFIX,yahoo.cat
-DOMAIN-SUFFIX,yahoo.cd
-DOMAIN-SUFFIX,yahoo.cg
-DOMAIN-SUFFIX,yahoo.ch
-DOMAIN-SUFFIX,yahoo.cl
-DOMAIN-SUFFIX,yahoo.cm
-DOMAIN-SUFFIX,yahoo.cn
-DOMAIN-SUFFIX,yahoo.co.ao
-DOMAIN-SUFFIX,yahoo.co.bw
-DOMAIN-SUFFIX,yahoo.co.ck
-DOMAIN-SUFFIX,yahoo.co.cr
-DOMAIN-SUFFIX,yahoo.co.id
-DOMAIN-SUFFIX,yahoo.co.il
-DOMAIN-SUFFIX,yahoo.co.in
-DOMAIN-SUFFIX,yahoo.co.jp
-DOMAIN-SUFFIX,yahoo.co.kr
-DOMAIN-SUFFIX,yahoo.co.mz
-DOMAIN-SUFFIX,yahoo.co.nz
-DOMAIN-SUFFIX,yahoo.co.th
-DOMAIN-SUFFIX,yahoo.co.tz
-DOMAIN-SUFFIX,yahoo.co.uk
-DOMAIN-SUFFIX,yahoo.co.uz
-DOMAIN-SUFFIX,yahoo.co.ve
-DOMAIN-SUFFIX,yahoo.co.vi
-DOMAIN-SUFFIX,yahoo.co.za
-DOMAIN-SUFFIX,yahoo.com
-DOMAIN-SUFFIX,yahoo.com.af
-DOMAIN-SUFFIX,yahoo.com.ag
-DOMAIN-SUFFIX,yahoo.com.ai
-DOMAIN-SUFFIX,yahoo.com.ar
-DOMAIN-SUFFIX,yahoo.com.bd
-DOMAIN-SUFFIX,yahoo.com.bo
-DOMAIN-SUFFIX,yahoo.com.br
-DOMAIN-SUFFIX,yahoo.com.bz
-DOMAIN-SUFFIX,yahoo.com.co
-DOMAIN-SUFFIX,yahoo.com.do
-DOMAIN-SUFFIX,yahoo.com.ec
-DOMAIN-SUFFIX,yahoo.com.eg
-DOMAIN-SUFFIX,yahoo.com.fj
-DOMAIN-SUFFIX,yahoo.com.gi
-DOMAIN-SUFFIX,yahoo.com.gt
-DOMAIN-SUFFIX,yahoo.com.hk
-DOMAIN-SUFFIX,yahoo.com.kw
-DOMAIN-SUFFIX,yahoo.com.lb
-DOMAIN-SUFFIX,yahoo.com.ly
-DOMAIN-SUFFIX,yahoo.com.mt
-DOMAIN-SUFFIX,yahoo.com.mx
-DOMAIN-SUFFIX,yahoo.com.my
-DOMAIN-SUFFIX,yahoo.com.na
-DOMAIN-SUFFIX,yahoo.com.nf
-DOMAIN-SUFFIX,yahoo.com.om
-DOMAIN-SUFFIX,yahoo.com.pa
-DOMAIN-SUFFIX,yahoo.com.pe
-DOMAIN-SUFFIX,yahoo.com.ph
-DOMAIN-SUFFIX,yahoo.com.pk
-DOMAIN-SUFFIX,yahoo.com.pr
-DOMAIN-SUFFIX,yahoo.com.py
-DOMAIN-SUFFIX,yahoo.com.sa
-DOMAIN-SUFFIX,yahoo.com.sb
-DOMAIN-SUFFIX,yahoo.com.sg
-DOMAIN-SUFFIX,yahoo.com.sv
-DOMAIN-SUFFIX,yahoo.com.tj
-DOMAIN-SUFFIX,yahoo.com.tr
-DOMAIN-SUFFIX,yahoo.com.tw
-DOMAIN-SUFFIX,yahoo.com.ua
-DOMAIN-SUFFIX,yahoo.com.uy
-DOMAIN-SUFFIX,yahoo.com.vc
-DOMAIN-SUFFIX,yahoo.com.vn
-DOMAIN-SUFFIX,yahoo.cz
-DOMAIN-SUFFIX,yahoo.de
-DOMAIN-SUFFIX,yahoo.dj
-DOMAIN-SUFFIX,yahoo.dk
-DOMAIN-SUFFIX,yahoo.dm
-DOMAIN-SUFFIX,yahoo.ee
-DOMAIN-SUFFIX,yahoo.es
-DOMAIN-SUFFIX,yahoo.fi
-DOMAIN-SUFFIX,yahoo.fm
-DOMAIN-SUFFIX,yahoo.fr
-DOMAIN-SUFFIX,yahoo.ge
-DOMAIN-SUFFIX,yahoo.gg
-DOMAIN-SUFFIX,yahoo.gl
-DOMAIN-SUFFIX,yahoo.gm
-DOMAIN-SUFFIX,yahoo.gp
-DOMAIN-SUFFIX,yahoo.gr
-DOMAIN-SUFFIX,yahoo.gy
-DOMAIN-SUFFIX,yahoo.hr
-DOMAIN-SUFFIX,yahoo.hu
-DOMAIN-SUFFIX,yahoo.ie
-DOMAIN-SUFFIX,yahoo.im
-DOMAIN-SUFFIX,yahoo.is
-DOMAIN-SUFFIX,yahoo.it
-DOMAIN-SUFFIX,yahoo.je
-DOMAIN-SUFFIX,yahoo.jo
-DOMAIN-SUFFIX,yahoo.la
-DOMAIN-SUFFIX,yahoo.lt
-DOMAIN-SUFFIX,yahoo.lu
-DOMAIN-SUFFIX,yahoo.lv
-DOMAIN-SUFFIX,yahoo.md
-DOMAIN-SUFFIX,yahoo.me
-DOMAIN-SUFFIX,yahoo.mk
-DOMAIN-SUFFIX,yahoo.mw
-DOMAIN-SUFFIX,yahoo.net
-DOMAIN-SUFFIX,yahoo.nl
-DOMAIN-SUFFIX,yahoo.no
-DOMAIN-SUFFIX,yahoo.nu
-DOMAIN-SUFFIX,yahoo.pl
-DOMAIN-SUFFIX,yahoo.pn
-DOMAIN-SUFFIX,yahoo.ps
-DOMAIN-SUFFIX,yahoo.pt
-DOMAIN-SUFFIX,yahoo.ro
-DOMAIN-SUFFIX,yahoo.ru
-DOMAIN-SUFFIX,yahoo.rw
-DOMAIN-SUFFIX,yahoo.se
-DOMAIN-SUFFIX,yahoo.sh
-DOMAIN-SUFFIX,yahoo.si
-DOMAIN-SUFFIX,yahoo.sk
-DOMAIN-SUFFIX,yahoo.sm
-DOMAIN-SUFFIX,yahoo.sn
-DOMAIN-SUFFIX,yahoo.so
-DOMAIN-SUFFIX,yahoo.sr
-DOMAIN-SUFFIX,yahoo.st
-DOMAIN-SUFFIX,yahoo.tg
-DOMAIN-SUFFIX,yahoo.tk
-DOMAIN-SUFFIX,yahoo.tl
-DOMAIN-SUFFIX,yahoo.tm
-DOMAIN-SUFFIX,yahoo.tn
-DOMAIN-SUFFIX,yahoo.vg
-DOMAIN-SUFFIX,yahoo.ws
-DOMAIN-SUFFIX,yahooapis.com
-DOMAIN-SUFFIX,yahoodns.net
-DOMAIN-SUFFIX,yahoosandbox.com
-DOMAIN-SUFFIX,yimg.com
-DOMAIN-SUFFIX,yimg.jp
-DOMAIN-SUFFIX,flic.kr
-DOMAIN-SUFFIX,flickr
-DOMAIN-SUFFIX,maktoob.com
-DOMAIN-SUFFIX,ouryahoo.com
-DOMAIN-SUFFIX,yahoo
-DOMAIN-SUFFIX,yahoo.com.cn
-DOMAIN-SUFFIX,yahoo.com.es
-DOMAIN-SUFFIX,yahoo.in
-DOMAIN-SUFFIX,yahoofinance.com
-DOMAIN-SUFFIX,yahoohealth.com
-DOMAIN-SUFFIX,yahooinc.com
-DOMAIN-SUFFIX,yahoomusic.com
-DOMAIN-SUFFIX,yahoosportsbook.com
-DOMAIN-SUFFIX,yho.com
-DOMAIN-SUFFIX,ymail.com
-DOMAIN-SUFFIX,yusercontent.com
 ## >> Flickr
 DOMAIN-SUFFIX,flickr.com
 DOMAIN-SUFFIX,flickr.net
@@ -8514,7 +8357,9 @@ DOMAIN-SUFFIX,wixstatic.com
 ## > Wordpress
 DOMAIN-SUFFIX,videopress.com
 DOMAIN-SUFFIX,w.org
+DOMAIN-SUFFIX,wordcamp.org
 DOMAIN-SUFFIX,wordpress.com
+DOMAIN-SUFFIX,wordpress.net
 DOMAIN-SUFFIX,wordpress.org
 DOMAIN-SUFFIX,wordpress.tv
 DOMAIN-SUFFIX,wp-themes.com
@@ -8531,6 +8376,212 @@ DOMAIN-SUFFIX,xdty.org
 DOMAIN-SUFFIX,xingrz.me
 ## > Xposed
 DOMAIN-SUFFIX,xposed.info
+## > Yahoo
+DOMAIN-SUFFIX,flurry.com
+DOMAIN-SUFFIX,myguide.hk
+DOMAIN-SUFFIX,yahoo-news.com.hk
+DOMAIN-SUFFIX,yahoo.ae
+DOMAIN-SUFFIX,yahoo.am
+DOMAIN-SUFFIX,yahoo.as
+DOMAIN-SUFFIX,yahoo.at
+DOMAIN-SUFFIX,yahoo.az
+DOMAIN-SUFFIX,yahoo.ba
+DOMAIN-SUFFIX,yahoo.be
+DOMAIN-SUFFIX,yahoo.bg
+DOMAIN-SUFFIX,yahoo.bi
+DOMAIN-SUFFIX,yahoo.bs
+DOMAIN-SUFFIX,yahoo.bt
+DOMAIN-SUFFIX,yahoo.by
+DOMAIN-SUFFIX,yahoo.ca
+DOMAIN-SUFFIX,yahoo.cat
+DOMAIN-SUFFIX,yahoo.cd
+DOMAIN-SUFFIX,yahoo.cg
+DOMAIN-SUFFIX,yahoo.ch
+DOMAIN-SUFFIX,yahoo.cl
+DOMAIN-SUFFIX,yahoo.cm
+DOMAIN-SUFFIX,yahoo.cn
+DOMAIN-SUFFIX,yahoo.co.ao
+DOMAIN-SUFFIX,yahoo.co.bw
+DOMAIN-SUFFIX,yahoo.co.ck
+DOMAIN-SUFFIX,yahoo.co.cr
+DOMAIN-SUFFIX,yahoo.co.id
+DOMAIN-SUFFIX,yahoo.co.il
+DOMAIN-SUFFIX,yahoo.co.in
+DOMAIN-SUFFIX,yahoo.co.jp
+DOMAIN-SUFFIX,yahoo.co.kr
+DOMAIN-SUFFIX,yahoo.co.mz
+DOMAIN-SUFFIX,yahoo.co.nz
+DOMAIN-SUFFIX,yahoo.co.th
+DOMAIN-SUFFIX,yahoo.co.tz
+DOMAIN-SUFFIX,yahoo.co.uk
+DOMAIN-SUFFIX,yahoo.co.uz
+DOMAIN-SUFFIX,yahoo.co.ve
+DOMAIN-SUFFIX,yahoo.co.vi
+DOMAIN-SUFFIX,yahoo.co.za
+DOMAIN-SUFFIX,yahoo.com
+DOMAIN-SUFFIX,yahoo.com.af
+DOMAIN-SUFFIX,yahoo.com.ag
+DOMAIN-SUFFIX,yahoo.com.ai
+DOMAIN-SUFFIX,yahoo.com.ar
+DOMAIN-SUFFIX,yahoo.com.bd
+DOMAIN-SUFFIX,yahoo.com.bo
+DOMAIN-SUFFIX,yahoo.com.br
+DOMAIN-SUFFIX,yahoo.com.bz
+DOMAIN-SUFFIX,yahoo.com.co
+DOMAIN-SUFFIX,yahoo.com.do
+DOMAIN-SUFFIX,yahoo.com.ec
+DOMAIN-SUFFIX,yahoo.com.eg
+DOMAIN-SUFFIX,yahoo.com.fj
+DOMAIN-SUFFIX,yahoo.com.gi
+DOMAIN-SUFFIX,yahoo.com.gt
+DOMAIN-SUFFIX,yahoo.com.hk
+DOMAIN-SUFFIX,yahoo.com.kw
+DOMAIN-SUFFIX,yahoo.com.lb
+DOMAIN-SUFFIX,yahoo.com.ly
+DOMAIN-SUFFIX,yahoo.com.mt
+DOMAIN-SUFFIX,yahoo.com.mx
+DOMAIN-SUFFIX,yahoo.com.my
+DOMAIN-SUFFIX,yahoo.com.na
+DOMAIN-SUFFIX,yahoo.com.nf
+DOMAIN-SUFFIX,yahoo.com.om
+DOMAIN-SUFFIX,yahoo.com.pa
+DOMAIN-SUFFIX,yahoo.com.pe
+DOMAIN-SUFFIX,yahoo.com.ph
+DOMAIN-SUFFIX,yahoo.com.pk
+DOMAIN-SUFFIX,yahoo.com.pr
+DOMAIN-SUFFIX,yahoo.com.py
+DOMAIN-SUFFIX,yahoo.com.sa
+DOMAIN-SUFFIX,yahoo.com.sb
+DOMAIN-SUFFIX,yahoo.com.sg
+DOMAIN-SUFFIX,yahoo.com.sv
+DOMAIN-SUFFIX,yahoo.com.tj
+DOMAIN-SUFFIX,yahoo.com.tr
+DOMAIN-SUFFIX,yahoo.com.tw
+DOMAIN-SUFFIX,yahoo.com.ua
+DOMAIN-SUFFIX,yahoo.com.uy
+DOMAIN-SUFFIX,yahoo.com.vc
+DOMAIN-SUFFIX,yahoo.com.vn
+DOMAIN-SUFFIX,yahoo.cz
+DOMAIN-SUFFIX,yahoo.de
+DOMAIN-SUFFIX,yahoo.dj
+DOMAIN-SUFFIX,yahoo.dk
+DOMAIN-SUFFIX,yahoo.dm
+DOMAIN-SUFFIX,yahoo.ee
+DOMAIN-SUFFIX,yahoo.es
+DOMAIN-SUFFIX,yahoo.fi
+DOMAIN-SUFFIX,yahoo.fm
+DOMAIN-SUFFIX,yahoo.fr
+DOMAIN-SUFFIX,yahoo.ge
+DOMAIN-SUFFIX,yahoo.gg
+DOMAIN-SUFFIX,yahoo.gl
+DOMAIN-SUFFIX,yahoo.gm
+DOMAIN-SUFFIX,yahoo.gp
+DOMAIN-SUFFIX,yahoo.gr
+DOMAIN-SUFFIX,yahoo.gy
+DOMAIN-SUFFIX,yahoo.hr
+DOMAIN-SUFFIX,yahoo.hu
+DOMAIN-SUFFIX,yahoo.ie
+DOMAIN-SUFFIX,yahoo.im
+DOMAIN-SUFFIX,yahoo.is
+DOMAIN-SUFFIX,yahoo.it
+DOMAIN-SUFFIX,yahoo.je
+DOMAIN-SUFFIX,yahoo.jo
+DOMAIN-SUFFIX,yahoo.la
+DOMAIN-SUFFIX,yahoo.lt
+DOMAIN-SUFFIX,yahoo.lu
+DOMAIN-SUFFIX,yahoo.lv
+DOMAIN-SUFFIX,yahoo.md
+DOMAIN-SUFFIX,yahoo.me
+DOMAIN-SUFFIX,yahoo.mk
+DOMAIN-SUFFIX,yahoo.mw
+DOMAIN-SUFFIX,yahoo.net
+DOMAIN-SUFFIX,yahoo.nl
+DOMAIN-SUFFIX,yahoo.no
+DOMAIN-SUFFIX,yahoo.nu
+DOMAIN-SUFFIX,yahoo.pl
+DOMAIN-SUFFIX,yahoo.pn
+DOMAIN-SUFFIX,yahoo.ps
+DOMAIN-SUFFIX,yahoo.pt
+DOMAIN-SUFFIX,yahoo.ro
+DOMAIN-SUFFIX,yahoo.ru
+DOMAIN-SUFFIX,yahoo.rw
+DOMAIN-SUFFIX,yahoo.se
+DOMAIN-SUFFIX,yahoo.sh
+DOMAIN-SUFFIX,yahoo.si
+DOMAIN-SUFFIX,yahoo.sk
+DOMAIN-SUFFIX,yahoo.sm
+DOMAIN-SUFFIX,yahoo.sn
+DOMAIN-SUFFIX,yahoo.so
+DOMAIN-SUFFIX,yahoo.sr
+DOMAIN-SUFFIX,yahoo.st
+DOMAIN-SUFFIX,yahoo.tg
+DOMAIN-SUFFIX,yahoo.tk
+DOMAIN-SUFFIX,yahoo.tl
+DOMAIN-SUFFIX,yahoo.tm
+DOMAIN-SUFFIX,yahoo.tn
+DOMAIN-SUFFIX,yahoo.vg
+DOMAIN-SUFFIX,yahoo.ws
+DOMAIN-SUFFIX,yahooapis.com
+DOMAIN-SUFFIX,yahoodns.net
+DOMAIN-SUFFIX,yahoosandbox.com
+DOMAIN-SUFFIX,yimg.com
+DOMAIN-SUFFIX,yimg.jp
+DOMAIN-SUFFIX,flic.kr
+DOMAIN-SUFFIX,flickr
+DOMAIN-SUFFIX,maktoob.com
+DOMAIN-SUFFIX,ouryahoo.com
+DOMAIN-SUFFIX,yahoo
+DOMAIN-SUFFIX,yahoo.com.cn
+DOMAIN-SUFFIX,yahoo.com.es
+DOMAIN-SUFFIX,yahoo.in
+DOMAIN-SUFFIX,yahoofinance.com
+DOMAIN-SUFFIX,yahoohealth.com
+DOMAIN-SUFFIX,yahooinc.com
+DOMAIN-SUFFIX,yahoomusic.com
+DOMAIN-SUFFIX,yahoosportsbook.com
+DOMAIN-SUFFIX,yho.com
+DOMAIN-SUFFIX,ymail.com
+DOMAIN-SUFFIX,yusercontent.com
+## >> AOL
+DOMAIN-SUFFIX,aol.ca
+DOMAIN-SUFFIX,aol.co.uk
+DOMAIN-SUFFIX,aol.com
+DOMAIN-SUFFIX,aol.de
+DOMAIN-SUFFIX,aol.fr
+DOMAIN-SUFFIX,aolcdn.com
+DOMAIN-SUFFIX,aolnews.com
+## >> AutoBlog
+DOMAIN-SUFFIX,autoblog.com
+## >> Engadget
+DOMAIN-SUFFIX,engadget.com
+DOMAIN-SUFFIX,engagedaily.org
+## >> Huffpost
+DOMAIN-SUFFIX,huffingtonpost.com
+DOMAIN-SUFFIX,huffpost.com
+DOMAIN-SUFFIX,huffingtonpost.ca
+DOMAIN-SUFFIX,huffingtonpost.co.uk
+DOMAIN-SUFFIX,huffingtonpost.co.za
+DOMAIN-SUFFIX,huffingtonpost.com.au
+DOMAIN-SUFFIX,huffingtonpost.com.mx
+DOMAIN-SUFFIX,huffingtonpost.de
+DOMAIN-SUFFIX,huffingtonpost.es
+DOMAIN-SUFFIX,huffingtonpost.fr
+DOMAIN-SUFFIX,huffingtonpost.gr
+DOMAIN-SUFFIX,huffingtonpost.in
+DOMAIN-SUFFIX,huffingtonpost.it
+DOMAIN-SUFFIX,huffingtonpost.jp
+DOMAIN-SUFFIX,huffingtonpost.kr
+DOMAIN-SUFFIX,huffpostarabi.com
+DOMAIN-SUFFIX,huffpostbrasil.com
+DOMAIN-SUFFIX,huffpostmaghreb.com
+## >> In The Know
+DOMAIN-SUFFIX,intheknow.com
+## >> Oath
+DOMAIN-SUFFIX,oath.cloud
+DOMAIN-SUFFIX,oath.com
+DOMAIN-SUFFIX,ouroath.com
+## >> Techcrunch
+DOMAIN-SUFFIX,techcrunch.com
 ## > Yandex
 DOMAIN-SUFFIX,nic.yandex
 DOMAIN-SUFFIX,xn--d1acpjx3f.xn--p1ai
@@ -8710,8 +8761,6 @@ DOMAIN-SUFFIX,yandex-metrica.ru
 DOMAIN-SUFFIX,yandexmetrica.com
 DOMAIN-SUFFIX,yango-ads.com
 DOMAIN,report.ap.yandex-net.ru
-## > Yarnpkg
-DOMAIN-SUFFIX,yarnpkg.com
 ## > Zee
 DOMAIN-SUFFIX,bgr.in
 DOMAIN-SUFFIX,bollywoodlife.com
@@ -8760,6 +8809,676 @@ DOMAIN-SUFFIX,zohowebstatic.com
 DOMAIN-SUFFIX,zoom.com
 DOMAIN-SUFFIX,zoom.com.cn
 DOMAIN-SUFFIX,zoom.us
+## > Developer
+## >> Anaconda
+DOMAIN-SUFFIX,anaconda.cloud
+DOMAIN-SUFFIX,anaconda.com
+DOMAIN-SUFFIX,anaconda.org
+DOMAIN-SUFFIX,conda.io
+## >> Apple-dev
+DOMAIN-SUFFIX,apple-cloudkit.com
+DOMAIN-SUFFIX,apple-mapkit.com
+DOMAIN-SUFFIX,appleswift.com
+DOMAIN-SUFFIX,calendarserver.org
+DOMAIN-SUFFIX,carekit.org
+DOMAIN-SUFFIX,cups.org
+DOMAIN-SUFFIX,developer.apple.com
+DOMAIN-SUFFIX,developerservices2.apple.com
+DOMAIN-SUFFIX,devimages-cdn.apple.com
+DOMAIN-SUFFIX,devstreaming-cdn.apple.com
+DOMAIN-SUFFIX,foundationdb.org
+DOMAIN-SUFFIX,macosforge.org
+DOMAIN-SUFFIX,macruby.com
+DOMAIN-SUFFIX,macruby.net
+DOMAIN-SUFFIX,macruby.org
+DOMAIN-SUFFIX,playgrounds-cdn.apple.com
+DOMAIN-SUFFIX,researchandcare.org
+DOMAIN-SUFFIX,researchkit.cn
+DOMAIN-SUFFIX,researchkit.com.cn
+DOMAIN-SUFFIX,researchkit.hk
+DOMAIN-SUFFIX,researchkit.net
+DOMAIN-SUFFIX,researchkit.org
+DOMAIN-SUFFIX,researchkit.tv
+DOMAIN-SUFFIX,servicetalk.io
+DOMAIN-SUFFIX,swift.org
+DOMAIN-SUFFIX,swiftui.cn
+DOMAIN-SUFFIX,swiftui.com.cn
+DOMAIN-SUFFIX,timestamp.apple.com
+DOMAIN-SUFFIX,webkit.org
+DOMAIN-SUFFIX,webkitgtk.org
+DOMAIN-SUFFIX,webobjects.com
+DOMAIN-SUFFIX,wpewebkit.org
+DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net
+DOMAIN,appleworldwidedeveloper.sc.omtrdc.net
+DOMAIN,cdn-cn.apple-mapkit.com
+DOMAIN,cdn-cn1.apple-mapkit.com
+DOMAIN,cdn-cn2.apple-mapkit.com
+DOMAIN,cdn-cn3.apple-mapkit.com
+DOMAIN,cdn-cn4.apple-mapkit.com
+DOMAIN,cdn.apple-mapkit.com
+DOMAIN,cdn1.apple-mapkit.com
+DOMAIN,cdn2.apple-mapkit.com
+DOMAIN,cdn3.apple-mapkit.com
+DOMAIN,cdn4.apple-mapkit.com
+DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
+DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com
+DOMAIN,p-events-delivery.akamaized.net
+## >> AlpineLinux
+DOMAIN-SUFFIX,alpinelinux.org
+## >> AntiX
+DOMAIN-SUFFIX,antixforum.com
+DOMAIN-SUFFIX,antixlinux.com
+## >> ArchLinux
+DOMAIN-SUFFIX,archlinux-br.org
+DOMAIN-SUFFIX,archlinux-es.org
+DOMAIN-SUFFIX,archlinux.cl
+DOMAIN-SUFFIX,archlinux.de
+DOMAIN-SUFFIX,archlinux.dk
+DOMAIN-SUFFIX,archlinux.fr
+DOMAIN-SUFFIX,archlinux.fsf.hu
+DOMAIN-SUFFIX,archlinux.it
+DOMAIN-SUFFIX,archlinux.org
+DOMAIN-SUFFIX,archlinux.org.ru
+DOMAIN-SUFFIX,archlinuxarm.org
+DOMAIN-SUFFIX,archtr.org
+DOMAIN-SUFFIX,archlinux.page
+DOMAIN-SUFFIX,archlinuxcn.org
+DOMAIN-SUFFIX,pkgbuild.com
+## >> ArcoLinux
+DOMAIN-SUFFIX,arcolinux.com
+DOMAIN-SUFFIX,arcolinux.info
+DOMAIN-SUFFIX,arcolinuxforum.com
+## >> Budgie
+DOMAIN-SUFFIX,budgie-desktop.org
+## >> CentOS
+DOMAIN-SUFFIX,centos-italia.org
+DOMAIN-SUFFIX,centos.org
+## >> Cinnamon
+DOMAIN-SUFFIX,cinnamon.org
+## >> ClearOS
+DOMAIN-SUFFIX,clear.co.com
+DOMAIN-SUFFIX,clearcenter.com
+DOMAIN-SUFFIX,clearfoundation.co.nz
+DOMAIN-SUFFIX,clearos.com
+DOMAIN-SUFFIX,clearunited.com
+DOMAIN-SUFFIX,clearvm.com
+## >> Debian
+DOMAIN-SUFFIX,aboutdebian.com
+DOMAIN-SUFFIX,debian-administration.org
+DOMAIN-SUFFIX,debian-fr.org
+DOMAIN-SUFFIX,debian-fr.xyz
+DOMAIN-SUFFIX,debian-handbook.info
+DOMAIN-SUFFIX,debian-linux.cz
+DOMAIN-SUFFIX,debian-linux.ro
+DOMAIN-SUFFIX,debian.cz
+DOMAIN-SUFFIX,debian.net
+DOMAIN-SUFFIX,debian.or.jp
+DOMAIN-SUFFIX,debian.org
+DOMAIN-SUFFIX,debian.pl
+DOMAIN-SUFFIX,debiancn.org
+DOMAIN-SUFFIX,debianforum.de
+DOMAIN-SUFFIX,debianforum.ru
+DOMAIN-SUFFIX,debianguiden.dk
+DOMAIN-SUFFIX,debianitalia.org
+DOMAIN-SUFFIX,debianizzati.org
+DOMAIN-SUFFIX,debianpt.org
+DOMAIN-SUFFIX,exdebian.org
+DOMAIN-SUFFIX,forum.dug.net.pl
+DOMAIN-SUFFIX,debian.map.fastlydns.net
+DOMAIN-SUFFIX,dotdeb.org
+## >> ElementaryOS
+DOMAIN-SUFFIX,elementary.io
+## >> EndeavourOS
+DOMAIN-SUFFIX,endeavouros.com
+## >> EuroLinux
+DOMAIN-SUFFIX,euro-linux.com
+## >> Fedora
+DOMAIN-SUFFIX,fedora-es.com
+DOMAIN-SUFFIX,fedora-fr.org
+DOMAIN-SUFFIX,fedora-hungary.org
+DOMAIN-SUFFIX,fedora.cz
+DOMAIN-SUFFIX,fedora.pl
+DOMAIN-SUFFIX,fedora.web.id
+DOMAIN-SUFFIX,fedoramagazine.org
+DOMAIN-SUFFIX,fedoraonline.it
+DOMAIN-SUFFIX,fedoraproject.org
+DOMAIN-SUFFIX,fedorausers.de
+DOMAIN-SUFFIX,fedoraforum.org
+DOMAIN-SUFFIX,getfedora.org
+DOMAIN-SUFFIX,rpm.pbone.net
+DOMAIN-SUFFIX,rpmfusion.org
+DOMAIN-SUFFIX,rpms.remirepo.net
+DOMAIN-SUFFIX,fedorainfracloud.org
+DOMAIN-SUFFIX,fedorapeople.org
+## >> FreeBSD
+DOMAIN-SUFFIX,bsdforen.de
+DOMAIN-SUFFIX,bsdguru.org
+DOMAIN-SUFFIX,bsdnexus.com
+DOMAIN-SUFFIX,daemonforums.org
+DOMAIN-SUFFIX,freebsd.org
+DOMAIN-SUFFIX,freebsddiary.org
+DOMAIN-SUFFIX,freebsdfoundation.org
+DOMAIN-SUFFIX,freebsdmall.com
+DOMAIN-SUFFIX,freebsdnews.com
+DOMAIN-SUFFIX,freebsdsoftware.org
+DOMAIN-SUFFIX,freshports.org
+DOMAIN-SUFFIX,mdoc.su
+DOMAIN-SUFFIX,unitedbsd.com
+## >> GarudaLinux
+DOMAIN-SUFFIX,garudalinux.org
+## >> Gentoo
+DOMAIN-SUFFIX,gentoo.de
+DOMAIN-SUFFIX,gentoo.gr.jp
+DOMAIN-SUFFIX,gentoo.org
+DOMAIN-SUFFIX,gentoo.ru
+DOMAIN-SUFFIX,gentoo.tw
+DOMAIN-SUFFIX,gentooforum.de
+DOMAIN-SUFFIX,gentoovps.net
+## >> Gnome
+DOMAIN-SUFFIX,gnome.org
+## >> Flatpak
+DOMAIN-SUFFIX,flathub.org
+DOMAIN-SUFFIX,flatpak.org
+## >> KaliLinux
+DOMAIN-SUFFIX,kalilinux.org
+## >> KDE
+DOMAIN-SUFFIX,kde.org
+## >> Kubuntu
+DOMAIN-SUFFIX,kubuntu-de.org
+DOMAIN-SUFFIX,kubuntu-es.org
+DOMAIN-SUFFIX,kubuntu.org
+DOMAIN-SUFFIX,kubuntu.ru
+DOMAIN-SUFFIX,kubuntuforums.net
+## >> Linuxfx
+DOMAIN-SUFFIX,linuxfx.org
+## >> LinuxLite
+DOMAIN-SUFFIX,linuxliteos.com
+DOMAIN-SUFFIX,linuxliteos.org
+## >> LinuxMint
+DOMAIN-SUFFIX,alternativalinux.it
+DOMAIN-SUFFIX,linux-mint-czech.cz
+DOMAIN-SUFFIX,linuxmint.com
+DOMAIN-SUFFIX,linuxmint.com.br
+DOMAIN-SUFFIX,linuxmint.com.ua
+DOMAIN-SUFFIX,linuxmint.hu
+DOMAIN-SUFFIX,linuxmint.pl
+DOMAIN-SUFFIX,linuxmintnl.nl
+DOMAIN-SUFFIX,linuxmintusers.de
+DOMAIN-SUFFIX,mintguide.org
+DOMAIN-SUFFIX,mintlinux.ru
+## >> Lubuntu
+DOMAIN-SUFFIX,lubuntu.me
+## >> LXDE
+DOMAIN-SUFFIX,lxde.org
+## >> LXQt
+DOMAIN-SUFFIX,lxqt.org
+## >> MaboxLinux
+DOMAIN-SUFFIX,maboxlinux.org
+## >> ManjaroLinux
+DOMAIN-SUFFIX,manjaro-forum.de
+DOMAIN-SUFFIX,manjaro-it.org
+DOMAIN-SUFFIX,manjaro-linux.com.br
+DOMAIN-SUFFIX,manjaro.cz
+DOMAIN-SUFFIX,manjaro.fr
+DOMAIN-SUFFIX,manjaro.org
+DOMAIN-SUFFIX,manjaro.pl
+DOMAIN-SUFFIX,manjaro.ru
+## >> MATE
+DOMAIN-SUFFIX,mate.org
+## >> MXLinux
+DOMAIN-SUFFIX,mxlinux.org
+DOMAIN-SUFFIX,mxrepo.com
+## >> NixOS
+DOMAIN-SUFFIX,nixos.org
+DOMAIN-SUFFIX,builtwithnix.org
+DOMAIN-SUFFIX,cachix.org
+DOMAIN-SUFFIX,mynixos.com
+DOMAIN-SUFFIX,nix-community.org
+DOMAIN-SUFFIX,nix.dev
+DOMAIN-SUFFIX,nix.store
+DOMAIN-SUFFIX,nixcon.org
+DOMAIN-SUFFIX,nixcon2017.org
+DOMAIN-SUFFIX,nixlang.com
+DOMAIN-SUFFIX,nixos.wiki
+DOMAIN-SUFFIX,nixpkgs.org
+DOMAIN,nix-community.github.io
+## >> OpenSUSE
+DOMAIN-SUFFIX,alionet.org
+DOMAIN-SUFFIX,forosuse.org
+DOMAIN-SUFFIX,links2linux.de
+DOMAIN-SUFFIX,linux01.gwdg.de
+DOMAIN-SUFFIX,open-suse.ru
+DOMAIN-SUFFIX,opensuse-community.org
+DOMAIN-SUFFIX,opensuse-guide.org
+DOMAIN-SUFFIX,opensuse.hu
+DOMAIN-SUFFIX,opensuse.org
+DOMAIN-SUFFIX,susebr.org
+DOMAIN-SUFFIX,susegeek.com
+DOMAIN-SUFFIX,suseitalia.org
+DOMAIN-SUFFIX,susek.info
+DOMAIN-SUFFIX,suseportal.cz
+## >> ParrotOS
+DOMAIN-SUFFIX,parrotlinux.org
+## >> PCLinuxOS
+DOMAIN-SUFFIX,linfx.com
+DOMAIN-SUFFIX,pclinuxos-fr.tuxfamily.org
+DOMAIN-SUFFIX,pclinuxos.com
+DOMAIN-SUFFIX,pclinuxos.dk
+DOMAIN-SUFFIX,pclinuxos.it
+DOMAIN-SUFFIX,pclinuxos.nl
+DOMAIN-SUFFIX,pclinuxos.org.pl
+DOMAIN-SUFFIX,pclinuxos.su
+DOMAIN-SUFFIX,pclinuxosbrasil.com.br
+## >> Pop!_OS
+DOMAIN-SUFFIX,system76.com
+## >> PuppyLinux
+DOMAIN-SUFFIX,bkhome.org
+DOMAIN-SUFFIX,dotpups.de
+DOMAIN-SUFFIX,e-pup.5d6d.com
+DOMAIN-SUFFIX,minilinux.net
+DOMAIN-SUFFIX,puppylinux.org
+DOMAIN-SUFFIX,puppylinux.pl
+DOMAIN-SUFFIX,puppylinuxnews.org
+DOMAIN-SUFFIX,skamilinux.hu
+## >> PureOS
+DOMAIN-SUFFIX,pureos.net
+## >> RaspberryPiOS
+DOMAIN-SUFFIX,raspberrypi.org
+## >> ReactOS
+DOMAIN-SUFFIX,reactos.org
+## >> RebornOS
+DOMAIN-SUFFIX,rebornos.org
+## >> RoboLinux
+DOMAIN-SUFFIX,robolinux.org
+## >> RockyLinux
+DOMAIN-SUFFIX,rockylinux.org
+## >> Slackware
+DOMAIN-SUFFIX,droplinegnome.org
+DOMAIN-SUFFIX,rlworkman.net
+DOMAIN-SUFFIX,sbopkg.org
+DOMAIN-SUFFIX,slackblogs.blogspot.com
+DOMAIN-SUFFIX,slackbook.org
+DOMAIN-SUFFIX,slackbuilds.org
+DOMAIN-SUFFIX,slackware-fr.org
+DOMAIN-SUFFIX,slackware-id.org
+DOMAIN-SUFFIX,slackware-srbija.org
+DOMAIN-SUFFIX,slackware.com
+DOMAIN-SUFFIX,slackware.it
+DOMAIN-SUFFIX,slackware.pl
+DOMAIN-SUFFIX,slackwarelinux.se
+DOMAIN-SUFFIX,slacky.eu
+DOMAIN-SUFFIX,slint.fr
+## >> UbuntuBudgie
+DOMAIN-SUFFIX,ubuntubudgie.org
+## >> UbuntuMATE
+DOMAIN-SUFFIX,ubuntu-mate.community
+DOMAIN-SUFFIX,ubuntu-mate.org
+## >> UbuntuStudio
+DOMAIN-SUFFIX,ubuntustudio.org
+## >> XFCE
+DOMAIN-SUFFIX,xfce.org
+## >> Xubuntu
+DOMAIN-SUFFIX,bluesabre.org
+DOMAIN-SUFFIX,xubuntu.org
+## >> ZorinOS
+DOMAIN-SUFFIX,zorin.com
+DOMAIN-SUFFIX,zorincdn.com
+## >> Back4app
+DOMAIN-SUFFIX,b4a.run
+DOMAIN-SUFFIX,back4app.com
+## >> Fly.io
+DOMAIN-SUFFIX,fly-metrics.net
+DOMAIN-SUFFIX,fly.dev
+DOMAIN-SUFFIX,fly.io
+## >> Koyeb
+DOMAIN-SUFFIX,koyeb.app
+DOMAIN-SUFFIX,koyeb.com
+## >> Netlify
+DOMAIN-SUFFIX,netlify.app
+DOMAIN-SUFFIX,netlify.com
+## >> Railway
+DOMAIN-SUFFIX,railway.app
+## >> Render
+DOMAIN-SUFFIX,onrender.com
+DOMAIN-SUFFIX,render.com
+## >> Braveux
+DOMAIN-SUFFIX,braventures.com
+DOMAIN-SUFFIX,braveux.com
+DOMAIN-SUFFIX,compass.is
+DOMAIN-SUFFIX,fightforux.com
+DOMAIN-SUFFIX,forthebadge.com
+DOMAIN-SUFFIX,stockagainstphotography.com
+## >> Canonical
+DOMAIN-SUFFIX,launchpad.net
+DOMAIN-SUFFIX,launchpadcontent.net
+DOMAIN-SUFFIX,launchpadlibrarian.com
+DOMAIN-SUFFIX,launchpadlibrarian.net
+DOMAIN-SUFFIX,launchpadlibrarian.org
+DOMAIN-SUFFIX,snapstore.io
+## >> Category-container
+DOMAIN-SUFFIX,azurecr.io
+DOMAIN-SUFFIX,ecr.aws
+DOMAIN-SUFFIX,mcr.microsoft.com
+DOMAIN-SUFFIX,quay.io
+DOMAIN-SUFFIX,registry.gitlab.com
+DOMAIN-SUFFIX,registry.k8s.io
+DOMAIN-REGEX,.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$
+## >> Codeberg
+DOMAIN-SUFFIX,codeberg.org
+DOMAIN-SUFFIX,codeberg.page
+## >> Discourse
+DOMAIN-SUFFIX,discourse-cdn.com
+DOMAIN-SUFFIX,discourse.group
+DOMAIN-SUFFIX,discourse.org
+## >> Embedly
+DOMAIN-SUFFIX,embed.ly
+DOMAIN-SUFFIX,embedly.com
+DOMAIN-SUFFIX,playerjs.io
+## >> Firebase
+DOMAIN-SUFFIX,firebase.google.com
+DOMAIN,crashlyticsreports-pa.googleapis.com
+DOMAIN,firebase-settings.crashlytics.com
+DOMAIN,firebase.googleapis.com
+DOMAIN,firebaseappcheck.googleapis.com
+DOMAIN,firebaseappdistribution.googleapis.com
+DOMAIN,firebaseapptesters.googleapis.com
+DOMAIN,firebasedynamiclinks-ipv4.googleapis.com
+DOMAIN,firebasedynamiclinks-ipv6.googleapis.com
+DOMAIN,firebasedynamiclinks.googleapis.com
+DOMAIN,firebaseinappmessaging.googleapis.com
+DOMAIN,firebaseinstallations.googleapis.com
+DOMAIN,firebaselogging-pa.googleapis.com
+DOMAIN,firebaselogging.googleapis.com
+DOMAIN,firebaseperusertopics-pa.googleapis.com
+DOMAIN,firebaseremoteconfig.googleapis.com
+DOMAIN,update.crashlytics.com
+## >> Framer
+DOMAIN-SUFFIX,framer.com
+DOMAIN-SUFFIX,framer.website
+DOMAIN-SUFFIX,framercanvas.com
+DOMAIN-SUFFIX,framerstatic.com
+DOMAIN-SUFFIX,framerusercontent.com
+## >> Freebuff
+DOMAIN-SUFFIX,codebuff.com
+DOMAIN-SUFFIX,freebuff.com
+## >> Gemfury
+DOMAIN-SUFFIX,fury.blog
+DOMAIN-SUFFIX,fury.co
+DOMAIN-SUFFIX,fury.dev
+DOMAIN-SUFFIX,fury.help
+DOMAIN-SUFFIX,fury.io
+DOMAIN-SUFFIX,gemfury.com
+## >> Github1s
+DOMAIN-SUFFIX,github1s.com
+DOMAIN-SUFFIX,sourcegraph.com
+## >> Grafanalabs
+DOMAIN-SUFFIX,grafana.com
+DOMAIN-SUFFIX,grafana.net
+## >> Haskell
+DOMAIN-SUFFIX,haskell.org
+DOMAIN-SUFFIX,haskellstack.org
+DOMAIN-SUFFIX,stackage.org
+## >> Homebrew
+DOMAIN-SUFFIX,brew.sh
+DOMAIN,homebrew.bintray.com
+## >> Kubernetes
+DOMAIN-SUFFIX,k8s.io
+DOMAIN-SUFFIX,kubernetes.io
+## >> Microsoft-dev
+DOMAIN-SUFFIX,adaptivecards.io
+DOMAIN-SUFFIX,api-extractor.com
+DOMAIN-SUFFIX,apisof.net
+DOMAIN-SUFFIX,appcenter.ms
+DOMAIN-SUFFIX,blazor.net
+DOMAIN-SUFFIX,botframework.com
+DOMAIN-SUFFIX,codethemicrobit.com
+DOMAIN-SUFFIX,devopsassessment.net
+DOMAIN-SUFFIX,dot.net
+DOMAIN-SUFFIX,gamesstack.com
+DOMAIN-SUFFIX,graphengine.io
+DOMAIN-SUFFIX,insiderdevtour.com
+DOMAIN-SUFFIX,jwt.ms
+DOMAIN-SUFFIX,microbit.org
+DOMAIN-SUFFIX,microsoftadc.com
+DOMAIN-SUFFIX,microsoftgamestack.com
+DOMAIN-SUFFIX,microsoftiotinsiderlabs.com
+DOMAIN-SUFFIX,microsoftreactor.cn
+DOMAIN-SUFFIX,microsoftreactor.com.cn
+DOMAIN-SUFFIX,microsoftreactor.info
+DOMAIN-SUFFIX,microsoftreactor.net
+DOMAIN-SUFFIX,microsoftreactor.org
+DOMAIN-SUFFIX,microsoftsilverlight.com
+DOMAIN-SUFFIX,microsoftsilverlight.net
+DOMAIN-SUFFIX,microsoftsilverlight.org
+DOMAIN-SUFFIX,microsoftsqlserver.com
+DOMAIN-SUFFIX,mmdnn.com
+DOMAIN-SUFFIX,mono-project.com
+DOMAIN-SUFFIX,msdn.com
+DOMAIN-SUFFIX,msinnovationchallenge.com
+DOMAIN-SUFFIX,mspairlift.com
+DOMAIN-SUFFIX,msropendata.com
+DOMAIN-SUFFIX,nuget.org
+DOMAIN-SUFFIX,nugettest.org
+DOMAIN-SUFFIX,opentranslatorstothings.org
+DOMAIN-SUFFIX,poshtestgallery.com
+DOMAIN-SUFFIX,pwabuilder.com
+DOMAIN-SUFFIX,reactorms.com.cn
+DOMAIN-SUFFIX,sankie.net
+DOMAIN-SUFFIX,sqlserveronlinux.com
+DOMAIN-SUFFIX,timelinestoryteller.com
+DOMAIN-SUFFIX,uwpcommunitytoolkit.com
+DOMAIN-SUFFIX,vfsforgit.com
+DOMAIN-SUFFIX,vfsforgit.org
+DOMAIN-SUFFIX,visualstudio-staging.com
+DOMAIN-SUFFIX,visualstudio.co
+DOMAIN-SUFFIX,visualstudio.co.uk
+DOMAIN-SUFFIX,visualstudio.com
+DOMAIN-SUFFIX,visualstudio.eu
+DOMAIN-SUFFIX,visualstudio.net
+DOMAIN-SUFFIX,vsassets.io
+DOMAIN-SUFFIX,vscode-cdn.net
+DOMAIN-SUFFIX,vscode-unpkg.net
+DOMAIN-SUFFIX,vscode-webview.net
+DOMAIN-SUFFIX,vscode.dev
+DOMAIN-SUFFIX,vscodeedu.app
+DOMAIN-SUFFIX,vscodeedu.com
+DOMAIN-SUFFIX,xamarin.com
+DOMAIN,az764295.vo.msecnd.net
+DOMAIN,bingsettingssearch.trafficmanager.net
+DOMAIN,builds.dotnet.microsoft.com
+DOMAIN,dc.services.visualstudio.com
+DOMAIN,default.exp-tas.com
+DOMAIN,developer.microsoft.com
+DOMAIN,dotnetcli.trafficmanager.net
+DOMAIN,download.visualstudio.microsoft.com
+DOMAIN,dtlgalleryint.cloudapp.net
+DOMAIN,packages.microsoft.com
+DOMAIN,poshtestgallery.cloudapp.net
+DOMAIN,psg-int-centralus.cloudapp.net
+DOMAIN,psg-int-eastus.cloudapp.net
+DOMAIN,rink.hockeyapp.net
+DOMAIN,rt.services.visualstudio.com
+DOMAIN,sundry-star-net-geo.trafficmanager.net
+DOMAIN,vscode-sync-insiders.trafficmanager.net
+DOMAIN,vscode-sync.trafficmanager.net
+DOMAIN,vscode.blob.core.windows.net
+DOMAIN,vscode.download.prss.microsoft.com
+DOMAIN,vscode.search.windows.net
+DOMAIN,vsmarketplacebadge.apphb.com
+## >> Mongodb
+DOMAIN-SUFFIX,mongodb.com
+DOMAIN-SUFFIX,mongodb.org
+## >> Nginx
+DOMAIN-SUFFIX,nginx.com
+DOMAIN-SUFFIX,nginx.org
+## >> Openwrt
+DOMAIN-SUFFIX,lede-project.org
+DOMAIN-SUFFIX,openwrt.org
+## >> Perl
+DOMAIN-SUFFIX,cpan.org
+DOMAIN-SUFFIX,metacpan.org
+DOMAIN-SUFFIX,modperl.pl
+DOMAIN-SUFFIX,perl.apache.org
+DOMAIN-SUFFIX,perl.org
+## >> QT
+DOMAIN-SUFFIX,qt-project.org
+DOMAIN-SUFFIX,qt.io
+## >> Readthedocs
+DOMAIN-SUFFIX,readthedocs-hosted.com
+DOMAIN-SUFFIX,readthedocs.com
+DOMAIN-SUFFIX,readthedocs.io
+DOMAIN-SUFFIX,readthedocs.org
+## >> Redis
+DOMAIN-SUFFIX,redis.io
+DOMAIN-SUFFIX,redislabs.com
+## >> Ruby
+DOMAIN-SUFFIX,ruby-lang.org
+DOMAIN-SUFFIX,rubygems.org
+## >> Scala
+DOMAIN-SUFFIX,scala-lang.org
+DOMAIN-SUFFIX,scala-sbt.org
+## >> Sentry
+DOMAIN-SUFFIX,getsentry.com
+DOMAIN-SUFFIX,sentry-cdn.com
+DOMAIN-SUFFIX,sentry.dev
+## >> Sourcehut
+DOMAIN-SUFFIX,sourcehut.org
+DOMAIN-SUFFIX,sr.ht
+## >> Strikingly
+DOMAIN-SUFFIX,mystrikingly.com
+DOMAIN-SUFFIX,strikingly.com
+DOMAIN-SUFFIX,strikinglycdn.com
+## >> Termux
+DOMAIN-SUFFIX,termux.com
+DOMAIN-SUFFIX,termux.dev
+DOMAIN-SUFFIX,termux.org
+## >> Tilda
+DOMAIN-SUFFIX,tilda.cc
+DOMAIN-SUFFIX,tilda.ru
+DOMAIN-SUFFIX,tilda.ws
+DOMAIN-SUFFIX,tildaapi.com
+DOMAIN-SUFFIX,tildacdn.com
+DOMAIN-SUFFIX,tildacdn.net
+## >> Webflow
+DOMAIN-SUFFIX,webflow-ext.com
+DOMAIN-SUFFIX,webflow.com
+DOMAIN-SUFFIX,webflow.io
+DOMAIN-SUFFIX,website-files.com
+## > Dev-Others
+DOMAIN-SUFFIX,adventofcode.com
+DOMAIN-SUFFIX,almalinux.org
+DOMAIN-SUFFIX,apache.org
+DOMAIN-SUFFIX,artixlinux.org
+DOMAIN-SUFFIX,badgen.net
+DOMAIN-SUFFIX,bitvise.com
+DOMAIN-SUFFIX,bmonkeys.net
+DOMAIN-SUFFIX,boldgrid.com
+DOMAIN-SUFFIX,bugsnag.com
+DOMAIN-SUFFIX,busybox.net
+DOMAIN-SUFFIX,chocolatey.org
+DOMAIN-SUFFIX,clojure.org
+DOMAIN-SUFFIX,cloudwp.dev
+DOMAIN-SUFFIX,cnpmjs.org
+DOMAIN-SUFFIX,crocoblock.com
+DOMAIN-SUFFIX,cve.org
+DOMAIN-SUFFIX,cygwin.com
+DOMAIN-SUFFIX,cython.org
+DOMAIN-SUFFIX,deno.com
+DOMAIN-SUFFIX,deno.land
+DOMAIN-SUFFIX,dev.to
+DOMAIN-SUFFIX,elegantthemes.com
+DOMAIN-SUFFIX,elixir-lang.org
+DOMAIN-SUFFIX,elrepo.org
+DOMAIN-SUFFIX,erlang.org
+DOMAIN-SUFFIX,ffmpeg.org
+DOMAIN-SUFFIX,filezilla-project.org
+DOMAIN-SUFFIX,getcomposer.org
+DOMAIN-SUFFIX,getpaint.net
+DOMAIN-SUFFIX,getsafety.com
+DOMAIN-SUFFIX,getzola.org
+DOMAIN-SUFFIX,git-scm.com
+DOMAIN-SUFFIX,gitgud.io
+DOMAIN-SUFFIX,gnu.org
+DOMAIN-SUFFIX,godbolt.org
+DOMAIN-SUFFIX,greenend.org.uk
+DOMAIN-SUFFIX,hex.pm
+DOMAIN-SUFFIX,hexdocs.pm
+DOMAIN-SUFFIX,hivepress.io
+DOMAIN-SUFFIX,imageglass.org
+DOMAIN-SUFFIX,ius.io
+DOMAIN-SUFFIX,jenkins.io
+DOMAIN-SUFFIX,js.org
+DOMAIN-SUFFIX,jupyter.org
+DOMAIN-SUFFIX,kali.org
+DOMAIN-SUFFIX,linuxfromscratch.org
+DOMAIN-SUFFIX,lua.org
+DOMAIN-SUFFIX,lxqt-project.org
+DOMAIN-SUFFIX,macports.org
+DOMAIN-SUFFIX,mariadb.org
+DOMAIN-SUFFIX,mate-desktop.org
+DOMAIN-SUFFIX,mingw.org
+DOMAIN-SUFFIX,mobatek.net
+DOMAIN-SUFFIX,motocms.com
+DOMAIN-SUFFIX,motopress.com
+DOMAIN-SUFFIX,mpv.io
+DOMAIN-SUFFIX,msys2.org
+DOMAIN-SUFFIX,mysql.com
+DOMAIN-SUFFIX,neovim.io
+DOMAIN-SUFFIX,netfilter.org
+DOMAIN-SUFFIX,newpipe.net
+DOMAIN-SUFFIX,nftables.org
+DOMAIN-SUFFIX,nodesource.com
+DOMAIN-SUFFIX,notepad-plus-plus.org
+DOMAIN-SUFFIX,openresty.org
+DOMAIN-SUFFIX,openssl.org
+DOMAIN-SUFFIX,osdn.net
+DOMAIN-SUFFIX,packagecloud.io
+DOMAIN-SUFFIX,packagist.org
+DOMAIN-SUFFIX,paint.net
+DOMAIN-SUFFIX,pcre.org
+DOMAIN-SUFFIX,php.net
+DOMAIN-SUFFIX,piwheels.org
+DOMAIN-SUFFIX,plasma-mobile.org
+DOMAIN-SUFFIX,postgresql.org
+DOMAIN-SUFFIX,postman.com
+DOMAIN-SUFFIX,pyup.io
+DOMAIN-SUFFIX,r-project.org
+DOMAIN-SUFFIX,raspbian.org
+DOMAIN-SUFFIX,regex101.com
+DOMAIN-SUFFIX,remirepo.net
+DOMAIN-SUFFIX,replit.com
+DOMAIN-SUFFIX,safetycli.com
+DOMAIN-SUFFIX,scientificlinux.org
+DOMAIN-SUFFIX,scoop.sh
+DOMAIN-SUFFIX,shadcn.com
+DOMAIN-SUFFIX,shellcheck.net
+DOMAIN-SUFFIX,shields.io
+DOMAIN-SUFFIX,sqlite.org
+DOMAIN-SUFFIX,tampermonkey.net
+DOMAIN-SUFFIX,templatemonster.com
+DOMAIN-SUFFIX,termius.com
+DOMAIN-SUFFIX,tmimgcdn.com
+DOMAIN-SUFFIX,topcoder.com
+DOMAIN-SUFFIX,tortoisegit.org
+DOMAIN-SUFFIX,unpkg.com
+DOMAIN-SUFFIX,videolan.org
+DOMAIN-SUFFIX,vim.org
+DOMAIN-SUFFIX,wapm.io
+DOMAIN-SUFFIX,wasmer.io
+DOMAIN-SUFFIX,weblate.org
+DOMAIN-SUFFIX,wireshark.org
+DOMAIN-SUFFIX,wpmailsmtp.com
+DOMAIN-SUFFIX,x.org
+DOMAIN-SUFFIX,yarnpkg.com
+DOMAIN-SUFFIX,ziglang.org
+DOMAIN-SUFFIX,zsh.org
+DOMAIN-SUFFIX,elastic.co
+DOMAIN-SUFFIX,elastic.com
+DOMAIN-SUFFIX,jitpack.io
+DOMAIN-SUFFIX,maven.org
+DOMAIN-SUFFIX,medium.com
+DOMAIN-SUFFIX,mvnrepository.com
+DOMAIN-SUFFIX,sonatype.org
 ## > Scholar 国内外学术网站
 ## >> ACM
 DOMAIN-SUFFIX,acm.org
@@ -14304,7 +15023,6 @@ DOMAIN-SUFFIX,amnestyusa.org
 DOMAIN-SUFFIX,amnyemachen.org
 DOMAIN-SUFFIX,amoiist.com
 DOMAIN-SUFFIX,amtb-taipei.org
-DOMAIN-SUFFIX,anaconda.com
 DOMAIN-SUFFIX,anchorfree.com
 DOMAIN-SUFFIX,ancsconf.org
 DOMAIN-SUFFIX,andfaraway.net
@@ -14539,7 +15257,6 @@ DOMAIN-SUFFIX,bitmex.com
 DOMAIN-SUFFIX,bitshare.com
 DOMAIN-SUFFIX,bitsnoop.com
 DOMAIN-SUFFIX,bitterwinter.org
-DOMAIN-SUFFIX,bitvise.com
 DOMAIN-SUFFIX,bizhat.com
 DOMAIN-SUFFIX,bjnewlife.org
 DOMAIN-SUFFIX,bjs.org
@@ -16880,7 +17597,6 @@ DOMAIN-SUFFIX,mm-cg.com
 DOMAIN-SUFFIX,mmdays.com
 DOMAIN-SUFFIX,mmmca.com
 DOMAIN-SUFFIX,mnewstv.com
-DOMAIN-SUFFIX,mobatek.net
 DOMAIN-SUFFIX,mobile01.com
 DOMAIN-SUFFIX,mobileread.com
 DOMAIN-SUFFIX,mobileways.de
@@ -17265,7 +17981,6 @@ DOMAIN-SUFFIX,openleaks.org
 DOMAIN-SUFFIX,openvpn.net
 DOMAIN-SUFFIX,openvpn.org
 DOMAIN-SUFFIX,openwebster.com
-DOMAIN-SUFFIX,openwrt.org
 DOMAIN-SUFFIX,openwrt.org.cn
 DOMAIN-SUFFIX,opus-gaming.com
 DOMAIN-SUFFIX,orchidbbs.com
@@ -18045,7 +18760,6 @@ DOMAIN-SUFFIX,straplessdildo.com
 DOMAIN-SUFFIX,streamingthe.net
 DOMAIN-SUFFIX,streema.com
 DOMAIN-SUFFIX,streetvoice.com
-DOMAIN-SUFFIX,strikingly.com
 DOMAIN-SUFFIX,strongvpn.com
 DOMAIN-SUFFIX,strongwindpress.com
 DOMAIN-SUFFIX,student.tw
@@ -18145,7 +18859,6 @@ DOMAIN-SUFFIX,talkcc.com
 DOMAIN-SUFFIX,talkonly.net
 DOMAIN-SUFFIX,tamiaode.tk
 DOMAIN-SUFFIX,tampabay.com
-DOMAIN-SUFFIX,tampermonkey.net
 DOMAIN-SUFFIX,tanc.org
 DOMAIN-SUFFIX,tangben.com
 DOMAIN-SUFFIX,tangren.us
@@ -18202,7 +18915,6 @@ DOMAIN-SUFFIX,telecomspace.com
 DOMAIN-SUFFIX,telegraph.co.uk
 DOMAIN-SUFFIX,tenacy.com
 DOMAIN-SUFFIX,tenzinpalmo.com
-DOMAIN-SUFFIX,termius.com
 DOMAIN-SUFFIX,tew.org
 DOMAIN-SUFFIX,textnow.me
 DOMAIN-SUFFIX,thaicn.com
@@ -18957,7 +19669,6 @@ DOMAIN-SUFFIX,wire.com
 DOMAIN-SUFFIX,wired.com
 DOMAIN-SUFFIX,wiredbytes.com
 DOMAIN-SUFFIX,wiredpen.com
-DOMAIN-SUFFIX,wireshark.org
 DOMAIN-SUFFIX,wisdompubs.org
 DOMAIN-SUFFIX,wisemapping.org
 DOMAIN-SUFFIX,wisevid.com

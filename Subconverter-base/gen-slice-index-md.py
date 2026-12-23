@@ -121,11 +121,20 @@ def first_header(path: Path) -> str:
     return ""
 
 
+# 内联进大表、但仍由各自 *.md 索引的区块：生成该大表的 md 时跳过，
+# 否则按域名重叠配对会把属于原列表的切片错配到这个副本分组下。
+SKIP_GROUPS = {
+    # PROXY.list 内联了 Developer.list 的整块内容（Developer.md 索引）
+    "PROXY.list": {"Developer", "Dev-Others"},
+}
+
+
 def generate(big_rel: str, slice_paths: List[Path]) -> str:
     from collections import defaultdict
 
     big = REPO / big_rel
-    groups = parse_big_groups(big)
+    skip = SKIP_GROUPS.get(big_rel, set())
+    groups = [g for g in parse_big_groups(big) if g[0] not in skip]
 
     slices = sorted(slice_paths)
     slice_dom: Dict[Path, Set[str]] = {}

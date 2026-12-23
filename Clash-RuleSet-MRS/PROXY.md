@@ -56,8 +56,6 @@
 
   - ## Wholefoodsmarket
 
-- # [AOL](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/AOL.domain.mrs)
-
 - # [Apkpure](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Apkpure.domain.mrs)
 
 - # [Atlassian](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Atlassian.domain.mrs)
@@ -196,6 +194,8 @@
 
 - # [FlipBoard](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/FlipBoard.domain.mrs)
 
+- # [Garena](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Garena.domain.mrs)
+
 - # [Gettyimages](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Gettyimages.domain.mrs)
 
 - # [Gigabyte](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Gigabyte.domain.mrs)
@@ -254,7 +254,7 @@
 
 - # [Jfrog](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Jfrog.domain.mrs)
 
-- # [Jquery](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Jquery.domain.mrs)
+- # [Thelinuxfoundation](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Thelinuxfoundation.domain.mrs)
 
 - # [Jsdelivr](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Jsdelivr.domain.mrs)
 
@@ -388,7 +388,7 @@
 
 - # [Reddit](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Reddit.domain.mrs)
 
-- # [Red Hat](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/RedHat.domain.mrs)
+- # [RedHat](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/RedHat.domain.mrs)
 
 - # [Salesforce](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Salesforce.domain.mrs)
 
@@ -446,7 +446,7 @@
 
 - # [Twitter](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Twitter.domain.mrs)
 
-- # [Ubuntu](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Ubuntu.domain.mrs)
+- # [Canonical](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Canonical.domain.mrs)
 
 - # [Unity](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Unity.domain.mrs)
 
@@ -457,20 +457,6 @@
 - # [Verisign](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Verisign.domain.mrs)
 
 - # [Verizon](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Verizon.domain.mrs)
-
-  - ## AutoBlog
-
-  - ## Engadget
-
-  - ## Huffpost
-
-  - ## In The Know
-
-  - ## Oath
-
-  - ## Techcrunch
-
-  - ## Yahoo
 
   - ## Flickr
 
@@ -487,6 +473,22 @@
 - # [WIX](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/WIX.domain.mrs)
 
 - # [Wordpress](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Wordpress.domain.mrs)
+
+- # [Yahoo](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Yahoo.domain.mrs)
+
+  - ## AOL
+
+  - ## AutoBlog
+
+  - ## Engadget
+
+  - ## Huffpost
+
+  - ## In The Know
+
+  - ## Oath
+
+  - ## Techcrunch
 
 - # [Yandex](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Yandex.domain.mrs)
 
@@ -637,8 +639,6 @@
   - ## youjizz
 
   - ## porn-others
-
-- # [Garena](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Garena.domain.mrs)
 
 - # [Google](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/PROXY/Google.domain.mrs)
 

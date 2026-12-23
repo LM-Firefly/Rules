@@ -84,7 +84,7 @@
 
   - ## KTVU FOX 2
 
-- # [friDay](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/Global-Services/friDay.domain.mrs)
+- # [FarEasTone](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/Global-Services/FarEasTone.domain.mrs)
 
 - # [FuboTV](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/Global-Services/FuboTV.domain.mrs)
 

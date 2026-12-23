@@ -38,6 +38,8 @@ Developer
 
 - # [Debian](https://github.com/LM-Firefly/Rules/blob/master/Developer/Debian.list)
 
+- # [Dev-Others](https://github.com/LM-Firefly/Rules/blob/master/Developer/Dev-Others.list)
+
 - # [Discourse](https://github.com/LM-Firefly/Rules/blob/master/Developer/Discourse.list)
 
 - # [Docker](https://github.com/LM-Firefly/Rules/blob/master/Developer/Docker.list)
@@ -150,8 +152,6 @@ Developer
 
 - # [Openwrt](https://github.com/LM-Firefly/Rules/blob/master/Developer/Openwrt.list)
 
-- # [Others](https://github.com/LM-Firefly/Rules/blob/master/Developer/Others.list)
-
 - # [ParrotOS](https://github.com/LM-Firefly/Rules/blob/master/Developer/ParrotOS.list)
 
 - # [PCLinuxOS](https://github.com/LM-Firefly/Rules/blob/master/Developer/PCLinuxOS.list)
@@ -180,7 +180,7 @@ Developer
 
 - # [RebornOS](https://github.com/LM-Firefly/Rules/blob/master/Developer/RebornOS.list)
 
-- # [Redhat](https://github.com/LM-Firefly/Rules/blob/master/Developer/Redhat.list)
+- # [RedHat](https://github.com/LM-Firefly/Rules/blob/master/Developer/RedHat.list)
 
 - # [Redis](https://github.com/LM-Firefly/Rules/blob/master/Developer/Redis.list)
 

@@ -56,8 +56,6 @@
 
   - ## Wholefoodsmarket
 
-- # [AOL](https://github.com/LM-Firefly/Rules/blob/master/PROXY/AOL.list)
-
 - # [Apkpure](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Apkpure.list)
 
 - # [Atlassian](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Atlassian.list)
@@ -196,6 +194,8 @@
 
 - # [FlipBoard](https://github.com/LM-Firefly/Rules/blob/master/PROXY/FlipBoard.list)
 
+- # [Garena](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Garena.list)
+
 - # [Gettyimages](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Gettyimages.list)
 
 - # [Gigabyte](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Gigabyte.list)
@@ -254,7 +254,7 @@
 
 - # [Jfrog](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Jfrog.list)
 
-- # [Jquery](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Jquery.list)
+- # [Thelinuxfoundation](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Thelinuxfoundation.list)
 
 - # [Jsdelivr](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Jsdelivr.list)
 
@@ -388,7 +388,7 @@
 
 - # [Reddit](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Reddit.list)
 
-- # [Red Hat](https://github.com/LM-Firefly/Rules/blob/master/PROXY/RedHat.list)
+- # [RedHat](https://github.com/LM-Firefly/Rules/blob/master/PROXY/RedHat.list)
 
 - # [Salesforce](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Salesforce.list)
 
@@ -446,7 +446,7 @@
 
 - # [Twitter](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Twitter.list)
 
-- # [Ubuntu](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Ubuntu.list)
+- # [Canonical](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Canonical.list)
 
 - # [Unity](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Unity.list)
 
@@ -457,20 +457,6 @@
 - # [Verisign](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Verisign.list)
 
 - # [Verizon](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Verizon.list)
-
-  - ## AutoBlog
-
-  - ## Engadget
-
-  - ## Huffpost
-
-  - ## In The Know
-
-  - ## Oath
-
-  - ## Techcrunch
-
-  - ## Yahoo
 
   - ## Flickr
 
@@ -487,6 +473,22 @@
 - # [WIX](https://github.com/LM-Firefly/Rules/blob/master/PROXY/WIX.list)
 
 - # [Wordpress](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Wordpress.list)
+
+- # [Yahoo](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Yahoo.list)
+
+  - ## AOL
+
+  - ## AutoBlog
+
+  - ## Engadget
+
+  - ## Huffpost
+
+  - ## In The Know
+
+  - ## Oath
+
+  - ## Techcrunch
 
 - # [Yandex](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Yandex.list)
 
@@ -637,8 +639,6 @@
   - ## youjizz
 
   - ## porn-others
-
-- # [Garena](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Garena.list)
 
 - # [Google](https://github.com/LM-Firefly/Rules/blob/master/PROXY/Google.list)
 

@@ -6,7 +6,6 @@ PROCESS-NAME,com.google.android.play.games
 PROCESS-NAME,GoogleDriveFS.exe
 DOMAIN-SUFFIX,actifio.com
 DOMAIN-SUFFIX,ai.studio
-DOMAIN-SUFFIX,android
 DOMAIN-SUFFIX,app-ads-services.com
 DOMAIN-SUFFIX,app-analytics-services-att.com
 DOMAIN-SUFFIX,app-analytics-services.com
@@ -70,8 +69,10 @@ DOMAIN-SUFFIX,waymo.com
 DOMAIN-SUFFIX,webpass.net
 DOMAIN-SUFFIX,wing.com
 ## >> Android
+DOMAIN-SUFFIX,android
 DOMAIN-SUFFIX,android.com
 DOMAIN-SUFFIX,androidify.com
+DOMAIN,android.googlesource.com
 ## >> Blogspot
 DOMAIN-SUFFIX,blogblog.com
 DOMAIN-SUFFIX,blogger.com
