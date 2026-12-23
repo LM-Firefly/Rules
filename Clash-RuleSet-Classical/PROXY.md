@@ -56,8 +56,6 @@
 
   - ## Wholefoodsmarket
 
-- # [AOL](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/AOL.yaml)
-
 - # [Apkpure](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/Apkpure.yaml)
 
 - # [Atlassian](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/Atlassian.yaml)
@@ -196,6 +194,8 @@
 
 - # [FlipBoard](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/FlipBoard.yaml)
 
+- # [Garena](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/Garena.yaml)
+
 - # [Gettyimages](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/Gettyimages.yaml)
 
 - # [Gigabyte](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/Gigabyte.yaml)
@@ -254,7 +254,7 @@
 
 - # [Jfrog](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/Jfrog.yaml)
 
-- # [Jquery](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/Jquery.yaml)
+- # [Thelinuxfoundation](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/Thelinuxfoundation.yaml)
 
 - # [Jsdelivr](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/Jsdelivr.yaml)
 
@@ -388,7 +388,7 @@
 
 - # [Reddit](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/Reddit.yaml)
 
-- # [Red Hat](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/RedHat.yaml)
+- # [RedHat](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/RedHat.yaml)
 
 - # [Salesforce](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/Salesforce.yaml)
 
@@ -446,7 +446,7 @@
 
 - # [Twitter](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/Twitter.yaml)
 
-- # [Ubuntu](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/Ubuntu.yaml)
+- # [Canonical](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/Canonical.yaml)
 
 - # [Unity](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/Unity.yaml)
 
@@ -457,20 +457,6 @@
 - # [Verisign](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/Verisign.yaml)
 
 - # [Verizon](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/Verizon.yaml)
-
-  - ## AutoBlog
-
-  - ## Engadget
-
-  - ## Huffpost
-
-  - ## In The Know
-
-  - ## Oath
-
-  - ## Techcrunch
-
-  - ## Yahoo
 
   - ## Flickr
 
@@ -487,6 +473,22 @@
 - # [WIX](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/WIX.yaml)
 
 - # [Wordpress](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/Wordpress.yaml)
+
+- # [Yahoo](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/Yahoo.yaml)
+
+  - ## AOL
+
+  - ## AutoBlog
+
+  - ## Engadget
+
+  - ## Huffpost
+
+  - ## In The Know
+
+  - ## Oath
+
+  - ## Techcrunch
 
 - # [Yandex](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/Yandex.yaml)
 
@@ -638,8 +640,6 @@
 
   - ## porn-others
 
-- # [Garena](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/Garena.yaml)
-
 - # [Google](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-Classical/PROXY/Google.yaml)
 
   - ## Alphabet Inc.
@@ -655,6 +655,34 @@
   - ## Flutter
 
   - ## Golang
+
+  - ## DeepMind
+
+  - ## Gemma
+
+  - ## Google AI Studio
+
+  - ## Gemini web & mobile apps (ex-Bard)
+
+  - ## Gemini in Google Workspace apps (Gmail, Docs, Drive side panel)
+
+  - ## Google Search AI Mode
+
+  - ## Gemini Code Assist
+
+  - ## Gemini in Android Studio
+
+  - ## Antigravity
+
+  - ## Jules
+
+  - ## NotebookLM
+
+  - ## Google Labs & Flow
+
+  - ## Opal
+
+  - ## Stitch
 
   - ## google-ads
 
@@ -700,4 +728,4 @@
 
   - ## All .グーグル domains
 
-  - ## Others
+  - ## Google-Others

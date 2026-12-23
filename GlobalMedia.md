@@ -84,7 +84,7 @@
 
   - ## KTVU FOX 2
 
-- # [friDay](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/friDay.list)
+- # [FarEasTone](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/FarEasTone.list)
 
 - # [FuboTV](https://github.com/LM-Firefly/Rules/blob/master/Global-Services/FuboTV.list)
 

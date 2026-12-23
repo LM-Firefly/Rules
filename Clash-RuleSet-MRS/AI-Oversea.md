@@ -18,6 +18,34 @@
 
 - # [Google DeepMind](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/AI-Oversea/GoogleDeepMind.domain.mrs)
 
+  - ## DeepMind
+
+  - ## Gemma
+
+  - ## Google AI Studio
+
+  - ## Gemini web & mobile apps (ex-Bard)
+
+  - ## Gemini in Google Workspace apps (Gmail, Docs, Drive side panel)
+
+  - ## Google Search AI Mode
+
+  - ## Gemini Code Assist
+
+  - ## Gemini in Android Studio
+
+  - ## Antigravity
+
+  - ## Jules
+
+  - ## NotebookLM
+
+  - ## Google Labs & Flow
+
+  - ## Opal
+
+  - ## Stitch
+
 - # [Groq](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/AI-Oversea/Groq.domain.mrs)
 
 - # [Hugging Face](https://github.com/LM-Firefly/Rules/blob/master/Clash-RuleSet-MRS/AI-Oversea/HuggingFace.domain.mrs)

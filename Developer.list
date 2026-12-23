@@ -57,6 +57,14 @@ DOMAIN,cdn4.apple-mapkit.com
 DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
 DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com
 DOMAIN,p-events-delivery.akamaized.net
+DOMAIN-SUFFIX,apple.com.akadns.net
+DOMAIN-SUFFIX,appleworldwidedeveloper.hb-api.omtrdc.net
+DOMAIN-SUFFIX,appleworldwidedeveloper.sc.omtrdc.net
+DOMAIN-SUFFIX,courier-push-apple.com.akadns.net
+DOMAIN-SUFFIX,notary-submissions-prod.s3-accelerate.amazonaws.com
+DOMAIN-SUFFIX,notary-submissions-prod.s3.us-west-2.amazonaws.com
+DOMAIN-SUFFIX,p-events-delivery.akamaized.net
+DOMAIN-SUFFIX,push-apple.com.akadns.net
 ## >> AlpineLinux
 DOMAIN-SUFFIX,alpinelinux.org
 ## >> AntiX
@@ -358,9 +366,55 @@ DOMAIN-SUFFIX,ubuntu-touch.io
 DOMAIN-SUFFIX,ubuntu.com
 DOMAIN-SUFFIX,ubuntu.net
 DOMAIN-SUFFIX,ubuntuforums.org
+DOMAIN-SUFFIX,aerialline.com
+DOMAIN-SUFFIX,debianadmin.com
+DOMAIN-SUFFIX,debuntu.org
+DOMAIN-SUFFIX,fullcirclemagazine.org
+DOMAIN-SUFFIX,iloveubuntu.net
+DOMAIN-SUFFIX,omgubuntu.co.uk
+DOMAIN-SUFFIX,ualinux.com
+DOMAIN-SUFFIX,ubucentrum.net
+DOMAIN-SUFFIX,ubuntu-br.org
+DOMAIN-SUFFIX,ubuntu-cl.org
+DOMAIN-SUFFIX,ubuntu-fi.org
+DOMAIN-SUFFIX,ubuntu-fr.org
+DOMAIN-SUFFIX,ubuntu-gr.org
+DOMAIN-SUFFIX,ubuntu-hr.org
+DOMAIN-SUFFIX,ubuntu-ie.org
+DOMAIN-SUFFIX,ubuntu-it.org
+DOMAIN-SUFFIX,ubuntu-manual.org
+DOMAIN-SUFFIX,ubuntu-news.ru
+DOMAIN-SUFFIX,ubuntu-nl.org
+DOMAIN-SUFFIX,ubuntu-pe.org
+DOMAIN-SUFFIX,ubuntu-pt.org
+DOMAIN-SUFFIX,ubuntu-rs.org
+DOMAIN-SUFFIX,ubuntu-se.org
+DOMAIN-SUFFIX,ubuntu-tr.net
+DOMAIN-SUFFIX,ubuntu-tw.org
+DOMAIN-SUFFIX,ubuntu-vn.org
+DOMAIN-SUFFIX,ubuntu-za.org
+DOMAIN-SUFFIX,ubuntu.cz
+DOMAIN-SUFFIX,ubuntu.hu
+DOMAIN-SUFFIX,ubuntu.ir
+DOMAIN-SUFFIX,ubuntu.lt
+DOMAIN-SUFFIX,ubuntu.lv
+DOMAIN-SUFFIX,ubuntu.or.kr
+DOMAIN-SUFFIX,ubuntu.org.cn
+DOMAIN-SUFFIX,ubuntu.pl
+DOMAIN-SUFFIX,ubuntu.ro
+DOMAIN-SUFFIX,ubuntu.ru
+DOMAIN-SUFFIX,ubuntu.se
+DOMAIN-SUFFIX,ubuntu.si
+DOMAIN-SUFFIX,ubuntu.sk
+DOMAIN-SUFFIX,ubuntuclub.com
+DOMAIN-SUFFIX,ubuntugeek.com
+DOMAIN-SUFFIX,ubuntuguide.org
+DOMAIN-SUFFIX,ubuntulinux.jp
+DOMAIN-SUFFIX,ubuntulinux.org
+DOMAIN-SUFFIX,ubuntustats.com
+DOMAIN-SUFFIX,ubuntuusers.de
 ## >> Category-container
 DOMAIN-SUFFIX,azurecr.io
-DOMAIN-SUFFIX,docker.io
 DOMAIN-SUFFIX,ecr.aws
 DOMAIN-SUFFIX,gcr.io
 DOMAIN-SUFFIX,ghcr.io
@@ -383,7 +437,12 @@ DOMAIN-SUFFIX,discourse.org
 ## >> Docker
 DOMAIN-SUFFIX,compose-spec.io
 DOMAIN-SUFFIX,docker.com
+DOMAIN-SUFFIX,docker.io
+DOMAIN-SUFFIX,dockerhub.com
 DOMAIN-SUFFIX,dockerstatic.com
+DOMAIN,d1q6f0aelx0por.cloudfront.net
+DOMAIN,d2wy8f7a9ursnm.cloudfront.net
+DOMAIN,d36jcksde1wxzq.cloudfront.net
 DOMAIN,docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 DOMAIN,docker-pinata-support.s3.amazonaws.com
 ## >> Embedly
@@ -564,6 +623,9 @@ DOMAIN-SUFFIX,gitlab.com
 DOMAIN-SUFFIX,gitlab.io
 DOMAIN-SUFFIX,gitlab.net
 DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
+DOMAIN-SUFFIX,gitlab-assets.oss-cn-hongkong.aliyuncs.com
+DOMAIN-SUFFIX,gitter-static.net
+DOMAIN-SUFFIX,gitter.im
 ## >> Golang
 DOMAIN-SUFFIX,go-lang.com
 DOMAIN-SUFFIX,go-lang.net
@@ -640,6 +702,7 @@ DOMAIN-SUFFIX,ktor.io
 DOMAIN-SUFFIX,myjetbrains.com
 DOMAIN-SUFFIX,talkingkotlin.com
 DOMAIN-SUFFIX,youtrack.cloud
+DOMAIN-SUFFIX,jetbrains.io
 ## >> Jfrog
 DOMAIN-SUFFIX,bintray.com
 DOMAIN-SUFFIX,jfrog.com
@@ -762,9 +825,15 @@ DOMAIN-SUFFIX,readthedocs-hosted.com
 DOMAIN-SUFFIX,readthedocs.com
 DOMAIN-SUFFIX,readthedocs.io
 DOMAIN-SUFFIX,readthedocs.org
-## >> Redhat
+## >> RedHat
 DOMAIN-SUFFIX,redhat.com
 DOMAIN-SUFFIX,redhat.org
+DOMAIN-SUFFIX,3scale.net
+DOMAIN-SUFFIX,ansible.com
+DOMAIN-SUFFIX,feedhenry.org
+DOMAIN-SUFFIX,jboss.org
+DOMAIN-SUFFIX,noobaa.io
+DOMAIN-SUFFIX,stackrox.io
 ## >> Redis
 DOMAIN-SUFFIX,redis.io
 DOMAIN-SUFFIX,redislabs.com
@@ -852,17 +921,24 @@ DOMAIN-SUFFIX,tildaapi.com
 DOMAIN-SUFFIX,tildacdn.com
 DOMAIN-SUFFIX,tildacdn.net
 ## >> Unity
-DOMAIN-SUFFIX,analytics.cloud.unity3d.com
-DOMAIN-SUFFIX,cdp.cloud.unity3d.com
-DOMAIN-SUFFIX,config.uca.cloud.unity3d.com
-DOMAIN-SUFFIX,iads.unity3d.com
-DOMAIN-SUFFIX,perf-events.cloud.unity3d.com
-DOMAIN-SUFFIX,perf.cloud.unity3d.com
-DOMAIN-SUFFIX,prd-lender.cdp.internal.unity3d.com
+DOMAIN-SUFFIX,multiplay.cn
+DOMAIN-SUFFIX,unity.cn
 DOMAIN-SUFFIX,unity.com
 DOMAIN-SUFFIX,unity3d.com
-DOMAIN-SUFFIX,unityads.unity3d.com
+DOMAIN-SUFFIX,unity3dusercontent.com
+DOMAIN-SUFFIX,unitychina.cn
+DOMAIN-SUFFIX,unityedu.cn
+DOMAIN-SUFFIX,unityedu.com
+DOMAIN-SUFFIX,unityedu.com.cn
 DOMAIN-SUFFIX,vivox.com
+DOMAIN-SUFFIX,analytics.cloud.unity3d.com
+DOMAIN-SUFFIX,cdp.cloud.unity3d.com
+DOMAIN-SUFFIX,perf-events.cloud.unity3d.com
+DOMAIN-SUFFIX,perf.cloud.unity3d.com
+DOMAIN-SUFFIX,config.uca.cloud.unity3d.com
+DOMAIN-SUFFIX,iads.unity3d.com
+DOMAIN-SUFFIX,prd-lender.cdp.internal.unity3d.com
+DOMAIN-SUFFIX,unityads.unity3d.com
 ## >> V8
 DOMAIN-SUFFIX,v8.dev
 DOMAIN-SUFFIX,v8project.org
@@ -899,6 +975,8 @@ DOMAIN-SUFFIX,zeit-world.org
 DOMAIN-SUFFIX,zeit.co
 DOMAIN-SUFFIX,zeit.sh
 DOMAIN-SUFFIX,zeitworld.com
+DOMAIN-SUFFIX,vercel-analytics.com
+DOMAIN-SUFFIX,vercel.link
 ## >> Webflow
 DOMAIN-SUFFIX,webflow-ext.com
 DOMAIN-SUFFIX,webflow.com
@@ -934,7 +1012,7 @@ DOMAIN-SUFFIX,xdty.org
 DOMAIN-SUFFIX,xingrz.me
 ## >> Xposed
 DOMAIN-SUFFIX,xposed.info
-## > Others
+## > Dev-Others
 DOMAIN-SUFFIX,adventofcode.com
 DOMAIN-SUFFIX,almalinux.org
 DOMAIN-SUFFIX,apache.org

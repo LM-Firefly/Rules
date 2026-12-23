@@ -6,8 +6,6 @@
   - PROCESS-NAME,com.google.android.play.games
   - PROCESS-NAME,GoogleDriveFS.exe
   - DOMAIN-SUFFIX,actifio.com
-  - DOMAIN-SUFFIX,ai.studio
-  - DOMAIN-SUFFIX,android
   - DOMAIN-SUFFIX,app-ads-services.com
   - DOMAIN-SUFFIX,app-analytics-services-att.com
   - DOMAIN-SUFFIX,app-analytics-services.com
@@ -19,8 +17,6 @@
   - DOMAIN-SUFFIX,firebase.dev
   - DOMAIN-SUFFIX,firebase.io
   - DOMAIN-SUFFIX,fitbit.com
-  - DOMAIN-SUFFIX,g.ai
-  - DOMAIN-SUFFIX,gemma.ai
   - DOMAIN-SUFFIX,get.new
   - DOMAIN-SUFFIX,get.rsvp
   - DOMAIN-SUFFIX,google-access.net
@@ -71,8 +67,10 @@
   - DOMAIN-SUFFIX,webpass.net
   - DOMAIN-SUFFIX,wing.com
   ## >> Android
+  - DOMAIN-SUFFIX,android
   - DOMAIN-SUFFIX,android.com
   - DOMAIN-SUFFIX,androidify.com
+  - DOMAIN,android.googlesource.com
   ## >> Blogspot
   - DOMAIN-SUFFIX,blogblog.com
   - DOMAIN-SUFFIX,blogger.com
@@ -168,6 +166,81 @@
   - DOMAIN-SUFFIX,golang.com
   - DOMAIN-SUFFIX,golang.net
   - DOMAIN-SUFFIX,golang.org
+  ## >> DeepMind
+  - DOMAIN-SUFFIX,deepmind.com
+  - DOMAIN-SUFFIX,deepmind.google
+  ## >> Gemma
+  - DOMAIN-SUFFIX,gemma.ai
+  ## >> Google AI Studio
+  - DOMAIN-SUFFIX,ai.dev
+  - DOMAIN-SUFFIX,ai.google.dev
+  - DOMAIN-SUFFIX,ai.studio
+  - DOMAIN-SUFFIX,aistudio.google.com
+  - DOMAIN-SUFFIX,generativeai.google
+  - DOMAIN-SUFFIX,makersuite.google.com
+  - DOMAIN,alkalicore-pa.clients.google.com
+  - DOMAIN,alkalicore-pa.clients6.google.com
+  - DOMAIN,alkalimakersuite-pa.clients.google.com
+  - DOMAIN,alkalimakersuite-pa.clients6.google.com
+  - DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+  - DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
+  - DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
+  - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
+  ## >> Gemini web & mobile apps (ex-Bard)
+  - DOMAIN-SUFFIX,bard.google.com
+  - DOMAIN-SUFFIX,gemini.google
+  - DOMAIN-SUFFIX,gemini.google.com
+  - DOMAIN-SUFFIX,gemini.gstatic.com
+  - DOMAIN,geller-pa.googleapis.com
+  - DOMAIN,geminiweb-pa.clients.google.com
+  - DOMAIN,geminiweb-pa.clients6.google.com
+  - DOMAIN,generativelanguage.googleapis.com
+  - DOMAIN,proactivebackend-pa.googleapis.com
+  - DOMAIN,robinfrontend-pa.googleapis.com
+  ## >> Gemini in Google Workspace apps (Gmail, Docs, Drive side panel)
+  - DOMAIN,appsgenaiserver-pa.clients.google.com
+  - DOMAIN,appsgenaiserver-pa.clients6.google.com
+  - DOMAIN,appsgenaiserver-pa.googleapis.com
+  ## >> Google Search AI Mode
+  - DOMAIN-SUFFIX,g.ai
+  ## >> Gemini Code Assist
+  - DOMAIN,cloudaicompanion.googleapis.com
+  - DOMAIN,cloudcode-pa.googleapis.com
+  - DOMAIN,daily-cloudcode-pa.googleapis.com
+  ## >> Gemini in Android Studio
+  - DOMAIN,aicode.clients.google.com
+  - DOMAIN,aicode.clients6.google.com
+  - DOMAIN,aicode.googleapis.com
+  - DOMAIN,aida.googleapis.com
+  ## >> Antigravity
+  - DOMAIN-SUFFIX,antigravity-unleash.goog
+  - DOMAIN-SUFFIX,antigravity.google
+  - DOMAIN-SUFFIX,antigravity.google.com
+  - DOMAIN,antigravity-pa.googleapis.com
+  - DOMAIN,antigravity.googleapis.com
+  - DOMAIN,antigravity.static.usercontent.goog
+  ## >> Jules
+  - DOMAIN-SUFFIX,jules.google
+  - DOMAIN-SUFFIX,jules.google.com
+  ## >> NotebookLM
+  - DOMAIN-SUFFIX,notebook.google
+  - DOMAIN-SUFFIX,notebook.google.com
+  - DOMAIN-SUFFIX,notebooklm.google
+  - DOMAIN-SUFFIX,notebooklm.google.com
+  - DOMAIN,labstailwind.pa.googleapis.com
+  - DOMAIN,notebooklm-pa.googleapis.com
+  - DOMAIN,notebooklm.googleapis.com
+  ## >> Google Labs & Flow
+  - DOMAIN-SUFFIX,flow.google
+  - DOMAIN-SUFFIX,flow.google.com
+  - DOMAIN-SUFFIX,labs.google
+  - DOMAIN-SUFFIX,labs.google.com
+  - DOMAIN,aisandbox-pa.googleapis.com
+  ## >> Opal
+  - DOMAIN-SUFFIX,opal.google
+  - DOMAIN-SUFFIX,opal.google.com
+  ## >> Stitch
+  - DOMAIN-SUFFIX,stitch.withgoogle.com
   ## >> google-ads
   - DOMAIN-SUFFIX,2mdn.net
   - DOMAIN-SUFFIX,a.admob.com
@@ -844,7 +917,7 @@
   - DOMAIN-SUFFIX,google.vg
   - DOMAIN-SUFFIX,google.vu
   - DOMAIN-SUFFIX,google.ws
-  ## >> Others
+  ## >> Google-Others
   - DOMAIN-SUFFIX,0emm.com
   - DOMAIN-SUFFIX,1e100.net
   - DOMAIN-SUFFIX,1ucrs.com
@@ -920,7 +993,6 @@
   - DOMAIN-SUFFIX,dataliberation.org
   - DOMAIN-SUFFIX,debug.com
   - DOMAIN-SUFFIX,debugproject.com
-  - DOMAIN-SUFFIX,deepmind.com
   - DOMAIN-SUFFIX,deja.com
   - DOMAIN-SUFFIX,devsitetest.how
   - DOMAIN-SUFFIX,dialogflow.com

@@ -1,5 +1,5 @@
 ﻿payload:
-  ## > Red Hat
+  ## > RedHat
   - DOMAIN-SUFFIX,3scale.net
   - DOMAIN-SUFFIX,ansible.com
   - DOMAIN-SUFFIX,feedhenry.org
@@ -7,3 +7,4 @@
   - DOMAIN-SUFFIX,noobaa.io
   - DOMAIN-SUFFIX,redhat.com
   - DOMAIN-SUFFIX,stackrox.io
+  - DOMAIN-SUFFIX,redhat.org
